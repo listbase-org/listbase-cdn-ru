@@ -1,0 +1,466 @@
+{
+  "id": "ru-neftepererabatyvayushchie-zavody-rossii",
+  "name": "Нефтеперерабатывающие заводы России",
+  "title": "Нефтеперерабатывающие заводы России",
+  "description": "Список нефтеперерабатывающих предприятий России: контролирующий акционер, мощность по переработке (млн т), глубина переработки, федеральный округ, субъект РФ и год ввода в эксплуатацию.",
+  "category": "economy",
+  "source": "https://ru.wikipedia.org/wiki/Нефтеперерабатывающая_промышленность_России",
+  "source_url": "https://ru.wikipedia.org/wiki/Нефтеперерабатывающая_промышленность_России",
+  "updated": "2026-11",
+  "record_count": 45,
+  "columns": [
+    {
+      "key": "refinery",
+      "label": "Refinery",
+      "type": "string"
+    },
+    {
+      "key": "controlling_shareholder",
+      "label": "Controlling Shareholder",
+      "type": "string"
+    },
+    {
+      "key": "capacity_mln_t",
+      "label": "Capacity Mln T",
+      "type": "number"
+    },
+    {
+      "key": "refining_depth",
+      "label": "Refining Depth",
+      "type": "number"
+    },
+    {
+      "key": "federal_district",
+      "label": "Federal District",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "year_commissioned",
+      "label": "Year Commissioned",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "refinery": "Омский НПЗ",
+      "controlling_shareholder": "Газпром нефть",
+      "capacity_mln_t": 21,
+      "refining_depth": 0.991,
+      "federal_district": "Сибирский ФО",
+      "region": "Омская область",
+      "year_commissioned": 1955
+    },
+    {
+      "refinery": "Киришинефтеоргсинтез",
+      "controlling_shareholder": "Сургутнефтегаз",
+      "capacity_mln_t": 20.1,
+      "refining_depth": 0.648,
+      "federal_district": "Северо-Западный ФО",
+      "region": "Ленинградская область",
+      "year_commissioned": 1966
+    },
+    {
+      "refinery": "Рязанский НПЗ",
+      "controlling_shareholder": "Роснефть",
+      "capacity_mln_t": 17.1,
+      "refining_depth": 0.743,
+      "federal_district": "Центральный ФО",
+      "region": "Рязанская область",
+      "year_commissioned": 1960
+    },
+    {
+      "refinery": "Лукойл-Нижегороднефтеоргсинтез",
+      "controlling_shareholder": "Лукойл",
+      "capacity_mln_t": 17,
+      "refining_depth": 0.777,
+      "federal_district": "Приволжский ФО",
+      "region": "Нижегородская область",
+      "year_commissioned": 1958
+    },
+    {
+      "refinery": "Ярославнефтеоргсинтез",
+      "controlling_shareholder": "Славнефть (50 % Газпромнефть, 50 % Роснефть)",
+      "capacity_mln_t": 15.72,
+      "refining_depth": 0.667,
+      "federal_district": "Центральный ФО",
+      "region": "Ярославская область",
+      "year_commissioned": 1961
+    },
+    {
+      "refinery": "Лукойл-Волгограднефтепереработка",
+      "controlling_shareholder": "Лукойл",
+      "capacity_mln_t": 14.5,
+      "refining_depth": 0.966,
+      "federal_district": "Южный ФО",
+      "region": "Волгоградская область",
+      "year_commissioned": 1957
+    },
+    {
+      "refinery": "Лукойл-Пермьнефтеоргсинтез",
+      "controlling_shareholder": "Лукойл",
+      "capacity_mln_t": 13.1,
+      "refining_depth": 0.975,
+      "federal_district": "Приволжский ФО",
+      "region": "Пермский край",
+      "year_commissioned": 1958
+    },
+    {
+      "refinery": "Московский НПЗ",
+      "controlling_shareholder": "Газпром нефть",
+      "capacity_mln_t": 10.5,
+      "refining_depth": 0.84,
+      "federal_district": "Центральный ФО",
+      "region": "г. Москва",
+      "year_commissioned": 1938
+    },
+    {
+      "refinery": "Ангарская нефтехимическая компания",
+      "controlling_shareholder": "Роснефть",
+      "capacity_mln_t": 10.2,
+      "refining_depth": 0.885,
+      "federal_district": "Сибирский ФО",
+      "region": "Иркутская область",
+      "year_commissioned": 1955
+    },
+    {
+      "refinery": "Газпром нефтехим Салават",
+      "controlling_shareholder": "Газпром",
+      "capacity_mln_t": 10,
+      "refining_depth": 0.956,
+      "federal_district": "Приволжский ФО",
+      "region": "Республика Башкортостан",
+      "year_commissioned": 1952
+    },
+    {
+      "refinery": "Башнефть-Уфанефтехим",
+      "controlling_shareholder": "Башнефть",
+      "capacity_mln_t": 9.5,
+      "refining_depth": 0.977,
+      "federal_district": "Приволжский ФО",
+      "region": "Республика Башкортостан",
+      "year_commissioned": 1957
+    },
+    {
+      "refinery": "Туапсинский НПЗ",
+      "controlling_shareholder": "Роснефть",
+      "capacity_mln_t": 9.03,
+      "refining_depth": 0.654,
+      "federal_district": "Южный ФО",
+      "region": "Краснодарский край",
+      "year_commissioned": 1929
+    },
+    {
+      "refinery": "Танеко",
+      "controlling_shareholder": "Татнефть",
+      "capacity_mln_t": 8.7,
+      "refining_depth": 0.991,
+      "federal_district": "Приволжский ФО",
+      "region": "Республика Татарстан",
+      "year_commissioned": 2011
+    },
+    {
+      "refinery": "Комсомольский НПЗ",
+      "controlling_shareholder": "Роснефть",
+      "capacity_mln_t": 8.3,
+      "refining_depth": 0.988,
+      "federal_district": "Дальневосточный ФО",
+      "region": "Хабаровский край",
+      "year_commissioned": 1942
+    },
+    {
+      "refinery": "ТАИФ-НК",
+      "controlling_shareholder": "ТАИФ",
+      "capacity_mln_t": 8.3,
+      "refining_depth": 0.795,
+      "federal_district": "Приволжский ФО",
+      "region": "Республика Татарстан",
+      "year_commissioned": 2002
+    },
+    {
+      "refinery": "Новокуйбышевский НПЗ",
+      "controlling_shareholder": "Роснефть",
+      "capacity_mln_t": 7.9,
+      "refining_depth": 0.741,
+      "federal_district": "Приволжский ФО",
+      "region": "Самарская область",
+      "year_commissioned": 1951
+    },
+    {
+      "refinery": "Тюменский НПЗ",
+      "controlling_shareholder": "ООО «Русинвест»",
+      "capacity_mln_t": 7.5,
+      "refining_depth": 0.995,
+      "federal_district": "Уральский ФО",
+      "region": "Тюменская область",
+      "year_commissioned": 2006
+    },
+    {
+      "refinery": "Башнефть-УНПЗ",
+      "controlling_shareholder": "Башнефть",
+      "capacity_mln_t": 7.5,
+      "refining_depth": 0.644,
+      "federal_district": "Приволжский ФО",
+      "region": "Республика Башкортостан",
+      "year_commissioned": 1938
+    },
+    {
+      "refinery": "Ачинский НПЗ",
+      "controlling_shareholder": "Роснефть",
+      "capacity_mln_t": 7.5,
+      "refining_depth": 0.703,
+      "federal_district": "Сибирский ФО",
+      "region": "Красноярский край",
+      "year_commissioned": 1982
+    },
+    {
+      "refinery": "Ново-Уфимский НПЗ (Новойл)",
+      "controlling_shareholder": "Башнефть",
+      "capacity_mln_t": 7.1,
+      "refining_depth": 0.879,
+      "federal_district": "Приволжский ФО",
+      "region": "Республика Башкортостан",
+      "year_commissioned": 1951
+    },
+    {
+      "refinery": "Афипский НПЗ",
+      "controlling_shareholder": "Сафмар",
+      "capacity_mln_t": 7.02,
+      "refining_depth": 0.807,
+      "federal_district": "Южный ФО",
+      "region": "Краснодарский край",
+      "year_commissioned": 1963
+    },
+    {
+      "refinery": "Саратовский НПЗ",
+      "controlling_shareholder": "Роснефть",
+      "capacity_mln_t": 7,
+      "refining_depth": 0.805,
+      "federal_district": "Приволжский ФО",
+      "region": "Саратовская область",
+      "year_commissioned": 1934
+    },
+    {
+      "refinery": "Сызранский НПЗ",
+      "controlling_shareholder": "Роснефть",
+      "capacity_mln_t": 7,
+      "refining_depth": 0.798,
+      "federal_district": "Приволжский ФО",
+      "region": "Самарская область",
+      "year_commissioned": 1942
+    },
+    {
+      "refinery": "Куйбышевский НПЗ",
+      "controlling_shareholder": "Роснефть",
+      "capacity_mln_t": 7,
+      "refining_depth": 0.662,
+      "federal_district": "Приволжский ФО",
+      "region": "Самарская область",
+      "year_commissioned": 1945
+    },
+    {
+      "refinery": "Орскнефтеоргсинтез",
+      "controlling_shareholder": "Сафмар",
+      "capacity_mln_t": 6.6,
+      "refining_depth": 0.881,
+      "federal_district": "Приволжский ФО",
+      "region": "Оренбургская область",
+      "year_commissioned": 1935
+    },
+    {
+      "refinery": "Ильский НПЗ",
+      "controlling_shareholder": "Кубанская нефтегазовая компания",
+      "capacity_mln_t": 6.6,
+      "refining_depth": 0.59,
+      "federal_district": "Южный ФО",
+      "region": "Краснодарский край",
+      "year_commissioned": 2002
+    },
+    {
+      "refinery": "Новошахтинский ЗНП",
+      "controlling_shareholder": "Петон",
+      "capacity_mln_t": 5,
+      "refining_depth": 0.993,
+      "federal_district": "Южный ФО",
+      "region": "Ростовская область",
+      "year_commissioned": 2009
+    },
+    {
+      "refinery": "Хабаровский НПЗ",
+      "controlling_shareholder": "Независимая нефтегазовая компания",
+      "capacity_mln_t": 5,
+      "refining_depth": 0.689,
+      "federal_district": "Дальневосточный ФО",
+      "region": "Хабаровский край",
+      "year_commissioned": 1936
+    },
+    {
+      "refinery": "Ухтинский НПЗ",
+      "controlling_shareholder": "Лукойл",
+      "capacity_mln_t": 4.2,
+      "refining_depth": 0.88,
+      "federal_district": "Северо-Западный ФО",
+      "region": "Республика Коми",
+      "year_commissioned": 1934
+    },
+    {
+      "refinery": "Сургутский ЗСК",
+      "controlling_shareholder": "Газпром",
+      "capacity_mln_t": 4,
+      "refining_depth": "",
+      "federal_district": "Уральский ФО",
+      "region": "ХМАО-Югра",
+      "year_commissioned": 1993
+    },
+    {
+      "refinery": "Славянский НПЗ",
+      "controlling_shareholder": "Славянск ЭКО",
+      "capacity_mln_t": 3.99,
+      "refining_depth": 0.74,
+      "federal_district": "Южный ФО",
+      "region": "Краснодарский край",
+      "year_commissioned": 2013
+    },
+    {
+      "refinery": "Яйский НПЗ",
+      "controlling_shareholder": "ЗАО «НефтеХимСервис»",
+      "capacity_mln_t": 3.3,
+      "refining_depth": 0.989,
+      "federal_district": "Сибирский ФО",
+      "region": "Кемеровская область",
+      "year_commissioned": 2013
+    },
+    {
+      "refinery": "Астраханский ГПЗ",
+      "controlling_shareholder": "Газпром",
+      "capacity_mln_t": 3.3,
+      "refining_depth": "",
+      "federal_district": "Южный ФО",
+      "region": "Астраханская область",
+      "year_commissioned": 1986
+    },
+    {
+      "refinery": "Краснодарский НПЗ",
+      "controlling_shareholder": "Сафмар",
+      "capacity_mln_t": 3.1,
+      "refining_depth": 0.736,
+      "federal_district": "Южный ФО",
+      "region": "Краснодарский край",
+      "year_commissioned": 1911
+    },
+    {
+      "refinery": "Нижневартовское НПО",
+      "controlling_shareholder": "Роснефть",
+      "capacity_mln_t": 1.58,
+      "refining_depth": "",
+      "federal_district": "Уральский ФО",
+      "region": "ХМАО-Югра",
+      "year_commissioned": 1998
+    },
+    {
+      "refinery": "Марийский НПЗ",
+      "controlling_shareholder": "агентство «Долговой центр»",
+      "capacity_mln_t": 1.44,
+      "refining_depth": 0.938,
+      "federal_district": "Приволжский ФО",
+      "region": "Республика Марий Эл",
+      "year_commissioned": 1998
+    },
+    {
+      "refinery": "Анжерский НПЗ",
+      "controlling_shareholder": "ЗАО «НефтеХимСервис»",
+      "capacity_mln_t": 1.2,
+      "refining_depth": 0.62,
+      "federal_district": "Сибирский ФО",
+      "region": "Кемеровская область",
+      "year_commissioned": 2010
+    },
+    {
+      "refinery": "Усинский НПЗ",
+      "controlling_shareholder": "ООО «Енисей»",
+      "capacity_mln_t": 1,
+      "refining_depth": 0.54,
+      "federal_district": "Северо-Западный ФО",
+      "region": "Республика Коми",
+      "year_commissioned": 2011
+    },
+    {
+      "refinery": "НПЗ «Дитэко»",
+      "controlling_shareholder": "ООО МФЦ «Капитал»",
+      "capacity_mln_t": 0.9,
+      "refining_depth": 0.5,
+      "federal_district": "Сибирский ФО",
+      "region": "Иркутская область",
+      "year_commissioned": 2011
+    },
+    {
+      "refinery": "Коченёвский НПЗ",
+      "controlling_shareholder": "ООО «ВПК-Ойл»",
+      "capacity_mln_t": 0.72,
+      "refining_depth": 0.96,
+      "federal_district": "Сибирский ФО",
+      "region": "Новосибирская область",
+      "year_commissioned": 2007
+    },
+    {
+      "refinery": "Николаевский НПЗ",
+      "controlling_shareholder": "ООО «Самаратранснефть-терминал»",
+      "capacity_mln_t": 0.5,
+      "refining_depth": 0.87,
+      "federal_district": "Приволжский ФО",
+      "region": "Самарская область",
+      "year_commissioned": 2014
+    },
+    {
+      "refinery": "Итатский НПЗ",
+      "controlling_shareholder": "ООО «Кузнецкий уголь»",
+      "capacity_mln_t": 0.47,
+      "refining_depth": 0.85,
+      "federal_district": "Сибирский ФО",
+      "region": "Кемеровская область",
+      "year_commissioned": 2006
+    },
+    {
+      "refinery": "Новоуренгойский ЗПКТ",
+      "controlling_shareholder": "Газпром",
+      "capacity_mln_t": 0.35,
+      "refining_depth": "",
+      "federal_district": "Уральский ФО",
+      "region": "ЯНАО",
+      "year_commissioned": 1985
+    },
+    {
+      "refinery": "Стрежевской НПЗ",
+      "controlling_shareholder": "Томскнефть",
+      "capacity_mln_t": 0.33,
+      "refining_depth": "",
+      "federal_district": "Сибирский ФО",
+      "region": "Томская область",
+      "year_commissioned": 1999
+    },
+    {
+      "refinery": "Кособродский нефтебитумный завод",
+      "controlling_shareholder": "ООО «Финансовые инновации» (50 %) ООО «Энергосервис» (50 %)",
+      "capacity_mln_t": 0.2,
+      "refining_depth": 0.55,
+      "federal_district": "Уральский ФО",
+      "region": "Курганская область",
+      "year_commissioned": 2009
+    }
+  ],
+  "meta": {
+    "title": "Нефтеперерабатывающие заводы России - Free Download",
+    "description": "Список нефтеперерабатывающих предприятий России: контролирующий акционер, мощность по переработке (млн т), глубина переработки, федеральный округ, субъект РФ и год ввода в эксплуатацию. Contains 45 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Нефтеперерабатывающие заводы России | ListBase",
+    "seo_description": "Download Нефтеперерабатывающие заводы России — 45 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 45 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Нефтеперерабатывающая_промышленность_России"
+    ]
+  }
+}

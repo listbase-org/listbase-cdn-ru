@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-11-30T02:20:14.809Z",
-  "total_datasets": 581,
-  "total_records": 227260,
+  "generated": "2026-11-30T02:20:26.767Z",
+  "total_datasets": 582,
+  "total_records": 227305,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "education",
@@ -784,6 +784,34 @@
         "xlsx": {
           "name": "ru-mrot-srednyaya-mediannaya-zarplata_RU.xlsx",
           "size": 7096
+        }
+      }
+    },
+    {
+      "id": "ru-neftepererabatyvayushchie-zavody-rossii",
+      "name": "Нефтеперерабатывающие заводы России",
+      "category": "economy",
+      "record_count": 45,
+      "columns": [
+        "refinery",
+        "controlling_shareholder",
+        "capacity_mln_t",
+        "refining_depth",
+        "federal_district",
+        "region",
+        "year_commissioned"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Нефтеперерабатывающая_промышленность_России",
+      "updated": "2026-11",
+      "size": 17553,
+      "files": {
+        "csv": {
+          "name": "ru-neftepererabatyvayushchie-zavody-rossii_RU.csv",
+          "size": 6789
+        },
+        "xlsx": {
+          "name": "ru-neftepererabatyvayushchie-zavody-rossii_RU.xlsx",
+          "size": 9663
         }
       }
     },
