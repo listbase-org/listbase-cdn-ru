@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-11-27T02:19:47.809Z",
-  "total_datasets": 580,
-  "total_records": 227231,
+  "generated": "2026-11-30T02:20:14.809Z",
+  "total_datasets": 581,
+  "total_records": 227260,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "education",
@@ -623,6 +623,31 @@
         "xlsx": {
           "name": "ru-vsemirnoe-nasledie-unesco_RU.xlsx",
           "size": 16419
+        }
+      }
+    },
+    {
+      "id": "ru-eksport-i-import-rossii-po-godam",
+      "name": "Экспорт и импорт России по годам (1995–2023)",
+      "category": "economy",
+      "record_count": 29,
+      "columns": [
+        "year",
+        "exports_mln_usd",
+        "imports_mln_usd",
+        "food_agri_imports_mln_usd"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Внешняя_торговля_России",
+      "updated": "2026-11",
+      "size": 6474,
+      "files": {
+        "csv": {
+          "name": "ru-eksport-i-import-rossii-po-godam_RU.csv",
+          "size": 1004
+        },
+        "xlsx": {
+          "name": "ru-eksport-i-import-rossii-po-godam_RU.xlsx",
+          "size": 7574
         }
       }
     },

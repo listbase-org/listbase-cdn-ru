@@ -1,0 +1,220 @@
+{
+  "id": "ru-eksport-i-import-rossii-po-godam",
+  "name": "Экспорт и импорт России по годам (1995–2023)",
+  "title": "Экспорт и импорт России по годам (1995–2023)",
+  "description": "Объём экспорта и импорта товаров России (млн долларов США) по годам и импорт продовольствия и сельхозпродукции, по данным статьи «Внешняя торговля России» (ФТС/Росстат); импорт за 2022–2023 гг. в источнике не приведён.",
+  "category": "economy",
+  "source": "https://ru.wikipedia.org/wiki/Внешняя_торговля_России",
+  "source_url": "https://ru.wikipedia.org/wiki/Внешняя_торговля_России",
+  "updated": "2026-11",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "exports_mln_usd",
+      "label": "Exports Mln Usd",
+      "type": "number"
+    },
+    {
+      "key": "imports_mln_usd",
+      "label": "Imports Mln Usd",
+      "type": "number"
+    },
+    {
+      "key": "food_agri_imports_mln_usd",
+      "label": "Food Agri Imports Mln Usd",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1995,
+      "exports_mln_usd": 78217,
+      "imports_mln_usd": 46709,
+      "food_agri_imports_mln_usd": 13152
+    },
+    {
+      "year": 1996,
+      "exports_mln_usd": 85189,
+      "imports_mln_usd": 46458,
+      "food_agri_imports_mln_usd": 11557
+    },
+    {
+      "year": 1997,
+      "exports_mln_usd": 85096,
+      "imports_mln_usd": 53123,
+      "food_agri_imports_mln_usd": 13278
+    },
+    {
+      "year": 1998,
+      "exports_mln_usd": 71314,
+      "imports_mln_usd": 43579,
+      "food_agri_imports_mln_usd": 10820
+    },
+    {
+      "year": 1999,
+      "exports_mln_usd": 72885,
+      "imports_mln_usd": 30278,
+      "food_agri_imports_mln_usd": 8073
+    },
+    {
+      "year": 2000,
+      "exports_mln_usd": 103093,
+      "imports_mln_usd": 33880,
+      "food_agri_imports_mln_usd": 7384
+    },
+    {
+      "year": 2001,
+      "exports_mln_usd": 99969,
+      "imports_mln_usd": 41883,
+      "food_agri_imports_mln_usd": 9205
+    },
+    {
+      "year": 2002,
+      "exports_mln_usd": 106712,
+      "imports_mln_usd": 46177,
+      "food_agri_imports_mln_usd": 10380
+    },
+    {
+      "year": 2003,
+      "exports_mln_usd": 133656,
+      "imports_mln_usd": 57347,
+      "food_agri_imports_mln_usd": 12043
+    },
+    {
+      "year": 2004,
+      "exports_mln_usd": 181600,
+      "imports_mln_usd": 75569,
+      "food_agri_imports_mln_usd": 13854
+    },
+    {
+      "year": 2005,
+      "exports_mln_usd": 241473,
+      "imports_mln_usd": 98708,
+      "food_agri_imports_mln_usd": 17430
+    },
+    {
+      "year": 2006,
+      "exports_mln_usd": 301244,
+      "imports_mln_usd": 137807,
+      "food_agri_imports_mln_usd": 21640
+    },
+    {
+      "year": 2007,
+      "exports_mln_usd": 351928,
+      "imports_mln_usd": 199753,
+      "food_agri_imports_mln_usd": 27626
+    },
+    {
+      "year": 2008,
+      "exports_mln_usd": 467581,
+      "imports_mln_usd": 267101,
+      "food_agri_imports_mln_usd": 35189
+    },
+    {
+      "year": 2009,
+      "exports_mln_usd": 301667,
+      "imports_mln_usd": 167348,
+      "food_agri_imports_mln_usd": 30015
+    },
+    {
+      "year": 2010,
+      "exports_mln_usd": 397068,
+      "imports_mln_usd": 228912,
+      "food_agri_imports_mln_usd": 36398
+    },
+    {
+      "year": 2011,
+      "exports_mln_usd": 516718,
+      "imports_mln_usd": 305760,
+      "food_agri_imports_mln_usd": 42535
+    },
+    {
+      "year": 2012,
+      "exports_mln_usd": 524735,
+      "imports_mln_usd": 317263,
+      "food_agri_imports_mln_usd": 40655
+    },
+    {
+      "year": 2013,
+      "exports_mln_usd": 525976,
+      "imports_mln_usd": 315297.5,
+      "food_agri_imports_mln_usd": 43255
+    },
+    {
+      "year": 2014,
+      "exports_mln_usd": 497358.7,
+      "imports_mln_usd": 287062.7,
+      "food_agri_imports_mln_usd": 39957
+    },
+    {
+      "year": 2015,
+      "exports_mln_usd": 343511.8,
+      "imports_mln_usd": 182902.3,
+      "food_agri_imports_mln_usd": 26650
+    },
+    {
+      "year": 2016,
+      "exports_mln_usd": 285652,
+      "imports_mln_usd": 182448,
+      "food_agri_imports_mln_usd": 25072
+    },
+    {
+      "year": 2017,
+      "exports_mln_usd": 357767,
+      "imports_mln_usd": 227464,
+      "food_agri_imports_mln_usd": 28924
+    },
+    {
+      "year": 2018,
+      "exports_mln_usd": 449564,
+      "imports_mln_usd": 238493,
+      "food_agri_imports_mln_usd": 29796
+    },
+    {
+      "year": 2019,
+      "exports_mln_usd": 424626,
+      "imports_mln_usd": 247393.4,
+      "food_agri_imports_mln_usd": 30182
+    },
+    {
+      "year": 2020,
+      "exports_mln_usd": 338183,
+      "imports_mln_usd": 233729.5,
+      "food_agri_imports_mln_usd": 29917
+    },
+    {
+      "year": 2021,
+      "exports_mln_usd": 493344,
+      "imports_mln_usd": 296086.2,
+      "food_agri_imports_mln_usd": 34346
+    },
+    {
+      "year": 2022,
+      "exports_mln_usd": 591500,
+      "imports_mln_usd": "",
+      "food_agri_imports_mln_usd": ""
+    },
+    {
+      "year": 2023,
+      "exports_mln_usd": 425100,
+      "imports_mln_usd": "",
+      "food_agri_imports_mln_usd": ""
+    }
+  ],
+  "meta": {
+    "title": "Экспорт и импорт России по годам (1995–2023) - Free Download",
+    "description": "Объём экспорта и импорта товаров России (млн долларов США) по годам и импорт продовольствия и сельхозпродукции, по данным статьи «Внешняя торговля России» (ФТС/Росстат); импорт за 2022–2023 гг. в источнике не приведён. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Экспорт и импорт России по годам (1995–2023) | ListBase",
+    "seo_description": "Download Экспорт и импорт России по годам (1995–2023) — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Внешняя_торговля_России"
+    ]
+  }
+}
