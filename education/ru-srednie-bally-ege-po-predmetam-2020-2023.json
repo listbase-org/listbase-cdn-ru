@@ -1,0 +1,128 @@
+{
+  "id": "ru-srednie-bally-ege-po-predmetam-2020-2023",
+  "name": "Средние баллы ЕГЭ по предметам в России (2020–2023)",
+  "title": "Средние баллы ЕГЭ по предметам в России (2020–2023)",
+  "description": "Средний балл единого государственного экзамена (ЕГЭ) по России по основным предметам — русский язык, математика (профильная), литература, физика, химия, история, обществознание, биология, география, информатика, английский язык — за 2020–2023 годы.",
+  "category": "education",
+  "source": "https://ru.wikipedia.org/wiki/Единый_государственный_экзамен",
+  "source_url": "https://ru.wikipedia.org/wiki/Единый_государственный_экзамен",
+  "updated": "2026-11",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "subject",
+      "label": "Subject",
+      "type": "string"
+    },
+    {
+      "key": "avg_score_2020",
+      "label": "Avg Score 2020",
+      "type": "number"
+    },
+    {
+      "key": "avg_score_2021",
+      "label": "Avg Score 2021",
+      "type": "number"
+    },
+    {
+      "key": "avg_score_2022",
+      "label": "Avg Score 2022",
+      "type": "number"
+    },
+    {
+      "key": "avg_score_2023",
+      "label": "Avg Score 2023",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "subject": "Русский язык",
+      "avg_score_2020": 71.6,
+      "avg_score_2021": 71.4,
+      "avg_score_2022": 68.3,
+      "avg_score_2023": 68.4
+    },
+    {
+      "subject": "Математика",
+      "avg_score_2020": 53.9,
+      "avg_score_2021": 55.1,
+      "avg_score_2022": 56.9,
+      "avg_score_2023": 55.6
+    },
+    {
+      "subject": "Литература",
+      "avg_score_2020": 64.9,
+      "avg_score_2021": 66,
+      "avg_score_2022": 60.8,
+      "avg_score_2023": 64
+    },
+    {
+      "subject": "География",
+      "avg_score_2020": 59.9,
+      "avg_score_2021": 59.1,
+      "avg_score_2022": 54.6,
+      "avg_score_2023": 54.6
+    },
+    {
+      "subject": "Информатика",
+      "avg_score_2020": 61.2,
+      "avg_score_2021": 62.8,
+      "avg_score_2022": 59.5,
+      "avg_score_2023": 58.4
+    },
+    {
+      "subject": "Физика",
+      "avg_score_2020": 54.5,
+      "avg_score_2021": 55.1,
+      "avg_score_2022": 54.1,
+      "avg_score_2023": 54.9
+    },
+    {
+      "subject": "История",
+      "avg_score_2020": 56.3,
+      "avg_score_2021": 54.9,
+      "avg_score_2022": 58,
+      "avg_score_2023": 56.4
+    },
+    {
+      "subject": "Химия",
+      "avg_score_2020": 54.2,
+      "avg_score_2021": 53.8,
+      "avg_score_2022": 54.3,
+      "avg_score_2023": 56.2
+    },
+    {
+      "subject": "Обществознание",
+      "avg_score_2020": 56,
+      "avg_score_2021": 56.4,
+      "avg_score_2022": 59.9,
+      "avg_score_2023": 56.4
+    },
+    {
+      "subject": "Биология",
+      "avg_score_2020": 51.3,
+      "avg_score_2021": 51.1,
+      "avg_score_2022": 50.2,
+      "avg_score_2023": 50.9
+    },
+    {
+      "subject": "Английский",
+      "avg_score_2020": 70.9,
+      "avg_score_2021": 72.2,
+      "avg_score_2022": 73.3,
+      "avg_score_2023": 66.3
+    }
+  ],
+  "meta": {
+    "title": "Средние баллы ЕГЭ по предметам в России (2020–2023) - Free Download",
+    "description": "Средний балл единого государственного экзамена (ЕГЭ) по России по основным предметам — русский язык, математика (профильная), литература, физика, химия, история, обществознание, биология, география, информатика, английский язык — за 2020–2023 годы. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Средние баллы ЕГЭ по предметам в России (2020–2023) | ListBase",
+    "seo_description": "Download Средние баллы ЕГЭ по предметам в России (2020–2023) — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Единый_государственный_экзамен"
+    ]
+  }
+}
