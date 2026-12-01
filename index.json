@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-11-30T02:30:10.454Z",
-  "total_datasets": 583,
-  "total_records": 227316,
+  "generated": "2026-12-01T02:16:45.499Z",
+  "total_datasets": 584,
+  "total_records": 227440,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "politics",
@@ -5790,6 +5790,32 @@
         "xlsx": {
           "name": "ru-opernye-teatry_RU.xlsx",
           "size": 10775
+        }
+      }
+    },
+    {
+      "id": "ru-proizvedeniya-rakhmaninova",
+      "name": "Список произведений Сергея Рахманинова",
+      "category": "music",
+      "record_count": 124,
+      "columns": [
+        "genre",
+        "opus",
+        "title",
+        "years",
+        "comment"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Список_произведений_Сергея_Рахманинова",
+      "updated": "2026-12",
+      "size": 29107,
+      "files": {
+        "csv": {
+          "name": "ru-proizvedeniya-rakhmaninova_RU.csv",
+          "size": 15213
+        },
+        "xlsx": {
+          "name": "ru-proizvedeniya-rakhmaninova_RU.xlsx",
+          "size": 12794
         }
       }
     },
