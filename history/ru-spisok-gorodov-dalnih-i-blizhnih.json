@@ -1,0 +1,2697 @@
+{
+  "id": "ru-spisok-gorodov-dalnih-i-blizhnih",
+  "name": "«Список русских городов дальних и ближних» — города и их отождествление",
+  "title": "«Список русских городов дальних и ближних» — города и их отождествление",
+  "description": "Перечень городов из древнерусского памятника конца XIV — начала XV века «Список русских городов дальних и ближних» по группам (киевские, волынские, литовские, залесские и др.) с написанием в Новгородской I, Новгородской Карамзинской и Воскресенской летописях и современным отождествлением.",
+  "category": "history",
+  "source": "https://ru.wikipedia.org/wiki/Список_русских_городов_дальних_и_ближних",
+  "source_url": "https://ru.wikipedia.org/wiki/Список_русских_городов_дальних_и_ближних",
+  "updated": "2026-12",
+  "record_count": 378,
+  "columns": [
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "novgorod_first_chronicle",
+      "label": "Novgorod First Chronicle",
+      "type": "string"
+    },
+    {
+      "key": "novgorod_karamzin_chronicle",
+      "label": "Novgorod Karamzin Chronicle",
+      "type": "string"
+    },
+    {
+      "key": "voskresenskaya_chronicle",
+      "label": "Voskresenskaya Chronicle",
+      "type": "string"
+    },
+    {
+      "key": "identified_city",
+      "label": "Identified City",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "group": "болгарский",
+      "novgorod_first_chronicle": "на Дунаи Видычевъ град о седми стѣнах каменных",
+      "novgorod_karamzin_chronicle": "на Дунаи Видыцов о седми стѣнах каменных",
+      "voskresenskaya_chronicle": "на Дунаѣ Видицовъ о седми стѣнь каменныхъ",
+      "identified_city": "Видин"
+    },
+    {
+      "group": "болгарский",
+      "novgorod_first_chronicle": "Мдинъ",
+      "novgorod_karamzin_chronicle": "Мдинъ",
+      "voskresenskaya_chronicle": "Мдинъ",
+      "identified_city": "Видин или Калафат"
+    },
+    {
+      "group": "болгарский",
+      "novgorod_first_chronicle": "об ону страну Дунаа Терновъ",
+      "novgorod_karamzin_chronicle": "об ону страну Дуная Тернов",
+      "voskresenskaya_chronicle": "объ ону страну Дуная Тръновъ",
+      "identified_city": "Велико-Тырново"
+    },
+    {
+      "group": "болгарский",
+      "novgorod_first_chronicle": "по Дунаю Дрествинъ",
+      "novgorod_karamzin_chronicle": "по Дунаю Дрестин",
+      "voskresenskaya_chronicle": "по Дунаю Дрествинъ",
+      "identified_city": "Силистра"
+    },
+    {
+      "group": "болгарский",
+      "novgorod_first_chronicle": "Дичинъ",
+      "novgorod_karamzin_chronicle": "Дичин",
+      "voskresenskaya_chronicle": "Дичинъ",
+      "identified_city": "Мэчин или Вичина (Исакча)"
+    },
+    {
+      "group": "болгарский",
+      "novgorod_first_chronicle": "Килиа",
+      "novgorod_karamzin_chronicle": "Килиа",
+      "voskresenskaya_chronicle": "Киліа",
+      "identified_city": "Килия-Веке"
+    },
+    {
+      "group": "болгарский",
+      "novgorod_first_chronicle": "на усть Дунаа Новое село",
+      "novgorod_karamzin_chronicle": "на усть Дуная Новое село",
+      "voskresenskaya_chronicle": "на устьѣ Дуная Новое Село",
+      "identified_city": "Килия"
+    },
+    {
+      "group": "болгарский",
+      "novgorod_first_chronicle": "Аколякра",
+      "novgorod_karamzin_chronicle": "Аколякра",
+      "voskresenskaya_chronicle": "Аколятря",
+      "identified_city": "Калиакра"
+    },
+    {
+      "group": "болгарский",
+      "novgorod_first_chronicle": "на морѣ Карна",
+      "novgorod_karamzin_chronicle": "на мори Карна",
+      "voskresenskaya_chronicle": "на морѣ Карна",
+      "identified_city": "Кранево или Варна"
+    },
+    {
+      "group": "болгарский",
+      "novgorod_first_chronicle": "Каварна",
+      "novgorod_karamzin_chronicle": "Каварна",
+      "voskresenskaya_chronicle": "Каварна",
+      "identified_city": "Каварна"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "на сеи сторонѣ Дунаа, на усть Днѣстра над моремъ Бѣлъгород",
+      "novgorod_karamzin_chronicle": "на сеи сторонѣ Дуная, на усть Днепра над моремъ Бѣлъград",
+      "voskresenskaya_chronicle": "на сей странѣ Дуная на усть Днѣстра надъ моремъ Бѣлъгородъ",
+      "identified_city": "Белгород-Днестровский"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "Чернъ",
+      "novgorod_karamzin_chronicle": "Чернъ",
+      "voskresenskaya_chronicle": "Чернъ",
+      "identified_city": "Ленковецкое городище, Алчедарское городище, Овидиополь или Калаглия"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "Ясьскыи торгъ на Прут ѣ рѣцѣ",
+      "novgorod_karamzin_chronicle": "Ясъскыи торгъ на Прутѣ рѣцѣ",
+      "voskresenskaya_chronicle": "Аскый Торгъ на на Прутѣ рѣцѣ",
+      "identified_city": "Яссы"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "Романовъ торгъ на Молдовѣ",
+      "novgorod_karamzin_chronicle": "Романов торгъ на Молдовѣ",
+      "voskresenskaya_chronicle": "Романовъ Торгъ на Молдовѣ",
+      "identified_city": "Роман"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "Нѣмѣчь в горахъ",
+      "novgorod_karamzin_chronicle": "Немецъ в горах",
+      "voskresenskaya_chronicle": "Немечь въ горахъ",
+      "identified_city": "Тыргу-Нямц"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "Корочюновъ каменъ",
+      "novgorod_karamzin_chronicle": "Корочюнов каменъ",
+      "voskresenskaya_chronicle": "Корочюновъ Камень",
+      "identified_city": "Пьятра-Нямц или Крэчун"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "Сочява",
+      "novgorod_karamzin_chronicle": "Сочава",
+      "voskresenskaya_chronicle": "Сочава",
+      "identified_city": "Сучава"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "Серетъ",
+      "novgorod_karamzin_chronicle": "Серет",
+      "voskresenskaya_chronicle": "Сереть",
+      "identified_city": "Сирет"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "Баня",
+      "novgorod_karamzin_chronicle": "Хана",
+      "voskresenskaya_chronicle": "Баня",
+      "identified_city": "Байя"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "Чечюнь",
+      "novgorod_karamzin_chronicle": "Чечюнь",
+      "voskresenskaya_chronicle": "Нечюнъ",
+      "identified_city": "Чечунь"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "Коломыя",
+      "novgorod_karamzin_chronicle": "Коломыа",
+      "voskresenskaya_chronicle": "Коломыя",
+      "identified_city": "Коломыя"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "Городокъ на Черемош ѣ",
+      "novgorod_karamzin_chronicle": "Городок на Черемоши",
+      "voskresenskaya_chronicle": "Городокъ на Черемошѣ",
+      "identified_city": "Хмелёв, Вижница или Карапчов"
+    },
+    {
+      "group": "валашский",
+      "novgorod_first_chronicle": "Хотѣнь на Днѣстрѣ",
+      "novgorod_karamzin_chronicle": "на Днестрѣ Хотѣн",
+      "voskresenskaya_chronicle": "на Днѣстрѣ Хотѣнъ",
+      "identified_city": "Хотин"
+    },
+    {
+      "group": "подольский",
+      "novgorod_first_chronicle": "Каменець",
+      "novgorod_karamzin_chronicle": "Каменець",
+      "voskresenskaya_chronicle": "Камень",
+      "identified_city": "Каменец-Подольский"
+    },
+    {
+      "group": "подольский",
+      "novgorod_first_chronicle": "Иловечь",
+      "novgorod_karamzin_chronicle": "Иловецъ",
+      "voskresenskaya_chronicle": "Иловечь",
+      "identified_city": "Язловец"
+    },
+    {
+      "group": "подольский",
+      "novgorod_first_chronicle": "Браслаль",
+      "novgorod_karamzin_chronicle": "Враслаль",
+      "voskresenskaya_chronicle": "Бряславль",
+      "identified_city": "Браслав или Брацлав"
+    },
+    {
+      "group": "подольский",
+      "novgorod_first_chronicle": "Соколечь",
+      "novgorod_karamzin_chronicle": "Соколецъ",
+      "voskresenskaya_chronicle": "Соколець",
+      "identified_city": "Соколец на Южном Буге или Соколец на Ушице"
+    },
+    {
+      "group": "подольский",
+      "novgorod_first_chronicle": "Звенигород",
+      "novgorod_karamzin_chronicle": "Звенигород",
+      "voskresenskaya_chronicle": "Звенигородъ",
+      "identified_city": "Звенигородка или Дзвенигород"
+    },
+    {
+      "group": "подольский",
+      "novgorod_first_chronicle": "Черкасы",
+      "novgorod_karamzin_chronicle": "Черкасы",
+      "voskresenskaya_chronicle": "Черкасы",
+      "identified_city": "Черкассы"
+    },
+    {
+      "group": "подольский",
+      "novgorod_first_chronicle": "Черленъ",
+      "novgorod_karamzin_chronicle": "Черлен",
+      "voskresenskaya_chronicle": "Черненъ",
+      "identified_city": "Черленово близ Збаража, Червен, Червоноград или Селище"
+    },
+    {
+      "group": "подольский",
+      "novgorod_first_chronicle": "Новыи городок",
+      "novgorod_karamzin_chronicle": "Новыи городокъ",
+      "voskresenskaya_chronicle": "Новый городокъ",
+      "identified_city": "Винница, Верховка или Новое Мисто"
+    },
+    {
+      "group": "подольский",
+      "novgorod_first_chronicle": "Вѣничя",
+      "novgorod_karamzin_chronicle": "Вѣница",
+      "voskresenskaya_chronicle": "Венича",
+      "identified_city": "Винница"
+    },
+    {
+      "group": "подольский",
+      "novgorod_first_chronicle": "Скала",
+      "novgorod_karamzin_chronicle": "Скала",
+      "voskresenskaya_chronicle": "Скала",
+      "identified_city": "Скала-Подольская"
+    },
+    {
+      "group": "подольский",
+      "novgorod_first_chronicle": "Бакота",
+      "novgorod_karamzin_chronicle": "Бакста",
+      "voskresenskaya_chronicle": "Бакота",
+      "identified_city": "Бакота"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Дверенъ на Рши",
+      "novgorod_karamzin_chronicle": "Древян на Рши",
+      "voskresenskaya_chronicle": "Дверенъ на Рши",
+      "identified_city": "Дверен"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Корсунь",
+      "novgorod_karamzin_chronicle": "Корсунь",
+      "voskresenskaya_chronicle": "Корсунь",
+      "identified_city": "Корсунь-Шевченковский"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Треполь на Днепрѣ",
+      "novgorod_karamzin_chronicle": "Треполь на Днепрѣ",
+      "voskresenskaya_chronicle": "Треполь на Днѣпрѣ",
+      "identified_city": "Триполье"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Каневъ",
+      "novgorod_karamzin_chronicle": "Канев",
+      "voskresenskaya_chronicle": "Каневъ",
+      "identified_city": "Канев"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Глинескъ",
+      "novgorod_karamzin_chronicle": "Глинеск",
+      "voskresenskaya_chronicle": "Глинескъ",
+      "identified_city": "Глинск"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Переяславль Русскыи",
+      "novgorod_karamzin_chronicle": "Переяславль Рускыи",
+      "voskresenskaya_chronicle": "Переславль Русскый",
+      "identified_city": "Переяслав"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Юрьевъ",
+      "novgorod_karamzin_chronicle": "Юрьев",
+      "voskresenskaya_chronicle": "Юрьевъ",
+      "identified_city": "Юрьев"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Пересѣченъ",
+      "novgorod_karamzin_chronicle": "Пересѣчень",
+      "voskresenskaya_chronicle": "Пересѣченъ",
+      "identified_city": "Пересечен"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Василевъ на Стугнѣ",
+      "novgorod_karamzin_chronicle": "Василев на Стугнѣ",
+      "voskresenskaya_chronicle": "на Стугнѣ Василевъ",
+      "identified_city": "Васильков"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Бѣлъгород на Рпенѣ",
+      "novgorod_karamzin_chronicle": "Бѣлъгород на Рпенѣ",
+      "voskresenskaya_chronicle": "Бѣлъгородокъ на Днѣпрѣ",
+      "identified_city": "Белгород Киевский"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Чернъгород",
+      "novgorod_karamzin_chronicle": "Чернъгород",
+      "voskresenskaya_chronicle": "Черньгородъ",
+      "identified_city": "Чернев"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Киевъ деревянъ на Днепрѣ",
+      "novgorod_karamzin_chronicle": "Киев древянъ на Днепрѣ",
+      "voskresenskaya_chronicle": "Кіевъ древянъ, на Днепрѣ",
+      "identified_city": "Киев"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Вышегород",
+      "novgorod_karamzin_chronicle": "Вышегород",
+      "voskresenskaya_chronicle": "Вышегородъ",
+      "identified_city": "Вышгород"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Милославици",
+      "novgorod_karamzin_chronicle": "Милославицы",
+      "voskresenskaya_chronicle": "Мирославиць",
+      "identified_city": "Вигуровщина"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Тмуторокань",
+      "novgorod_karamzin_chronicle": "Тмуторокань",
+      "voskresenskaya_chronicle": "Тмутораканъ",
+      "identified_city": "Тмутаракань"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Острѣчьскыи",
+      "novgorod_karamzin_chronicle": "Остречьскыи",
+      "voskresenskaya_chronicle": "Остреческый",
+      "identified_city": "Остёр"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "на Деснѣ Черниговъ",
+      "novgorod_karamzin_chronicle": "на Деснѣ Чернигов",
+      "voskresenskaya_chronicle": "на Деснѣ Чръниговъ",
+      "identified_city": "Чернигов"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Омѣлники",
+      "novgorod_karamzin_chronicle": "Омелникыи",
+      "voskresenskaya_chronicle": "Омелникы",
+      "identified_city": "Омельник или Манжелия"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Сновескъ",
+      "novgorod_karamzin_chronicle": "Сновеск",
+      "voskresenskaya_chronicle": "Сновескъ",
+      "identified_city": "Сновск"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Брянескъ",
+      "novgorod_karamzin_chronicle": "Брянескъ",
+      "voskresenskaya_chronicle": "Брянческъ",
+      "identified_city": "Брянск"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Ростовець",
+      "novgorod_karamzin_chronicle": "Растовець",
+      "voskresenskaya_chronicle": "Рястовечь",
+      "identified_city": "Ростовец"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Унеятинъ",
+      "novgorod_karamzin_chronicle": "Унеятин",
+      "voskresenskaya_chronicle": "Унеятинъ",
+      "identified_city": "Ягнятин"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Новгород Сѣверьскыи",
+      "novgorod_karamzin_chronicle": "Новгород Сѣверскыи",
+      "voskresenskaya_chronicle": "Новъгородъ Сѣверьскый",
+      "identified_city": "Новгород-Северский"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Трубческъ",
+      "novgorod_karamzin_chronicle": "Трубческъ",
+      "voskresenskaya_chronicle": "Трубьческъ",
+      "identified_city": "Трубчевск"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Путивль на Сѣми",
+      "novgorod_karamzin_chronicle": "Путивль на Семи",
+      "voskresenskaya_chronicle": "Путивль на Семѣ",
+      "identified_city": "Путивль"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Рылескъ",
+      "novgorod_karamzin_chronicle": "Рылескъ",
+      "voskresenskaya_chronicle": "Рылескъ",
+      "identified_city": "Рыльск"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Курескъ на Тускорѣ",
+      "novgorod_karamzin_chronicle": "Турескъ на Тускорѣ",
+      "voskresenskaya_chronicle": "Курескъ на Тускорѣ",
+      "identified_city": "Курск"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Коршовъ на Соснѣ",
+      "novgorod_karamzin_chronicle": "Кршов на Соснѣ",
+      "voskresenskaya_chronicle": "Коршевъ на Соснѣ",
+      "identified_city": "Коршев"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "на Сулѣ Снепород",
+      "novgorod_karamzin_chronicle": "на Сулѣ Снепород",
+      "voskresenskaya_chronicle": "на Сулѣ Снегородъ",
+      "identified_city": "Снепород"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Съкнятин",
+      "novgorod_karamzin_chronicle": "Съкнянин",
+      "voskresenskaya_chronicle": "Сокнятинъ",
+      "identified_city": "Снитин"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Грошинъ",
+      "novgorod_karamzin_chronicle": "Грошин",
+      "voskresenskaya_chronicle": "Грошинъ",
+      "identified_city": "Горошин"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Чемесовъ",
+      "novgorod_karamzin_chronicle": "Чемесов",
+      "voskresenskaya_chronicle": "Чемосовъ",
+      "identified_city": "Гельмязов"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Утѣшковъ",
+      "novgorod_karamzin_chronicle": "Утѣшков",
+      "voskresenskaya_chronicle": "Утѣшковъ",
+      "identified_city": "Утешков"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Синеч",
+      "novgorod_karamzin_chronicle": "Синець",
+      "voskresenskaya_chronicle": "Синець",
+      "identified_city": "Сенча"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Кляпечь",
+      "novgorod_karamzin_chronicle": "Кляпець",
+      "voskresenskaya_chronicle": "Кляпецъ",
+      "identified_city": "близ устья Ромна или Клепачи"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Роменъ",
+      "novgorod_karamzin_chronicle": "Ромень",
+      "voskresenskaya_chronicle": "Роменъ",
+      "identified_city": "Ромны"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Ковыла",
+      "novgorod_karamzin_chronicle": "Ковыла",
+      "voskresenskaya_chronicle": "Ковыла",
+      "identified_city": ""
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Ворона",
+      "novgorod_karamzin_chronicle": "Ворона",
+      "voskresenskaya_chronicle": "Вороно",
+      "identified_city": "Новые Санжары"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Салъ",
+      "novgorod_karamzin_chronicle": "Салъ",
+      "voskresenskaya_chronicle": "Салъ",
+      "identified_city": ""
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Песьи кости",
+      "novgorod_karamzin_chronicle": "Песьи кости",
+      "voskresenskaya_chronicle": "Песьи Кости",
+      "identified_city": "близ устья Орели"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Хотѣнь на Пьслѣ",
+      "novgorod_karamzin_chronicle": "Хотѣнь на Пьслѣ",
+      "voskresenskaya_chronicle": "Хотѣнъ на Пьслѣ",
+      "identified_city": "Хотень или Гадяч"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Ничян",
+      "novgorod_karamzin_chronicle": "Ничан",
+      "voskresenskaya_chronicle": "Ничанъ",
+      "identified_city": "Ницаха"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Городище",
+      "novgorod_karamzin_chronicle": "Городище",
+      "voskresenskaya_chronicle": "Городище",
+      "identified_city": "Ворожба или другой пункт ниже по Пслу"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Лошици",
+      "novgorod_karamzin_chronicle": "Лошицы",
+      "voskresenskaya_chronicle": "Лошици",
+      "identified_city": "Боголюбово"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Биринъ",
+      "novgorod_karamzin_chronicle": "Боринь",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Бирин"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Жолважь",
+      "novgorod_karamzin_chronicle": "Можвал",
+      "voskresenskaya_chronicle": "Жолважь",
+      "identified_city": "Жолваж"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "на Воръсклѣ Хотмышль",
+      "novgorod_karamzin_chronicle": "на Ворсклѣ Хотмышль",
+      "voskresenskaya_chronicle": "на Ворсклѣ Хотмысль",
+      "identified_city": "Хотмыжск"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Чечерескъ",
+      "novgorod_karamzin_chronicle": "Чечерескъ",
+      "voskresenskaya_chronicle": "Чечерескъ",
+      "identified_city": "Чечерск"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Тетеринъ",
+      "novgorod_karamzin_chronicle": "Тетерин",
+      "voskresenskaya_chronicle": "Тетеринъ",
+      "identified_city": "Тетерино"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Попова гора",
+      "novgorod_karamzin_chronicle": "Попова гора",
+      "voskresenskaya_chronicle": "Попова гора",
+      "identified_city": "Красная Гора"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Пропошескъ",
+      "novgorod_karamzin_chronicle": "Пропошеск",
+      "voskresenskaya_chronicle": "Пропошескъ",
+      "identified_city": "Славгород"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Дроковъ",
+      "novgorod_karamzin_chronicle": "Дроков",
+      "voskresenskaya_chronicle": "Дроковъ",
+      "identified_city": "Старый Дроков"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Гомии",
+      "novgorod_karamzin_chronicle": "Гомни",
+      "voskresenskaya_chronicle": "Гомій",
+      "identified_city": "Гомель"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Рѣчиця",
+      "novgorod_karamzin_chronicle": "Рѣчица",
+      "voskresenskaya_chronicle": "Рѣчица",
+      "identified_city": "Речица"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Могилевъ",
+      "novgorod_karamzin_chronicle": "Могилев",
+      "voskresenskaya_chronicle": "Могилевъ",
+      "identified_city": "Могилёв"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Быховъ",
+      "novgorod_karamzin_chronicle": "Выховь",
+      "voskresenskaya_chronicle": "Быховъ",
+      "identified_city": "Быхов"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Лучинъ",
+      "novgorod_karamzin_chronicle": "Лучинъ",
+      "voskresenskaya_chronicle": "Лучинъ",
+      "identified_city": "Лучин"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Рогачевъ",
+      "novgorod_karamzin_chronicle": "Рогачев",
+      "voskresenskaya_chronicle": "Рогачевъ",
+      "identified_city": "Рогачёв"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Стрѣшинъ",
+      "novgorod_karamzin_chronicle": "Стрѣшин",
+      "voskresenskaya_chronicle": "Стрѣчивъ",
+      "identified_city": "Стрешин"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Любечь",
+      "novgorod_karamzin_chronicle": "Любець",
+      "voskresenskaya_chronicle": "Любець",
+      "identified_city": "Любеч"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Навозъ",
+      "novgorod_karamzin_chronicle": "Навозъ",
+      "voskresenskaya_chronicle": "Навозъ",
+      "identified_city": "Днепровское"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "на Припетѣ Чернобыль",
+      "novgorod_karamzin_chronicle": "на Припяти Чернобыль",
+      "voskresenskaya_chronicle": "на Припети Чрънабыль",
+      "identified_city": "Чернобыль"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Копыль",
+      "novgorod_karamzin_chronicle": "Копыль",
+      "voskresenskaya_chronicle": "Копылъ",
+      "identified_city": "Копыль"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Мозырь",
+      "novgorod_karamzin_chronicle": "Мозыль",
+      "voskresenskaya_chronicle": "Мозырь",
+      "identified_city": "Мозырь"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Переровъ",
+      "novgorod_karamzin_chronicle": "Переров",
+      "voskresenskaya_chronicle": "Переровъ",
+      "identified_city": "Переров"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Смѣдинъ",
+      "novgorod_karamzin_chronicle": "Смѣдынь",
+      "voskresenskaya_chronicle": "Смединъ",
+      "identified_city": "Снядин"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Туровъ",
+      "novgorod_karamzin_chronicle": "Туров",
+      "voskresenskaya_chronicle": "Туровъ",
+      "identified_city": "Туров"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "на Метлици Ивановъ",
+      "novgorod_karamzin_chronicle": "на Метлици Иванов",
+      "voskresenskaya_chronicle": "на Метлицѣ Ивановъ",
+      "identified_city": "Городец"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Вручии",
+      "novgorod_karamzin_chronicle": "Вручии",
+      "voskresenskaya_chronicle": "Вручьи",
+      "identified_city": "Овруч"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Житомель",
+      "novgorod_karamzin_chronicle": "Житомель",
+      "voskresenskaya_chronicle": "Житомель",
+      "identified_city": "Житомир"
+    },
+    {
+      "group": "киевский",
+      "novgorod_first_chronicle": "Коречь",
+      "novgorod_karamzin_chronicle": "Корець",
+      "voskresenskaya_chronicle": "Кочеречь",
+      "identified_city": "Корец"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Степань на Горыни",
+      "novgorod_karamzin_chronicle": "Степань на голынъ",
+      "voskresenskaya_chronicle": "Степанъ на Горынѣ",
+      "identified_city": "Степань"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Остро",
+      "novgorod_karamzin_chronicle": "Остро",
+      "voskresenskaya_chronicle": "Остро",
+      "identified_city": "Острог"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Хороборь",
+      "novgorod_karamzin_chronicle": "Хороборь",
+      "voskresenskaya_chronicle": "Хоробецъ",
+      "identified_city": "Хоробор"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Луческъ великыи на Стырѣ",
+      "novgorod_karamzin_chronicle": "Луческъ великыи на Стыри",
+      "voskresenskaya_chronicle": "Луческъ Великій на Стыри",
+      "identified_city": "Луцк"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Ивань на Иквѣ",
+      "novgorod_karamzin_chronicle": "Ивань на Иквѣ",
+      "voskresenskaya_chronicle": "Иванъ на Иневѣ",
+      "identified_city": "Иванье, Иваниничи или Иван"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Кременець",
+      "novgorod_karamzin_chronicle": "Кременьць",
+      "voskresenskaya_chronicle": "Кременець",
+      "identified_city": "Кременец"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Белзъ",
+      "novgorod_karamzin_chronicle": "Белзь",
+      "voskresenskaya_chronicle": "Белъзь",
+      "identified_city": "Белз"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Дубичи",
+      "novgorod_karamzin_chronicle": "Дубич",
+      "voskresenskaya_chronicle": "Дубичи",
+      "identified_city": "Дубище на Случи, Дубецко или Дубище на Стыре"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Теребовль",
+      "novgorod_karamzin_chronicle": "Теребовль",
+      "voskresenskaya_chronicle": "Теребовль",
+      "identified_city": "Теребовля"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Любно",
+      "novgorod_karamzin_chronicle": "Любно",
+      "voskresenskaya_chronicle": "Любно",
+      "identified_city": "Любомль"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Зудечевъ",
+      "novgorod_karamzin_chronicle": "Зудечев",
+      "voskresenskaya_chronicle": "Зудечевъ",
+      "identified_city": "Жидачев"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Холмъ",
+      "novgorod_karamzin_chronicle": "Холмъ",
+      "voskresenskaya_chronicle": "Холмъ",
+      "identified_city": "Хелм"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "на рѣцѣ Солонои",
+      "novgorod_karamzin_chronicle": "на рѣцѣ Солоно",
+      "voskresenskaya_chronicle": "Другабець на рѣцѣ Соленой",
+      "identified_city": "Дрогобыч"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Изборско",
+      "novgorod_karamzin_chronicle": "Изборескъ",
+      "voskresenskaya_chronicle": "Изборско",
+      "identified_city": "Изборск или Зборов"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Лвовъ великии",
+      "novgorod_karamzin_chronicle": "Лвовъ великыи",
+      "voskresenskaya_chronicle": "Лвов Великій",
+      "identified_city": "Львов"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Волынь на Бугу",
+      "novgorod_karamzin_chronicle": "Волынь на Бугу",
+      "voskresenskaya_chronicle": "Волынь на Бугу",
+      "identified_city": "Волынь"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Володимерь",
+      "novgorod_karamzin_chronicle": "Володимерь",
+      "voskresenskaya_chronicle": "Володимерь",
+      "identified_city": "Владимир"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Дорогобучь",
+      "novgorod_karamzin_chronicle": "Дорогобучь",
+      "voskresenskaya_chronicle": "Доробучь",
+      "identified_city": "Дорогобуж или Дрогобыч"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Перемышль",
+      "novgorod_karamzin_chronicle": "Перемышль",
+      "voskresenskaya_chronicle": "Перемышль",
+      "identified_city": "Пшемысль"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Перемиль",
+      "novgorod_karamzin_chronicle": "Перемиль",
+      "voskresenskaya_chronicle": "Перемиль",
+      "identified_city": "Перемиль или Боремель"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Галичь",
+      "novgorod_karamzin_chronicle": "Галич",
+      "voskresenskaya_chronicle": "Галиць",
+      "identified_city": "Галич"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Самъборъ",
+      "novgorod_karamzin_chronicle": "Самборъ",
+      "voskresenskaya_chronicle": "Самъборъ",
+      "identified_city": "Старый Самбор"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Четвертня",
+      "novgorod_karamzin_chronicle": "Четвертка",
+      "voskresenskaya_chronicle": "Четвертня",
+      "identified_city": "Четвертня"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Черторыескъ",
+      "novgorod_karamzin_chronicle": "Черторыеск",
+      "voskresenskaya_chronicle": "Чръторыескъ",
+      "identified_city": "Старый Чарторийск"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Пинескъ на Пинѣ",
+      "novgorod_karamzin_chronicle": "Пинеск на Васнѣ",
+      "voskresenskaya_chronicle": "Пинескъ на Пинѣ",
+      "identified_city": "Пинск"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Воробѣескъ на Струменѣ",
+      "novgorod_karamzin_chronicle": "Воробеескъ на Струмень",
+      "voskresenskaya_chronicle": "Воробеескъ на Струменѣ",
+      "identified_city": ""
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Берестии",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "Берестій",
+      "identified_city": "Брест или Берестовец"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Брынескъ",
+      "novgorod_karamzin_chronicle": "Брынескъ",
+      "voskresenskaya_chronicle": "Брынескъ",
+      "identified_city": "Браньск, Брынь (Ивано-Франковская область) или Брынь (Калужская область)"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Колывань",
+      "novgorod_karamzin_chronicle": "Колывань",
+      "voskresenskaya_chronicle": "Колывань",
+      "identified_city": "Клевань"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Серенескъ",
+      "novgorod_karamzin_chronicle": "Неревескъ",
+      "voskresenskaya_chronicle": "Ренескъ",
+      "identified_city": "Серенск"
+    },
+    {
+      "group": "волынский",
+      "novgorod_first_chronicle": "Свинескъ",
+      "novgorod_karamzin_chronicle": "Свинескъ",
+      "voskresenskaya_chronicle": "Свинескъ",
+      "identified_city": "Приветное"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Случескъ",
+      "novgorod_karamzin_chronicle": "Случеск",
+      "voskresenskaya_chronicle": "Случескъ",
+      "identified_city": "Слуцк"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Городець на Немнѣ",
+      "novgorod_karamzin_chronicle": "Городець на Немнѣ",
+      "voskresenskaya_chronicle": "Городець на Немнѣ",
+      "identified_city": "Гродно"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Мереч",
+      "novgorod_karamzin_chronicle": "Мерець",
+      "voskresenskaya_chronicle": "Мерець",
+      "identified_city": "Меркине"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Клѣческъ",
+      "novgorod_karamzin_chronicle": "Клѣческъ",
+      "voskresenskaya_chronicle": "Клеческъ",
+      "identified_city": "Клецк"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Керновъ",
+      "novgorod_karamzin_chronicle": "Кернов",
+      "voskresenskaya_chronicle": "Черновъ",
+      "identified_city": "Кернаве"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Ковно",
+      "novgorod_karamzin_chronicle": "Ковен",
+      "voskresenskaya_chronicle": "Ковно",
+      "identified_city": "Каунас"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Вилкомирье",
+      "novgorod_karamzin_chronicle": "Вилькомирие",
+      "voskresenskaya_chronicle": "Вилкомирье",
+      "identified_city": "Укмерге"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Моишогола",
+      "novgorod_karamzin_chronicle": "Моишила",
+      "voskresenskaya_chronicle": "Моншогола",
+      "identified_city": "Майшягала"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Вилно",
+      "novgorod_karamzin_chronicle": "Вилно",
+      "voskresenskaya_chronicle": "Вилно",
+      "identified_city": "Вильнюс"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Трокы старыи каменны",
+      "novgorod_karamzin_chronicle": "Трокы старыи камены",
+      "voskresenskaya_chronicle": "Трокы Старые камены",
+      "identified_city": "Сянейи-Тракай"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "новыи Трокы на езерѣ",
+      "novgorod_karamzin_chronicle": "новыи Трокы на озерѣ",
+      "voskresenskaya_chronicle": "Новые Трокы на озерѣ",
+      "identified_city": "Тракай"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Мѣдники каменъ",
+      "novgorod_karamzin_chronicle": "Мѣдникы каменъ",
+      "voskresenskaya_chronicle": "Медники каменъ",
+      "identified_city": "Мядининкай"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Кревъ каменъ",
+      "novgorod_karamzin_chronicle": "Кревъ камен",
+      "voskresenskaya_chronicle": "Кревъ каменъ",
+      "identified_city": "Крево"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Лошескъ",
+      "novgorod_karamzin_chronicle": "Лошескъ",
+      "voskresenskaya_chronicle": "Лошескъ",
+      "identified_city": "Лоск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Голшаны",
+      "novgorod_karamzin_chronicle": "Голшани",
+      "voskresenskaya_chronicle": "Голъшаны",
+      "identified_city": "Гольшаны"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Березуескъ",
+      "novgorod_karamzin_chronicle": "Березуескъ",
+      "voskresenskaya_chronicle": "Березуескъ",
+      "identified_city": "Березуеск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Дрютескъ",
+      "novgorod_karamzin_chronicle": "Дрютескъ",
+      "voskresenskaya_chronicle": "Друтескъ",
+      "identified_city": "Друцк"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Немиза",
+      "novgorod_karamzin_chronicle": "Немиза",
+      "voskresenskaya_chronicle": "Немиза",
+      "identified_city": "Немига"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Рша каменъ",
+      "novgorod_karamzin_chronicle": "Рша камен",
+      "voskresenskaya_chronicle": "Рша каменъ",
+      "identified_city": "Орша"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Горволь",
+      "novgorod_karamzin_chronicle": "Горволь",
+      "voskresenskaya_chronicle": "Горловъ",
+      "identified_city": "Горваль"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Свислочь",
+      "novgorod_karamzin_chronicle": "Свислоч",
+      "voskresenskaya_chronicle": "Свислоць",
+      "identified_city": "Свислочь"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Лукомль",
+      "novgorod_karamzin_chronicle": "Лукомль",
+      "voskresenskaya_chronicle": "Лукомль",
+      "identified_city": "Лукомль"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Логоско",
+      "novgorod_karamzin_chronicle": "Логоско",
+      "voskresenskaya_chronicle": "Логоско",
+      "identified_city": "Логойск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Полтескъ на Двинѣ и на Полотѣ древянъ",
+      "novgorod_karamzin_chronicle": "Олтескъ на Двинѣ и на Полотѣ древян",
+      "voskresenskaya_chronicle": "Полтескъ на Двинѣ и на Полотѣ древянъ",
+      "identified_city": "Полоцк"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Видбескъ",
+      "novgorod_karamzin_chronicle": "Видбескъ",
+      "voskresenskaya_chronicle": "Видбескъ",
+      "identified_city": "Витебск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Новыи городок Литовьскыи",
+      "novgorod_karamzin_chronicle": "Новыи городокъ литовскыи",
+      "voskresenskaya_chronicle": "Новой городокъ Литовскый",
+      "identified_city": "Новогрудок"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Оболчи",
+      "novgorod_karamzin_chronicle": "Оболчь",
+      "voskresenskaya_chronicle": "Облъче",
+      "identified_city": "Обольцы"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Лебедевъ",
+      "novgorod_karamzin_chronicle": "Лебедев",
+      "voskresenskaya_chronicle": "Лебедевъ",
+      "identified_city": "Лебедево"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Борисовъ",
+      "novgorod_karamzin_chronicle": "Борисов",
+      "voskresenskaya_chronicle": "Борисовъ",
+      "identified_city": "Борисов"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Лида",
+      "novgorod_karamzin_chronicle": "Лида",
+      "voskresenskaya_chronicle": "Лида",
+      "identified_city": "Лида"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Пуня",
+      "novgorod_karamzin_chronicle": "Пуня",
+      "voskresenskaya_chronicle": "Пуня",
+      "identified_city": "Пуня"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Любутескъ",
+      "novgorod_karamzin_chronicle": "Любутескъ",
+      "voskresenskaya_chronicle": "Люботескъ",
+      "identified_city": "Любутск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Перелаи",
+      "novgorod_karamzin_chronicle": "Перелаи",
+      "voskresenskaya_chronicle": "Перелай",
+      "identified_city": "Перлоя или Перелом"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Родно",
+      "novgorod_karamzin_chronicle": "Родно",
+      "voskresenskaya_chronicle": "Родно",
+      "identified_city": "Родня, Радунь или Родень"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Мѣнескъ",
+      "novgorod_karamzin_chronicle": "Менескъ",
+      "voskresenskaya_chronicle": "Менескъ",
+      "identified_city": "Минск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Мченескъ",
+      "novgorod_karamzin_chronicle": "Мченескъ",
+      "voskresenskaya_chronicle": "Мченескъ",
+      "identified_city": "Мценск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Ижеславль",
+      "novgorod_karamzin_chronicle": "Ижеслаль",
+      "voskresenskaya_chronicle": "Ижеславль",
+      "identified_city": "Заславль, Ижеславль или Сеславль"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Торопець древянъ",
+      "novgorod_karamzin_chronicle": "Торопець древян",
+      "voskresenskaya_chronicle": "Торопѣць древянъ",
+      "identified_city": "Торопец"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Городно",
+      "novgorod_karamzin_chronicle": "Городно",
+      "voskresenskaya_chronicle": "Городно",
+      "identified_city": "Гродно"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Мащинъ",
+      "novgorod_karamzin_chronicle": "Мащинъ",
+      "voskresenskaya_chronicle": "Мащинъ",
+      "identified_city": "Мощины"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Бѣлаа",
+      "novgorod_karamzin_chronicle": "Бѣлаа",
+      "voskresenskaya_chronicle": "Бѣлаа",
+      "identified_city": "Белый"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Морева",
+      "novgorod_karamzin_chronicle": "Морева",
+      "voskresenskaya_chronicle": "Морева",
+      "identified_city": "Марёво"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Воротынескъ",
+      "novgorod_karamzin_chronicle": "Воротынескъ",
+      "voskresenskaya_chronicle": "Воротынескъ",
+      "identified_city": "Воротынск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Шернескъ",
+      "novgorod_karamzin_chronicle": "Шернескъ",
+      "voskresenskaya_chronicle": "Шернескъ",
+      "identified_city": "Серенск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Девягорескъ",
+      "novgorod_karamzin_chronicle": "Девягорескъ",
+      "voskresenskaya_chronicle": "Деревягорескъ",
+      "identified_city": "Девягорск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Кпертуевъ",
+      "novgorod_karamzin_chronicle": "Кпертуев",
+      "voskresenskaya_chronicle": "Копертуевъ",
+      "identified_city": ""
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Въстиобачерь",
+      "novgorod_karamzin_chronicle": "Въстиобачерь",
+      "voskresenskaya_chronicle": "Восътиобачерь",
+      "identified_city": "Восты"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Божескъ",
+      "novgorod_karamzin_chronicle": "Божескъ",
+      "voskresenskaya_chronicle": "Божескъ",
+      "identified_city": "Буск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Мѣзескъ",
+      "novgorod_karamzin_chronicle": "Мѣзескъ",
+      "voskresenskaya_chronicle": "Мѣзескъ",
+      "identified_city": "Мезецк"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Мѣщескъ",
+      "novgorod_karamzin_chronicle": "Мещерескъ",
+      "voskresenskaya_chronicle": "Мещескъ",
+      "identified_city": "Мещовск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Масалескъ",
+      "novgorod_karamzin_chronicle": "Масалескъ",
+      "voskresenskaya_chronicle": "Мосалескъ",
+      "identified_city": "Мосальск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Онузѣ",
+      "novgorod_karamzin_chronicle": "Онузѣ",
+      "voskresenskaya_chronicle": "Онузе",
+      "identified_city": "Никольское или Яблоновец"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Оболенескъ",
+      "novgorod_karamzin_chronicle": "Оболенеск",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Оболенск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Сутѣскъ",
+      "novgorod_karamzin_chronicle": "Сутескъ",
+      "voskresenskaya_chronicle": "Сутескъ",
+      "identified_city": "Сутоки или Сутейск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Ясенець",
+      "novgorod_karamzin_chronicle": "Ясенець",
+      "voskresenskaya_chronicle": "Ясенець",
+      "identified_city": "Ясенки (сельское поселение «Деревня Редькино»)"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Острѣе",
+      "novgorod_karamzin_chronicle": "Острѣе",
+      "voskresenskaya_chronicle": "Стрѣе",
+      "identified_city": "Острино или Острий"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Микулинъ",
+      "novgorod_karamzin_chronicle": "Микулин",
+      "voskresenskaya_chronicle": "Микулинъ",
+      "identified_city": "Микулино или Микулинцы"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Стародубъ на Ланѣ",
+      "novgorod_karamzin_chronicle": "Стародубь на Лани",
+      "voskresenskaya_chronicle": "Стародубъ на Мнѣ",
+      "identified_city": "Стародуб"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Мьглинъ",
+      "novgorod_karamzin_chronicle": "Мглинъ",
+      "voskresenskaya_chronicle": "Меглинъ",
+      "identified_city": "Мглин"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Кричевъ",
+      "novgorod_karamzin_chronicle": "Кричев",
+      "voskresenskaya_chronicle": "Кричевъ",
+      "identified_city": "Кричев"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Козелескъ",
+      "novgorod_karamzin_chronicle": "Козелескъ",
+      "voskresenskaya_chronicle": "Козелескъ",
+      "identified_city": "Козельск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Рыбческъ",
+      "novgorod_karamzin_chronicle": "Рыбческъ",
+      "voskresenskaya_chronicle": "Рыбческъ",
+      "identified_city": ""
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Словѣнескъ",
+      "novgorod_karamzin_chronicle": "Словенескъ",
+      "voskresenskaya_chronicle": "Словенескъ",
+      "identified_city": "Словенск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Серпѣескъ",
+      "novgorod_karamzin_chronicle": "Серпѣеск",
+      "voskresenskaya_chronicle": "Серпѣескъ",
+      "identified_city": "Серпейск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Голотическъ",
+      "novgorod_karamzin_chronicle": "Голотическъ",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Голотическ"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Шюмескъ",
+      "novgorod_karamzin_chronicle": "Шумескъ",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Шумскас или Шумск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Олешескъ",
+      "novgorod_karamzin_chronicle": "Олешескъ",
+      "voskresenskaya_chronicle": "Олешескъ",
+      "identified_city": "Олешье"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Муравинъ",
+      "novgorod_karamzin_chronicle": "Муравин",
+      "voskresenskaya_chronicle": "Муравинъ",
+      "identified_city": "Муравица"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Деревескъ",
+      "novgorod_karamzin_chronicle": "Деревескъ",
+      "voskresenskaya_chronicle": "Древескъ",
+      "identified_city": "Деревянное"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Изборескъ",
+      "novgorod_karamzin_chronicle": "Изборескъ",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Изборск"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Вѣверескъ",
+      "novgorod_karamzin_chronicle": "Вѣверескъ",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Костенево или близ Ваверки"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Мерескъ",
+      "novgorod_karamzin_chronicle": "Мерескъ",
+      "voskresenskaya_chronicle": "Морескъ",
+      "identified_city": "в позднейшем Старицком уезде"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Пустаа Ржова",
+      "novgorod_karamzin_chronicle": "Пустаа Ржова",
+      "voskresenskaya_chronicle": "Пустая Ржева",
+      "identified_city": "Новоржев"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "на Волгѣ Мелечя",
+      "novgorod_karamzin_chronicle": "на Волзѣ Мелеча",
+      "voskresenskaya_chronicle": "на Волгѣ Мелеча",
+      "identified_city": "возможно, речь идёт о двух пунктах — Волго (Заручевье) и Мелеча"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Селукъ",
+      "novgorod_karamzin_chronicle": "Селукъ",
+      "voskresenskaya_chronicle": "Селунь",
+      "identified_city": "Вселуки"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Въсвято",
+      "novgorod_karamzin_chronicle": "Всвято",
+      "voskresenskaya_chronicle": "Восвято",
+      "identified_city": "Усвяты"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Зижеч",
+      "novgorod_karamzin_chronicle": "Зижець",
+      "voskresenskaya_chronicle": "Жижець",
+      "identified_city": "Жижец"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Ерусалимь",
+      "novgorod_karamzin_chronicle": "Иерусалим",
+      "voskresenskaya_chronicle": "Іерусалимъ",
+      "identified_city": "Ерусалимская слободка в Кашине или Ерусалимка"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Ржищевъ",
+      "novgorod_karamzin_chronicle": "Ржищев",
+      "voskresenskaya_chronicle": "Ржищевъ",
+      "identified_city": ""
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Бѣлобережье",
+      "novgorod_karamzin_chronicle": "Бѣлобережье",
+      "voskresenskaya_chronicle": "Бѣлобережье",
+      "identified_city": "на Южном Буге"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Самара",
+      "novgorod_karamzin_chronicle": "Самара",
+      "voskresenskaya_chronicle": "Самара",
+      "identified_city": "на реке Самаре"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Броницаревъ",
+      "novgorod_karamzin_chronicle": "Броницарев",
+      "voskresenskaya_chronicle": "Броницаревъ",
+      "identified_city": ""
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Осѣченъ",
+      "novgorod_karamzin_chronicle": "Осѣчень",
+      "voskresenskaya_chronicle": "Отсѣченъ",
+      "identified_city": "Осечен"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Рясна",
+      "novgorod_karamzin_chronicle": "Рясна",
+      "voskresenskaya_chronicle": "Рясна",
+      "identified_city": "Рясня"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Туръ",
+      "novgorod_karamzin_chronicle": "Туръ",
+      "voskresenskaya_chronicle": "Туръ",
+      "identified_city": "Покровское"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Копорья на Порозѣ",
+      "novgorod_karamzin_chronicle": "Копорья на Порозѣ",
+      "voskresenskaya_chronicle": "на Порозѣ Копорья",
+      "identified_city": "Копорье"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Карачевъ",
+      "novgorod_karamzin_chronicle": "Карачевъ",
+      "voskresenskaya_chronicle": "Торачевъ",
+      "identified_city": "Карачев"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Торуса",
+      "novgorod_karamzin_chronicle": "Торуса",
+      "voskresenskaya_chronicle": "Торуса",
+      "identified_city": "Тарусы или Таруса"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Тудъ",
+      "novgorod_karamzin_chronicle": "Тудъ",
+      "voskresenskaya_chronicle": "Тудъ",
+      "identified_city": "Туд"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Сижка",
+      "novgorod_karamzin_chronicle": "Сижка",
+      "voskresenskaya_chronicle": "Сишка",
+      "identified_city": "Сижка"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Горышонъ",
+      "novgorod_karamzin_chronicle": "Горышен",
+      "voskresenskaya_chronicle": "Горышонъ",
+      "identified_city": "Горышин"
+    },
+    {
+      "group": "литовский",
+      "novgorod_first_chronicle": "Лукы",
+      "novgorod_karamzin_chronicle": "Лукы",
+      "voskresenskaya_chronicle": "Лукы",
+      "identified_city": "погост Лукомо близ деревни Колокольцово или Великие Луки"
+    },
+    {
+      "group": "смоленский",
+      "novgorod_first_chronicle": "Смолнескъ на Днепрѣ",
+      "novgorod_karamzin_chronicle": "Смоленескъ на Днепрѣ",
+      "voskresenskaya_chronicle": "Смоленескъ на Днѣпрѣ",
+      "identified_city": "Смоленск"
+    },
+    {
+      "group": "смоленский",
+      "novgorod_first_chronicle": "Елно на Имѣ",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "Елна",
+      "identified_city": "Ельня"
+    },
+    {
+      "group": "смоленский",
+      "novgorod_first_chronicle": "Вязма",
+      "novgorod_karamzin_chronicle": "Вязма",
+      "voskresenskaya_chronicle": "Вязьма",
+      "identified_city": "Вязьма"
+    },
+    {
+      "group": "смоленский",
+      "novgorod_first_chronicle": "Дорогобужь",
+      "novgorod_karamzin_chronicle": "Доробуж",
+      "voskresenskaya_chronicle": "Дорогобужь",
+      "identified_city": "Дорогобуж"
+    },
+    {
+      "group": "смоленский",
+      "novgorod_first_chronicle": "Мьстиславеч",
+      "novgorod_karamzin_chronicle": "Мстиславець",
+      "voskresenskaya_chronicle": "Мстиславець",
+      "identified_city": "Мстиславец"
+    },
+    {
+      "group": "смоленский",
+      "novgorod_first_chronicle": "Мстиславъ на Вехрѣ",
+      "novgorod_karamzin_chronicle": "Мстислав на Вехрѣ",
+      "voskresenskaya_chronicle": "Мьстиславъ на Вехрѣ",
+      "identified_city": "Мстиславль"
+    },
+    {
+      "group": "смоленский",
+      "novgorod_first_chronicle": "Оболенескъ",
+      "novgorod_karamzin_chronicle": "Оболенескъ",
+      "voskresenskaya_chronicle": "Оболенескъ",
+      "identified_city": "Оболенск или Болонеск (Никольское)"
+    },
+    {
+      "group": "смоленский",
+      "novgorod_first_chronicle": "Козелескъ",
+      "novgorod_karamzin_chronicle": "Козелескъ",
+      "voskresenskaya_chronicle": "Козелескъ",
+      "identified_city": "Козельск или Ивановское"
+    },
+    {
+      "group": "смоленский",
+      "novgorod_first_chronicle": "Вятическъ",
+      "novgorod_karamzin_chronicle": "Вятическъ",
+      "voskresenskaya_chronicle": "Вятическъ",
+      "identified_city": "Вятическ"
+    },
+    {
+      "group": "смоленский",
+      "novgorod_first_chronicle": "Ржавескъ",
+      "novgorod_karamzin_chronicle": "Ржавескъ",
+      "voskresenskaya_chronicle": "Ржавескъ",
+      "identified_city": "Вержавск"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Рязань старая на Оцѣ",
+      "novgorod_karamzin_chronicle": "Рязань Старая на Оцѣ",
+      "voskresenskaya_chronicle": "Резань стараа на Оцѣ",
+      "identified_city": "Старая Рязань"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "новыи городок Олговъ на усть Пронѣ",
+      "novgorod_karamzin_chronicle": "новыи городокъ Олговь на усть Пронѣ",
+      "voskresenskaya_chronicle": "новый городокъ Олговъ на усть Пронѣ",
+      "identified_city": "Новый Ольгов"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Пронескъ",
+      "novgorod_karamzin_chronicle": "Пронескъ",
+      "voskresenskaya_chronicle": "Пронескъ",
+      "identified_city": "Пронск"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Торческъ",
+      "novgorod_karamzin_chronicle": "Торческъ",
+      "voskresenskaya_chronicle": "Торческъ",
+      "identified_city": "Торческ, Торчино или другие пункты (деревня Торкина Каменского стана, пустошь Торчково Пехлецкого стана)"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Воино",
+      "novgorod_karamzin_chronicle": "Воино",
+      "voskresenskaya_chronicle": "Воино",
+      "identified_city": "Воино"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Шиловъ",
+      "novgorod_karamzin_chronicle": "Шилов",
+      "voskresenskaya_chronicle": "Шиловъ",
+      "identified_city": "Шилово"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Старыи Лвовъ",
+      "novgorod_karamzin_chronicle": "Старыи Лвовъ",
+      "voskresenskaya_chronicle": "Старый Лвовъ",
+      "identified_city": "Льгово"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Глѣбовъ",
+      "novgorod_karamzin_chronicle": "Глѣбов",
+      "voskresenskaya_chronicle": "Глѣбовъ",
+      "identified_city": "Глебово-Городище, Глебово или Борисов-Глебов"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Зарѣческъ",
+      "novgorod_karamzin_chronicle": "Засѣческъ",
+      "voskresenskaya_chronicle": "Зарѣческъ",
+      "identified_city": "Спасск-Рязанский или Заречье"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Переяславль на Трубежѣ",
+      "novgorod_karamzin_chronicle": "Переяславль на Трубежи",
+      "voskresenskaya_chronicle": "Переславль на Трубежѣ",
+      "identified_city": "Рязань"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Михаиловъ",
+      "novgorod_karamzin_chronicle": "Михаилов",
+      "voskresenskaya_chronicle": "Михайловъ",
+      "identified_city": "Михайлов"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Перевитескъ",
+      "novgorod_karamzin_chronicle": "Перевитескъ",
+      "voskresenskaya_chronicle": "Перевитескъ",
+      "identified_city": "Перевитск"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Шипино",
+      "novgorod_karamzin_chronicle": "Шипино",
+      "voskresenskaya_chronicle": "Шипино",
+      "identified_city": ""
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Ростиславль",
+      "novgorod_karamzin_chronicle": "Ростиславль",
+      "voskresenskaya_chronicle": "Ростиславль",
+      "identified_city": "Ростиславль Рязанский"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Веневъ",
+      "novgorod_karamzin_chronicle": "Веневь",
+      "voskresenskaya_chronicle": "Веневъ",
+      "identified_city": "Венёв"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Тѣшиловъ",
+      "novgorod_karamzin_chronicle": "Тѣшилов",
+      "voskresenskaya_chronicle": "Тѣшиловъ",
+      "identified_city": "Тешилов"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Крилатескъ",
+      "novgorod_karamzin_chronicle": "Крылатескъ",
+      "voskresenskaya_chronicle": "Крилатескъ",
+      "identified_city": ""
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Неринескъ",
+      "novgorod_karamzin_chronicle": "Неринескъ",
+      "voskresenskaya_chronicle": "Неринескъ",
+      "identified_city": "Неринск"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Кулатескъ",
+      "novgorod_karamzin_chronicle": "Кулатескъ",
+      "voskresenskaya_chronicle": "Кумтескъ",
+      "identified_city": "Колтеск"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Рославль Польскыи",
+      "novgorod_karamzin_chronicle": "Рослал Полскыи",
+      "voskresenskaya_chronicle": "Рославль Полскый",
+      "identified_city": "Лаптево"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Свинескъ",
+      "novgorod_karamzin_chronicle": "Свинескъ",
+      "voskresenskaya_chronicle": "Свинескъ",
+      "identified_city": "Свинеск"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Новгородок на Осетрѣ",
+      "novgorod_karamzin_chronicle": "Новогородок на Осетрѣ",
+      "voskresenskaya_chronicle": "Новъгородокъ на Осетрѣ",
+      "identified_city": "Зарайск или Городна"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Бобруескъ",
+      "novgorod_karamzin_chronicle": "Бобруескъ",
+      "voskresenskaya_chronicle": "Бобруескъ",
+      "identified_city": "Бобруйск или Новое Село"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Дубечинъ",
+      "novgorod_karamzin_chronicle": "Дубочень",
+      "voskresenskaya_chronicle": "Дубеченъ",
+      "identified_city": ""
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "на Плавѣ Микитинъ",
+      "novgorod_karamzin_chronicle": "на Плави Микитин",
+      "voskresenskaya_chronicle": "на Павлѣ Никитинъ",
+      "identified_city": "Крапивна"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Вердеревъ",
+      "novgorod_karamzin_chronicle": "Вердерев",
+      "voskresenskaya_chronicle": "Вердеревъ",
+      "identified_city": "Вердерево или Городецкое"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Ломихвостъ",
+      "novgorod_karamzin_chronicle": "Ломихвостъ",
+      "voskresenskaya_chronicle": "Ломихвостъ",
+      "identified_city": "Городецкое или Скопин"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "въ верхъ Дону Дубокъ",
+      "novgorod_karamzin_chronicle": "вверхъ по Дону Дубок",
+      "voskresenskaya_chronicle": "въ верху Дону Дубокъ",
+      "identified_city": "Дубки, Стрешнево или Устье"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Корникѣ",
+      "novgorod_karamzin_chronicle": "Корники",
+      "voskresenskaya_chronicle": "Корникѣ",
+      "identified_city": "Корнике"
+    },
+    {
+      "group": "рязанский",
+      "novgorod_first_chronicle": "Урюпескъ",
+      "novgorod_karamzin_chronicle": "Урпеск",
+      "voskresenskaya_chronicle": "Урюпискъ",
+      "identified_city": "Урюпинск"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Мещерьское",
+      "novgorod_karamzin_chronicle": "Мещерское",
+      "voskresenskaya_chronicle": "Мещерьское",
+      "identified_city": "Касимов, волость Мещерка на Цне или Горбатов"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Камена могыла на Дъснѣ",
+      "novgorod_karamzin_chronicle": "Камена могыла на Дъснѣ",
+      "voskresenskaya_chronicle": "Камена Могила на Дснѣ",
+      "identified_city": "в низовьях Цны или Андреев городок (Темгеневское городище)"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Муромъ на Оцѣ",
+      "novgorod_karamzin_chronicle": "Муром на Оцѣ",
+      "voskresenskaya_chronicle": "Муромъ на Оцѣ",
+      "identified_city": "Муром"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Стародубъ Вочьскыи",
+      "novgorod_karamzin_chronicle": "Стародуб Воцкии",
+      "voskresenskaya_chronicle": "Стародубь Волоцкій",
+      "identified_city": "Стародуб Воцкий"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "другыи Стародубъ на Клязмѣ",
+      "novgorod_karamzin_chronicle": "другыи Стародубъ на Клязмѣ",
+      "voskresenskaya_chronicle": "другый Стародубъ на Клязмѣ",
+      "identified_city": "Стародуб на Клязьме"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Ярополчь",
+      "novgorod_karamzin_chronicle": "Ярополчь",
+      "voskresenskaya_chronicle": "Ерополчь",
+      "identified_city": "Ярополч Залесский"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Гороховець",
+      "novgorod_karamzin_chronicle": "Гороховец",
+      "voskresenskaya_chronicle": "Гороховець",
+      "identified_city": "Гороховец"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Бережечь",
+      "novgorod_karamzin_chronicle": "Бережець",
+      "voskresenskaya_chronicle": "Бережець",
+      "identified_city": "Бережец"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Новгород Нижнии",
+      "novgorod_karamzin_chronicle": "Новгород Нижнии",
+      "voskresenskaya_chronicle": "Новъгородъ Нижній каменъ",
+      "identified_city": "Нижний Новгород"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Куръмышь на Сурѣ",
+      "novgorod_karamzin_chronicle": "Курмышль на Сурѣ",
+      "voskresenskaya_chronicle": "Куръмышь на Сурѣ",
+      "identified_city": "Курмыш"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Вятка",
+      "novgorod_karamzin_chronicle": "Вятка",
+      "voskresenskaya_chronicle": "Вятка",
+      "identified_city": "Киров"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Городець",
+      "novgorod_karamzin_chronicle": "Городець",
+      "voskresenskaya_chronicle": "Городець",
+      "identified_city": "Городец"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Юрьевеч",
+      "novgorod_karamzin_chronicle": "Юрьевець",
+      "voskresenskaya_chronicle": "Юрьевець",
+      "identified_city": "Юрьевец"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Унжа",
+      "novgorod_karamzin_chronicle": "Унжа",
+      "voskresenskaya_chronicle": "Уньжа",
+      "identified_city": "Унжа"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Плесо",
+      "novgorod_karamzin_chronicle": "Плесо",
+      "voskresenskaya_chronicle": "Плесо",
+      "identified_city": "Плёс"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Кострома",
+      "novgorod_karamzin_chronicle": "Кострома",
+      "voskresenskaya_chronicle": "Кострома",
+      "identified_city": "Кострома"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Устьюгъ",
+      "novgorod_karamzin_chronicle": "Устьюгъ",
+      "voskresenskaya_chronicle": "Устюга",
+      "identified_city": "Великий Устюг"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Вологда",
+      "novgorod_karamzin_chronicle": "Вологда",
+      "voskresenskaya_chronicle": "Вологда",
+      "identified_city": "Вологда"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "на Бѣлѣ озерѣ два городка",
+      "novgorod_karamzin_chronicle": "на Бѣлѣ озѣре два городка",
+      "voskresenskaya_chronicle": "на Бѣлѣозерѣ два городка",
+      "identified_city": "Каргополь и Карголом"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "на Молозѣ Городець",
+      "novgorod_karamzin_chronicle": "на Молозѣ Городець",
+      "voskresenskaya_chronicle": "на Молозѣ Городець",
+      "identified_city": "Холопий городок или Молога"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Ярославль",
+      "novgorod_karamzin_chronicle": "Ярославль",
+      "voskresenskaya_chronicle": "Ярославль",
+      "identified_city": "Ярославль"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Ростовъ",
+      "novgorod_karamzin_chronicle": "Ростов",
+      "voskresenskaya_chronicle": "Ростовъ",
+      "identified_city": "Ростов"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Юрьевъ Польскыи",
+      "novgorod_karamzin_chronicle": "Юрьевъ Полскыи",
+      "voskresenskaya_chronicle": "Юрьевъ Полской",
+      "identified_city": "Юрьев-Польский"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Мстиславль",
+      "novgorod_karamzin_chronicle": "Мстислав",
+      "voskresenskaya_chronicle": "Мстиславль",
+      "identified_city": "Мстиславль"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Суждаль",
+      "novgorod_karamzin_chronicle": "Суждаль",
+      "voskresenskaya_chronicle": "Суздаль",
+      "identified_city": "Суздаль"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Шумьскыи",
+      "novgorod_karamzin_chronicle": "Шюмескыи",
+      "voskresenskaya_chronicle": "Шумьскый",
+      "identified_city": "Шуя или Шумск"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Несвѣжьскыи",
+      "novgorod_karamzin_chronicle": "Несвѣжьскыи",
+      "voskresenskaya_chronicle": "Несвѣжьскый",
+      "identified_city": ""
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Боголюбое",
+      "novgorod_karamzin_chronicle": "Бголюе",
+      "voskresenskaya_chronicle": "Боголюбое",
+      "identified_city": "Боголюбово"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Володимерь",
+      "novgorod_karamzin_chronicle": "Володимерь",
+      "voskresenskaya_chronicle": "Володимерь",
+      "identified_city": "Владимир"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Клѣщинъ",
+      "novgorod_karamzin_chronicle": "Клещин",
+      "voskresenskaya_chronicle": "Клѣщинъ",
+      "identified_city": "Клещин"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Переяславль",
+      "novgorod_karamzin_chronicle": "Переяславль",
+      "voskresenskaya_chronicle": "Переяславль",
+      "identified_city": "Переславль-Залесский"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Дмитровъ",
+      "novgorod_karamzin_chronicle": "Дмитров",
+      "voskresenskaya_chronicle": "Дмитровъ",
+      "identified_city": "Дмитров"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Москва каменъ",
+      "novgorod_karamzin_chronicle": "Москва каменъ",
+      "voskresenskaya_chronicle": "Москва камена",
+      "identified_city": "Москва"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Можаескъ",
+      "novgorod_karamzin_chronicle": "Можаескъ",
+      "voskresenskaya_chronicle": "Можайскъ",
+      "identified_city": "Можайск"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Звенигород",
+      "novgorod_karamzin_chronicle": "Звенигород",
+      "voskresenskaya_chronicle": "Звенигородъ",
+      "identified_city": "Звенигород"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Волокъ Ламьскыи",
+      "novgorod_karamzin_chronicle": "Волокъ Ламскыи",
+      "voskresenskaya_chronicle": "Волокъ Ламъскый",
+      "identified_city": "Волоколамск"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Руза",
+      "novgorod_karamzin_chronicle": "Руза",
+      "voskresenskaya_chronicle": "Руза",
+      "identified_city": "Руза"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Коломно на Оцѣ",
+      "novgorod_karamzin_chronicle": "Коломно на Оцѣ",
+      "voskresenskaya_chronicle": "Коломна на Оцѣ",
+      "identified_city": "Коломна"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Романовъ",
+      "novgorod_karamzin_chronicle": "Романов",
+      "voskresenskaya_chronicle": "Романовъ",
+      "identified_city": "Тутаев"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Серпоховъ",
+      "novgorod_karamzin_chronicle": "Серпухов",
+      "voskresenskaya_chronicle": "Серпуховъ",
+      "identified_city": "Серпухов"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Высоцкий монастырь"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Новыи городок",
+      "novgorod_karamzin_chronicle": "Новыи городок",
+      "voskresenskaya_chronicle": "Новый городокъ",
+      "identified_city": "Кислино"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Лужа",
+      "novgorod_karamzin_chronicle": "Лужа",
+      "voskresenskaya_chronicle": "Лужа",
+      "identified_city": "Малоярославец или другой пункт на реке Луже"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Боровескъ",
+      "novgorod_karamzin_chronicle": "Боровескъ",
+      "voskresenskaya_chronicle": "Боровескъ",
+      "identified_city": "Боровск"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Болонескъ",
+      "novgorod_karamzin_chronicle": "Боленескъ",
+      "voskresenskaya_chronicle": "Боленескъ",
+      "identified_city": "Никольское, Оболенск или Городище"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Одоевъ",
+      "novgorod_karamzin_chronicle": "Одоев",
+      "voskresenskaya_chronicle": "Одоевъ",
+      "identified_city": "Одоев"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "Белев",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Белёв"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "Лихвин",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Чекалин"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Любутескъ",
+      "novgorod_karamzin_chronicle": "Любутеск",
+      "voskresenskaya_chronicle": "Люботескъ",
+      "identified_city": "Любутск"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Новосиль",
+      "novgorod_karamzin_chronicle": "Новосиль",
+      "voskresenskaya_chronicle": "Новосиль",
+      "identified_city": "Новосиль"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Курескъ",
+      "novgorod_karamzin_chronicle": "Курескь",
+      "voskresenskaya_chronicle": "Курескъ",
+      "identified_city": "Курск"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Верея на Поротвѣ",
+      "novgorod_karamzin_chronicle": "Верея на Поротве",
+      "voskresenskaya_chronicle": "Верея на Поротвѣ",
+      "identified_city": "Верея"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Новгородок",
+      "novgorod_karamzin_chronicle": "Новгородок",
+      "voskresenskaya_chronicle": "Новъгородокъ",
+      "identified_city": "Погорелое Городище"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Галичь",
+      "novgorod_karamzin_chronicle": "Галич",
+      "voskresenskaya_chronicle": "Галиць",
+      "identified_city": "Галич"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Чухлома"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Кличень",
+      "novgorod_karamzin_chronicle": "Кличень",
+      "voskresenskaya_chronicle": "Кличень",
+      "identified_city": "Кличень"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Ржова",
+      "novgorod_karamzin_chronicle": "Ржова",
+      "voskresenskaya_chronicle": "Ржева",
+      "identified_city": "Ржев"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Бѣжицкыи вѣрхъ",
+      "novgorod_karamzin_chronicle": "Бѣжицкий Верх",
+      "voskresenskaya_chronicle": "Бѣжецкой Връхъ",
+      "identified_city": "Бежицы или Бежецк"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Новгород великии",
+      "novgorod_karamzin_chronicle": "Новгород Великыи",
+      "voskresenskaya_chronicle": "Новъгородъ Великый",
+      "identified_city": "Великий Новгород"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Ладога каменъ",
+      "novgorod_karamzin_chronicle": "Ладога камян",
+      "voskresenskaya_chronicle": "Ладога каменъ",
+      "identified_city": "Старая Ладога"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Орѣшекъ",
+      "novgorod_karamzin_chronicle": "Орѣшок камян",
+      "voskresenskaya_chronicle": "Орѣшокъ каменъ",
+      "identified_city": "Орешек"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Ивангород"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Корѣльскыи",
+      "novgorod_karamzin_chronicle": "Корѣлскыи",
+      "voskresenskaya_chronicle": "Корѣльскій",
+      "identified_city": "Корела"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Тиверьскии",
+      "novgorod_karamzin_chronicle": "Тиверскыи",
+      "voskresenskaya_chronicle": "Тиверьскій",
+      "identified_city": "Тиверск"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "за Волоком на Колмогорах",
+      "novgorod_karamzin_chronicle": "за Волоком на Колмогорах",
+      "voskresenskaya_chronicle": "за Волокомъ на Колмогорахъ",
+      "identified_city": "Холмогоры"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "въ Ѣмцѣ",
+      "novgorod_karamzin_chronicle": "вь Емци",
+      "voskresenskaya_chronicle": "во Емцѣ",
+      "identified_city": "Емецк"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "на Вагѣ",
+      "novgorod_karamzin_chronicle": "на Ваги",
+      "voskresenskaya_chronicle": "на Вагѣ",
+      "identified_city": "Шенкурск"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Орлѣчь",
+      "novgorod_karamzin_chronicle": "Орлець",
+      "voskresenskaya_chronicle": "Орлець",
+      "identified_city": "Орлец"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "Тверь",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Тверь"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Торжокъ",
+      "novgorod_karamzin_chronicle": "Торжокъ",
+      "voskresenskaya_chronicle": "Торжекъ",
+      "identified_city": "Торжок"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Дѣмяна",
+      "novgorod_karamzin_chronicle": "Дѣмян",
+      "voskresenskaya_chronicle": "Демяна",
+      "identified_city": "Пески или Демянск"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Молвотицѣ",
+      "novgorod_karamzin_chronicle": "Молвотици",
+      "voskresenskaya_chronicle": "Молвотици",
+      "identified_city": "Молвотицы"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Березовечь",
+      "novgorod_karamzin_chronicle": "Березовець",
+      "voskresenskaya_chronicle": "Березовець",
+      "identified_city": "Березовец"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Стержь",
+      "novgorod_karamzin_chronicle": "Стержь",
+      "voskresenskaya_chronicle": "Стержь",
+      "identified_city": "Стерж"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Морева",
+      "novgorod_karamzin_chronicle": "Морева",
+      "voskresenskaya_chronicle": "Морева",
+      "identified_city": "Марёво"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Велиль",
+      "novgorod_karamzin_chronicle": "Велила",
+      "voskresenskaya_chronicle": "Велилъ",
+      "identified_city": "Велилы"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Лукы",
+      "novgorod_karamzin_chronicle": "Лукы",
+      "voskresenskaya_chronicle": "Лукы",
+      "identified_city": "Великие Луки"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Руса",
+      "novgorod_karamzin_chronicle": "Руса",
+      "voskresenskaya_chronicle": "Руса",
+      "identified_city": "Старая Русса"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Куръ на Ловоти",
+      "novgorod_karamzin_chronicle": "Куръ на Ловоти",
+      "voskresenskaya_chronicle": "Курь на Ловоти",
+      "identified_city": "Курско"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Копорья каменъ",
+      "novgorod_karamzin_chronicle": "Копорья камян",
+      "voskresenskaya_chronicle": "Копоріа каменъ",
+      "identified_city": "Копорье"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Яма каменъ на Лугѣ",
+      "novgorod_karamzin_chronicle": "Яма камен на Лугѣ",
+      "voskresenskaya_chronicle": "Ма каменъ на Лугѣ",
+      "identified_city": "Ям"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "на Шолонѣ Порховъ каменъ",
+      "novgorod_karamzin_chronicle": "на Шолонѣ Порхов камен",
+      "voskresenskaya_chronicle": "на Шолонѣ Порховъ камень",
+      "identified_city": "Порхов"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Опока",
+      "novgorod_karamzin_chronicle": "Опока",
+      "voskresenskaya_chronicle": "Опока",
+      "identified_city": "Опочка или Опоки"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Высокое",
+      "novgorod_karamzin_chronicle": "Высокое",
+      "voskresenskaya_chronicle": "Высокое",
+      "identified_city": "Дедовичи или Городок"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Вышегород",
+      "novgorod_karamzin_chronicle": "Вышегород",
+      "voskresenskaya_chronicle": "Вышегородъ",
+      "identified_city": "Вышегород в Шелонской пятине или Вышегород на Протве"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Кошкин",
+      "novgorod_karamzin_chronicle": "Кошкин",
+      "voskresenskaya_chronicle": "Кошкинъ",
+      "identified_city": "Подгородье (Славковская волость)"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Псковъ каменъ о четырехъ стѣнъ",
+      "novgorod_karamzin_chronicle": "Псков камен о четырех стѣнах",
+      "voskresenskaya_chronicle": "Псковъ каменъ о четырехъ стѣнахъ",
+      "identified_city": "Псков"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Изборьско камен",
+      "novgorod_karamzin_chronicle": "Изборско камен",
+      "voskresenskaya_chronicle": "Исборской каменъ",
+      "identified_city": "Изборск"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Островъ каменъ",
+      "novgorod_karamzin_chronicle": "Остров камен",
+      "voskresenskaya_chronicle": "Островъ каменъ",
+      "identified_city": "Остров"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Воронач",
+      "novgorod_karamzin_chronicle": "Воронач",
+      "voskresenskaya_chronicle": "Вороначь",
+      "identified_city": "Воронич"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Велье",
+      "novgorod_karamzin_chronicle": "Велье",
+      "voskresenskaya_chronicle": "Веліе",
+      "identified_city": "Велье"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Котѣлно",
+      "novgorod_karamzin_chronicle": "Котѣлно",
+      "voskresenskaya_chronicle": "Котелно",
+      "identified_city": "Котельно"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Коложе",
+      "novgorod_karamzin_chronicle": "Колож",
+      "voskresenskaya_chronicle": "Коложе",
+      "identified_city": "Коложе"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Врево",
+      "novgorod_karamzin_chronicle": "Врево",
+      "voskresenskaya_chronicle": "Врево",
+      "identified_city": "Врев"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Дубковъ",
+      "novgorod_karamzin_chronicle": "Дубков",
+      "voskresenskaya_chronicle": "Дубковъ",
+      "identified_city": "Дубков"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "Черниця",
+      "novgorod_karamzin_chronicle": "Черница",
+      "voskresenskaya_chronicle": "Черница",
+      "identified_city": "Черница"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "Ивангород камен на Норове реке",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Ивангород"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "Вдов камен",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Гдов"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "Себежь",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Себеж"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "Печерскои город",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Печоры"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "Вышегород",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Вышгородок"
+    },
+    {
+      "group": "залесский",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "Бухъ",
+      "voskresenskaya_chronicle": "",
+      "identified_city": ""
+    },
+    {
+      "group": "тверской",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Тверь"
+    },
+    {
+      "group": "тверской",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Старица"
+    },
+    {
+      "group": "тверской",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Зубцов"
+    },
+    {
+      "group": "тверской",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Опоки"
+    },
+    {
+      "group": "тверской",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Городец"
+    },
+    {
+      "group": "тверской",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Клин"
+    },
+    {
+      "group": "тверской",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Кашин"
+    },
+    {
+      "group": "тверской",
+      "novgorod_first_chronicle": "",
+      "novgorod_karamzin_chronicle": "",
+      "voskresenskaya_chronicle": "",
+      "identified_city": "Скнятино"
+    }
+  ],
+  "meta": {
+    "title": "«Список русских городов дальних и ближних» — города и их отождествление - Free Download",
+    "description": "Перечень городов из древнерусского памятника конца XIV — начала XV века «Список русских городов дальних и ближних» по группам (киевские, волынские, литовские, залесские и др.) с написанием в Новгородской I, Новгородской Карамзинской и Воскресенской летописях и современным отождествлением. Contains 378 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "«Список русских городов дальних и ближних» — города и их отождествление | ListBase",
+    "seo_description": "Download «Список русских городов дальних и ближних» — города и их отождествление — 378 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 378 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Список_русских_городов_дальних_и_ближних"
+    ]
+  }
+}

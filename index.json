@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-01T02:16:45.499Z",
-  "total_datasets": 584,
-  "total_records": 227440,
+  "generated": "2026-12-01T02:16:57.358Z",
+  "total_datasets": 585,
+  "total_records": 227818,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "language",
@@ -5267,6 +5267,32 @@
         "xlsx": {
           "name": "ru-rukovoditeli-sssr_RU.xlsx",
           "size": 7779
+        }
+      }
+    },
+    {
+      "id": "ru-spisok-gorodov-dalnih-i-blizhnih",
+      "name": "«Список русских городов дальних и ближних» — города и их отождествление",
+      "category": "history",
+      "record_count": 378,
+      "columns": [
+        "group",
+        "novgorod_first_chronicle",
+        "novgorod_karamzin_chronicle",
+        "voskresenskaya_chronicle",
+        "identified_city"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Список_русских_городов_дальних_и_ближних",
+      "updated": "2026-12",
+      "size": 106210,
+      "files": {
+        "csv": {
+          "name": "ru-spisok-gorodov-dalnih-i-blizhnih_RU.csv",
+          "size": 41837
+        },
+        "xlsx": {
+          "name": "ru-spisok-gorodov-dalnih-i-blizhnih_RU.xlsx",
+          "size": 21852
         }
       }
     },
