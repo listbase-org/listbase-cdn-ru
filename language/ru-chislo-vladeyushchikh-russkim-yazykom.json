@@ -1,0 +1,136 @@
+{
+  "id": "ru-chislo-vladeyushchikh-russkim-yazykom",
+  "name": "Число владеющих русским языком в мире по годам (1900–2050)",
+  "title": "Число владеющих русским языком в мире по годам (1900–2050)",
+  "description": "Оценки численности владеющих русским языком в мире и их доли в населении Земли в сравнении с населением Российской империи, СССР и РФ (1900–2015; 2025 и 2050 — оценка/прогноз).",
+  "category": "language",
+  "source": "https://ru.wikipedia.org/wiki/Русский_язык_в_мире",
+  "source_url": "https://ru.wikipedia.org/wiki/Русский_язык_в_мире",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "world_population_mln",
+      "label": "World Population Mln",
+      "type": "number"
+    },
+    {
+      "key": "russia_ussr_population_mln",
+      "label": "Russia Ussr Population Mln",
+      "type": "number"
+    },
+    {
+      "key": "russia_ussr_share_of_world_pct",
+      "label": "Russia Ussr Share Of World Pct",
+      "type": "number"
+    },
+    {
+      "key": "russian_speakers_mln",
+      "label": "Russian Speakers Mln",
+      "type": "number"
+    },
+    {
+      "key": "russian_speakers_share_of_world_pct",
+      "label": "Russian Speakers Share Of World Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1900,
+      "world_population_mln": 1650,
+      "russia_ussr_population_mln": 138,
+      "russia_ussr_share_of_world_pct": 8.4,
+      "russian_speakers_mln": 105,
+      "russian_speakers_share_of_world_pct": 6.4
+    },
+    {
+      "year": 1914,
+      "world_population_mln": 1782,
+      "russia_ussr_population_mln": 182.2,
+      "russia_ussr_share_of_world_pct": 10.2,
+      "russian_speakers_mln": 140,
+      "russian_speakers_share_of_world_pct": 7.9
+    },
+    {
+      "year": 1940,
+      "world_population_mln": 2342,
+      "russia_ussr_population_mln": 205,
+      "russia_ussr_share_of_world_pct": 8.8,
+      "russian_speakers_mln": 200,
+      "russian_speakers_share_of_world_pct": 7.6
+    },
+    {
+      "year": 1980,
+      "world_population_mln": 4434,
+      "russia_ussr_population_mln": 265,
+      "russia_ussr_share_of_world_pct": 6,
+      "russian_speakers_mln": 280,
+      "russian_speakers_share_of_world_pct": 6.3
+    },
+    {
+      "year": 1990,
+      "world_population_mln": 5263,
+      "russia_ussr_population_mln": 286,
+      "russia_ussr_share_of_world_pct": 5.4,
+      "russian_speakers_mln": 312,
+      "russian_speakers_share_of_world_pct": 5.9
+    },
+    {
+      "year": 2004,
+      "world_population_mln": 6400,
+      "russia_ussr_population_mln": 146,
+      "russia_ussr_share_of_world_pct": 2.3,
+      "russian_speakers_mln": 278,
+      "russian_speakers_share_of_world_pct": 4.3
+    },
+    {
+      "year": 2010,
+      "world_population_mln": 6820,
+      "russia_ussr_population_mln": 142.7,
+      "russia_ussr_share_of_world_pct": 2.1,
+      "russian_speakers_mln": 260,
+      "russian_speakers_share_of_world_pct": 3.8
+    },
+    {
+      "year": 2015,
+      "world_population_mln": 7200,
+      "russia_ussr_population_mln": 139,
+      "russia_ussr_share_of_world_pct": 1.9,
+      "russian_speakers_mln": 243,
+      "russian_speakers_share_of_world_pct": 3.4
+    },
+    {
+      "year": 2025,
+      "world_population_mln": 7800,
+      "russia_ussr_population_mln": 129,
+      "russia_ussr_share_of_world_pct": 1.7,
+      "russian_speakers_mln": 215,
+      "russian_speakers_share_of_world_pct": 2.8
+    },
+    {
+      "year": 2050,
+      "world_population_mln": 9350,
+      "russia_ussr_population_mln": 110,
+      "russia_ussr_share_of_world_pct": 1.2,
+      "russian_speakers_mln": 130,
+      "russian_speakers_share_of_world_pct": 1.4
+    }
+  ],
+  "meta": {
+    "title": "Число владеющих русским языком в мире по годам (1900–2050) - Free Download",
+    "description": "Оценки численности владеющих русским языком в мире и их доли в населении Земли в сравнении с населением Российской империи, СССР и РФ (1900–2015; 2025 и 2050 — оценка/прогноз). Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Число владеющих русским языком в мире по годам (1900–2050) | ListBase",
+    "seo_description": "Download Число владеющих русским языком в мире по годам (1900–2050) — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Русский_язык_в_мире"
+    ]
+  }
+}
