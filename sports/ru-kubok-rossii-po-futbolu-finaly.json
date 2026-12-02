@@ -1,0 +1,406 @@
+{
+  "id": "ru-kubok-rossii-po-futbolu-finaly",
+  "name": "Финалы Кубка России по футболу (с 1993 года)",
+  "title": "Финалы Кубка России по футболу (с 1993 года)",
+  "description": "Все финалы Кубка России по футболу: дата, победитель, счёт, финалист, стадион, город, число зрителей и главный судья.",
+  "category": "sports",
+  "source": "https://ru.wikipedia.org/wiki/Кубок_России_по_футболу",
+  "source_url": "https://ru.wikipedia.org/wiki/Кубок_России_по_футболу",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    },
+    {
+      "key": "score",
+      "label": "Score",
+      "type": "string"
+    },
+    {
+      "key": "finalist",
+      "label": "Finalist",
+      "type": "string"
+    },
+    {
+      "key": "stadium",
+      "label": "Stadium",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "attendance",
+      "label": "Attendance",
+      "type": "number"
+    },
+    {
+      "key": "referee",
+      "label": "Referee",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "date": "13 июня 1993",
+      "winner": "Торпедо (М)",
+      "score": "1:1 д.в. 5:3 пен.",
+      "finalist": "ЦСКА",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 25000,
+      "referee": "Сергей Хусаинов"
+    },
+    {
+      "date": "22 мая 1994",
+      "winner": "Спартак (М)",
+      "score": "2:2 д.в. 4:2 пен.",
+      "finalist": "ЦСКА",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 35000,
+      "referee": "Сергей Анохин"
+    },
+    {
+      "date": "14 июня 1995",
+      "winner": "Динамо (М)",
+      "score": "0:0 д.в. 8:7 пен.",
+      "finalist": "Ротор",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 20000,
+      "referee": "Игорь Синер"
+    },
+    {
+      "date": "11 мая 1996",
+      "winner": "Локомотив (М)",
+      "score": "3:2",
+      "finalist": "Спартак (М)",
+      "stadium": "Динамо",
+      "city": "Москва",
+      "attendance": 20000,
+      "referee": "Николай Левников"
+    },
+    {
+      "date": "11 июня 1997",
+      "winner": "Локомотив (М)",
+      "score": "2:0",
+      "finalist": "Динамо (М)",
+      "stadium": "Торпедо",
+      "city": "Москва",
+      "attendance": 13800,
+      "referee": "Владимир Овчинников"
+    },
+    {
+      "date": "7 июня 1998",
+      "winner": "Спартак (М)",
+      "score": "1:0",
+      "finalist": "Локомотив (М)",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 38000,
+      "referee": "Лом-Али Ибрагимов"
+    },
+    {
+      "date": "26 мая 1999",
+      "winner": "Зенит",
+      "score": "3:1",
+      "finalist": "Динамо (М)",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 22000,
+      "referee": "Николай Фролов"
+    },
+    {
+      "date": "21 мая 2000",
+      "winner": "Локомотив (М)",
+      "score": "3:2 д.в.",
+      "finalist": "ЦСКА",
+      "stadium": "Динамо",
+      "city": "Москва",
+      "attendance": 26000,
+      "referee": "Николай Левников"
+    },
+    {
+      "date": "20 июня 2001",
+      "winner": "Локомотив (М)",
+      "score": "1:1 д.в. 4:3 пен.",
+      "finalist": "Анжи",
+      "stadium": "Динамо",
+      "city": "Москва",
+      "attendance": 8500,
+      "referee": "Валентин Иванов"
+    },
+    {
+      "date": "12 мая 2002",
+      "winner": "ЦСКА",
+      "score": "2:0",
+      "finalist": "Зенит",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 48000,
+      "referee": "Юрий Чеботарёв"
+    },
+    {
+      "date": "15 июня 2003",
+      "winner": "Спартак (М)",
+      "score": "1:0",
+      "finalist": "Ростов",
+      "stadium": "Локомотив",
+      "city": "Москва",
+      "attendance": 25000,
+      "referee": "Игорь Егоров"
+    },
+    {
+      "date": "29 мая 2004",
+      "winner": "Терек",
+      "score": "1:0",
+      "finalist": "Крылья Советов",
+      "stadium": "Локомотив",
+      "city": "Москва",
+      "attendance": 17000,
+      "referee": "Николай Иванов"
+    },
+    {
+      "date": "29 мая 2005",
+      "winner": "ЦСКА",
+      "score": "1:0",
+      "finalist": "Химки",
+      "stadium": "Локомотив",
+      "city": "Москва",
+      "attendance": 25000,
+      "referee": "Альмир Каюмов"
+    },
+    {
+      "date": "20 мая 2006",
+      "winner": "ЦСКА",
+      "score": "3:0",
+      "finalist": "Спартак (М)",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 67000,
+      "referee": "Валентин Иванов"
+    },
+    {
+      "date": "27 мая 2007",
+      "winner": "Локомотив (М)",
+      "score": "1:0 д.в.",
+      "finalist": "Москва",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 50000,
+      "referee": "Юрий Баскаков"
+    },
+    {
+      "date": "17 мая 2008",
+      "winner": "ЦСКА",
+      "score": "2:2 д.в. 4:1 пен.",
+      "finalist": "Амкар",
+      "stadium": "Локомотив",
+      "city": "Москва",
+      "attendance": 24000,
+      "referee": "Станислав Сухина"
+    },
+    {
+      "date": "31 мая 2009",
+      "winner": "ЦСКА",
+      "score": "1:0",
+      "finalist": "Рубин",
+      "stadium": "Арена Химки",
+      "city": "Химки",
+      "attendance": 13000,
+      "referee": "Станислав Сухина"
+    },
+    {
+      "date": "16 мая 2010",
+      "winner": "Зенит",
+      "score": "1:0",
+      "finalist": "Сибирь",
+      "stadium": "Олимп-2",
+      "city": "Ростов-на-Дону",
+      "attendance": 15840,
+      "referee": "Александр Колобаев"
+    },
+    {
+      "date": "22 мая 2011",
+      "winner": "ЦСКА",
+      "score": "2:1",
+      "finalist": "Алания",
+      "stadium": "Шинник",
+      "city": "Ярославль",
+      "attendance": 12900,
+      "referee": "Владислав Безбородов"
+    },
+    {
+      "date": "9 мая 2012",
+      "winner": "Рубин",
+      "score": "1:0",
+      "finalist": "Динамо (М)",
+      "stadium": "Центральный",
+      "city": "Екатеринбург",
+      "attendance": 26700,
+      "referee": "Михаил Вилков"
+    },
+    {
+      "date": "1 июня 2013",
+      "winner": "ЦСКА",
+      "score": "1:1 д.в. 4:3 пен.",
+      "finalist": "Анжи",
+      "stadium": "Ахмат-Арена",
+      "city": "Грозный",
+      "attendance": 30500,
+      "referee": "Александр Егоров"
+    },
+    {
+      "date": "8 мая 2014",
+      "winner": "Ростов",
+      "score": "0:0 д.в. 6:5 пен.",
+      "finalist": "Краснодар",
+      "stadium": "Анжи-Арена",
+      "city": "Каспийск",
+      "attendance": 19500,
+      "referee": "Сергей Карасёв"
+    },
+    {
+      "date": "21 мая 2015",
+      "winner": "Локомотив (М)",
+      "score": "3:1 д.в.",
+      "finalist": "Кубань",
+      "stadium": "Центральный",
+      "city": "Астрахань",
+      "attendance": 16000,
+      "referee": "Владислав Безбородов"
+    },
+    {
+      "date": "2 мая 2016",
+      "winner": "Зенит",
+      "score": "4:1",
+      "finalist": "ЦСКА",
+      "stadium": "Казань Арена",
+      "city": "Казань",
+      "attendance": 36562,
+      "referee": "Александр Егоров"
+    },
+    {
+      "date": "2 мая 2017",
+      "winner": "Локомотив (М)",
+      "score": "2:0",
+      "finalist": "Урал",
+      "stadium": "Фишт",
+      "city": "Сочи",
+      "attendance": 24500,
+      "referee": "Алексей Николаев"
+    },
+    {
+      "date": "9 мая 2018",
+      "winner": "Тосно",
+      "score": "2:1",
+      "finalist": "Авангард",
+      "stadium": "Волгоград Арена",
+      "city": "Волгоград",
+      "attendance": 40373,
+      "referee": "Сергей Карасёв"
+    },
+    {
+      "date": "22 мая 2019",
+      "winner": "Локомотив (М)",
+      "score": "1:0",
+      "finalist": "Урал",
+      "stadium": "Самара Арена",
+      "city": "Самара",
+      "attendance": 38018,
+      "referee": "Сергей Лапочкин"
+    },
+    {
+      "date": "25 июля 2020",
+      "winner": "Зенит",
+      "score": "1:0",
+      "finalist": "Химки",
+      "stadium": "Екатеринбург Арена",
+      "city": "Екатеринбург",
+      "attendance": 3408,
+      "referee": "Владимир Москалёв"
+    },
+    {
+      "date": "12 мая 2021",
+      "winner": "Локомотив (М)",
+      "score": "3:1",
+      "finalist": "Крылья Советов",
+      "stadium": "Нижний Новгород",
+      "city": "Нижний Новгород",
+      "attendance": 20808,
+      "referee": "Сергей Иванов"
+    },
+    {
+      "date": "29 мая 2022",
+      "winner": "Спартак (М)",
+      "score": "2:1",
+      "finalist": "Динамо (М)",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 69306,
+      "referee": "Кирилл Левников"
+    },
+    {
+      "date": "11 июня 2023",
+      "winner": "ЦСКА",
+      "score": "1:1 6:5 пен.",
+      "finalist": "Краснодар",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 53425,
+      "referee": "Владислав Безбородов"
+    },
+    {
+      "date": "2 июня 2024",
+      "winner": "Зенит",
+      "score": "2:1",
+      "finalist": "Балтика",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 41776,
+      "referee": "Сергей Карасёв"
+    },
+    {
+      "date": "1 июня 2025",
+      "winner": "ЦСКА",
+      "score": "0:0 4:3 пен.",
+      "finalist": "Ростов",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 57176,
+      "referee": "Кирилл Левников"
+    },
+    {
+      "date": "24 мая 2026",
+      "winner": "Спартак (М)",
+      "score": "1:1 4:3 пен.",
+      "finalist": "Краснодар",
+      "stadium": "Лужники",
+      "city": "Москва",
+      "attendance": 72978,
+      "referee": "Инал Танашев"
+    }
+  ],
+  "meta": {
+    "title": "Финалы Кубка России по футболу (с 1993 года) - Free Download",
+    "description": "Все финалы Кубка России по футболу: дата, победитель, счёт, финалист, стадион, город, число зрителей и главный судья. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Финалы Кубка России по футболу (с 1993 года) | ListBase",
+    "seo_description": "Download Финалы Кубка России по футболу (с 1993 года) — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Кубок_России_по_футболу"
+    ]
+  }
+}

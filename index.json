@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-02T02:24:33.503Z",
-  "total_datasets": 587,
-  "total_records": 227864,
+  "generated": "2026-12-02T02:24:45.193Z",
+  "total_datasets": 588,
+  "total_records": 227898,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "tech",
@@ -13749,6 +13749,35 @@
         "xlsx": {
           "name": "ru-kubok-gagarina-finaly_RU.xlsx",
           "size": 8161
+        }
+      }
+    },
+    {
+      "id": "ru-kubok-rossii-po-futbolu-finaly",
+      "name": "Финалы Кубка России по футболу (с 1993 года)",
+      "category": "sports",
+      "record_count": 34,
+      "columns": [
+        "date",
+        "winner",
+        "score",
+        "finalist",
+        "stadium",
+        "city",
+        "attendance",
+        "referee"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Кубок_России_по_футболу",
+      "updated": "2026-12",
+      "size": 12204,
+      "files": {
+        "csv": {
+          "name": "ru-kubok-rossii-po-futbolu-finaly_RU.csv",
+          "size": 4867
+        },
+        "xlsx": {
+          "name": "ru-kubok-rossii-po-futbolu-finaly_RU.xlsx",
+          "size": 9150
         }
       }
     },
