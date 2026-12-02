@@ -1,0 +1,221 @@
+{
+  "id": "ru-aborty-po-godam",
+  "name": "Число абортов в России по годам (1990–2025)",
+  "title": "Число абортов в России по годам (1990–2025)",
+  "description": "Число абортов в Российской Федерации (тыс.) по годам с 1990 года и число абортов на 100 родов там, где оно приводится в источнике.",
+  "category": "health",
+  "source": "https://ru.wikipedia.org/wiki/Аборты_в_России",
+  "source_url": "https://ru.wikipedia.org/wiki/Аборты_в_России",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "abortions_thousand",
+      "label": "Abortions Thousand",
+      "type": "number"
+    },
+    {
+      "key": "abortions_per_100_births",
+      "label": "Abortions Per 100 Births",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1990,
+      "abortions_thousand": 4103.4,
+      "abortions_per_100_births": 206.3
+    },
+    {
+      "year": 1991,
+      "abortions_thousand": 3608.4,
+      "abortions_per_100_births": 201.1
+    },
+    {
+      "year": 1992,
+      "abortions_thousand": 3436.7,
+      "abortions_per_100_births": 216.5
+    },
+    {
+      "year": 1993,
+      "abortions_thousand": 3244,
+      "abortions_per_100_births": 235.2
+    },
+    {
+      "year": 1994,
+      "abortions_thousand": 3060.2,
+      "abortions_per_100_births": 217.3
+    },
+    {
+      "year": 1995,
+      "abortions_thousand": 2766.4,
+      "abortions_per_100_births": 202.8
+    },
+    {
+      "year": 1996,
+      "abortions_thousand": 2652,
+      "abortions_per_100_births": 203.3
+    },
+    {
+      "year": 1997,
+      "abortions_thousand": 2498.7,
+      "abortions_per_100_births": 198.3
+    },
+    {
+      "year": 1998,
+      "abortions_thousand": 2346.1,
+      "abortions_per_100_births": 182.8
+    },
+    {
+      "year": 1999,
+      "abortions_thousand": 2181.2,
+      "abortions_per_100_births": 179.6
+    },
+    {
+      "year": 2000,
+      "abortions_thousand": 2138.8,
+      "abortions_per_100_births": 168.8
+    },
+    {
+      "year": 2001,
+      "abortions_thousand": 2014.7,
+      "abortions_per_100_births": 153.6
+    },
+    {
+      "year": 2002,
+      "abortions_thousand": 1944.5,
+      "abortions_per_100_births": 139.2
+    },
+    {
+      "year": 2003,
+      "abortions_thousand": 1864.6,
+      "abortions_per_100_births": 128.6
+    },
+    {
+      "year": 2004,
+      "abortions_thousand": 1797.6,
+      "abortions_per_100_births": 122
+    },
+    {
+      "year": 2005,
+      "abortions_thousand": 1501.6,
+      "abortions_per_100_births": 117
+    },
+    {
+      "year": 2006,
+      "abortions_thousand": 1423.7,
+      "abortions_per_100_births": 107
+    },
+    {
+      "year": 2007,
+      "abortions_thousand": 1306.8,
+      "abortions_per_100_births": 92
+    },
+    {
+      "year": 2008,
+      "abortions_thousand": 1268.4,
+      "abortions_per_100_births": 81
+    },
+    {
+      "year": 2009,
+      "abortions_thousand": 1161.7,
+      "abortions_per_100_births": 73
+    },
+    {
+      "year": 2010,
+      "abortions_thousand": 1054.8,
+      "abortions_per_100_births": 66
+    },
+    {
+      "year": 2011,
+      "abortions_thousand": 989.3,
+      "abortions_per_100_births": 63
+    },
+    {
+      "year": 2012,
+      "abortions_thousand": 935.5,
+      "abortions_per_100_births": 56
+    },
+    {
+      "year": 2013,
+      "abortions_thousand": 881.3,
+      "abortions_per_100_births": ""
+    },
+    {
+      "year": 2014,
+      "abortions_thousand": 814.1,
+      "abortions_per_100_births": ""
+    },
+    {
+      "year": 2015,
+      "abortions_thousand": 746.7,
+      "abortions_per_100_births": ""
+    },
+    {
+      "year": 2016,
+      "abortions_thousand": 737.9,
+      "abortions_per_100_births": ""
+    },
+    {
+      "year": 2017,
+      "abortions_thousand": 779.8,
+      "abortions_per_100_births": ""
+    },
+    {
+      "year": 2018,
+      "abortions_thousand": 567.18,
+      "abortions_per_100_births": ""
+    },
+    {
+      "year": 2019,
+      "abortions_thousand": 523,
+      "abortions_per_100_births": ""
+    },
+    {
+      "year": 2020,
+      "abortions_thousand": 450,
+      "abortions_per_100_births": ""
+    },
+    {
+      "year": 2021,
+      "abortions_thousand": 411,
+      "abortions_per_100_births": ""
+    },
+    {
+      "year": 2022,
+      "abortions_thousand": 395,
+      "abortions_per_100_births": ""
+    },
+    {
+      "year": 2023,
+      "abortions_thousand": 362,
+      "abortions_per_100_births": ""
+    },
+    {
+      "year": 2024,
+      "abortions_thousand": 338,
+      "abortions_per_100_births": ""
+    },
+    {
+      "year": 2025,
+      "abortions_thousand": 321,
+      "abortions_per_100_births": ""
+    }
+  ],
+  "meta": {
+    "title": "Число абортов в России по годам (1990–2025) - Free Download",
+    "description": "Число абортов в Российской Федерации (тыс.) по годам с 1990 года и число абортов на 100 родов там, где оно приводится в источнике. Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Число абортов в России по годам (1990–2025) | ListBase",
+    "seo_description": "Download Число абортов в России по годам (1990–2025) — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Аборты_в_России"
+    ]
+  }
+}

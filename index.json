@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-01T02:16:57.358Z",
-  "total_datasets": 585,
-  "total_records": 227818,
+  "generated": "2026-12-02T02:24:21.642Z",
+  "total_datasets": 586,
+  "total_records": 227854,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "history",
@@ -4950,6 +4950,30 @@
         "xlsx": {
           "name": "ru-zabaykalskiy-kray-goroda_RU.xlsx",
           "size": 7413
+        }
+      }
+    },
+    {
+      "id": "ru-aborty-po-godam",
+      "name": "Число абортов в России по годам (1990–2025)",
+      "category": "health",
+      "record_count": 36,
+      "columns": [
+        "year",
+        "abortions_thousand",
+        "abortions_per_100_births"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Аборты_в_России",
+      "updated": "2026-12",
+      "size": 5759,
+      "files": {
+        "csv": {
+          "name": "ru-aborty-po-godam_RU.csv",
+          "size": 800
+        },
+        "xlsx": {
+          "name": "ru-aborty-po-godam_RU.xlsx",
+          "size": 7435
         }
       }
     },
