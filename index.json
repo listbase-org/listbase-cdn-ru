@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-02T02:24:45.193Z",
-  "total_datasets": 588,
-  "total_records": 227898,
+  "generated": "2026-12-03T02:22:27.585Z",
+  "total_datasets": 589,
+  "total_records": 227989,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "reference",
@@ -6154,6 +6154,41 @@
         "xlsx": {
           "name": "ru-predsedateli-prezidiuma-verkhovnogo-soveta-sssr_RU.xlsx",
           "size": 7662
+        }
+      }
+    },
+    {
+      "id": "ru-vybory-v-gosdumu-2026-rezultaty-po-regionam",
+      "name": "Выборы в Государственную думу 2026: результаты по регионам",
+      "category": "politics",
+      "record_count": 91,
+      "columns": [
+        "region",
+        "turnout_pct",
+        "united_russia_pct",
+        "kprf_pct",
+        "ldpr_pct",
+        "new_people_pct",
+        "fair_russia_pct",
+        "pensioners_party_pct",
+        "greens_pct",
+        "communists_of_russia_pct",
+        "rodina_pct",
+        "direct_democracy_party_pct",
+        "invalid_ballots_pct",
+        "winner_margin_pp"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Выборы_в_Государственную_думу_(2026)",
+      "updated": "2026-12",
+      "size": 46855,
+      "files": {
+        "csv": {
+          "name": "ru-vybory-v-gosdumu-2026-rezultaty-po-regionam_RU.csv",
+          "size": 12319
+        },
+        "xlsx": {
+          "name": "ru-vybory-v-gosdumu-2026-rezultaty-po-regionam_RU.xlsx",
+          "size": 14941
         }
       }
     },
