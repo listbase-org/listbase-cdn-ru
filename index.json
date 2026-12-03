@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-03T02:22:40.434Z",
-  "total_datasets": 590,
-  "total_records": 228022,
+  "generated": "2026-12-03T02:27:18.879Z",
+  "total_datasets": 591,
+  "total_records": 228039,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "time",
@@ -13928,6 +13928,33 @@
         "xlsx": {
           "name": "ru-biblioteki_RU.xlsx",
           "size": 19651
+        }
+      }
+    },
+    {
+      "id": "ru-kosmicheskie-zapuski-rossii-2025",
+      "name": "Космические запуски России в 2025 году",
+      "category": "tech",
+      "record_count": 17,
+      "columns": [
+        "number",
+        "date_msk",
+        "launch_vehicle",
+        "payload",
+        "customer",
+        "launch_site"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Список_космических_запусков_России_в_2025_году",
+      "updated": "2026-12",
+      "size": 7961,
+      "files": {
+        "csv": {
+          "name": "ru-kosmicheskie-zapuski-rossii-2025_RU.csv",
+          "size": 3270
+        },
+        "xlsx": {
+          "name": "ru-kosmicheskie-zapuski-rossii-2025_RU.xlsx",
+          "size": 8276
         }
       }
     },
