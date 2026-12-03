@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-03T02:22:27.585Z",
-  "total_datasets": 589,
-  "total_records": 227989,
+  "generated": "2026-12-03T02:22:40.434Z",
+  "total_datasets": 590,
+  "total_records": 228022,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "food",
@@ -1731,6 +1731,33 @@
         "xlsx": {
           "name": "ru-stavka-refinansirovaniya-1992-2015_RU.xlsx",
           "size": 10325
+        }
+      }
+    },
+    {
+      "id": "ru-zolotoy-rezerv-rossii-po-godam",
+      "name": "Золотой резерв России по годам",
+      "category": "finance",
+      "record_count": 33,
+      "columns": [
+        "date",
+        "gold_tonnes",
+        "gold_million_troy_oz",
+        "value_billion_usd",
+        "share_of_reserves_pct",
+        "change_tonnes"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Золотой_резерв_России",
+      "updated": "2026-12",
+      "size": 9236,
+      "files": {
+        "csv": {
+          "name": "ru-zolotoy-rezerv-rossii-po-godam_RU.csv",
+          "size": 1867
+        },
+        "xlsx": {
+          "name": "ru-zolotoy-rezerv-rossii-po-godam_RU.xlsx",
+          "size": 8269
         }
       }
     },

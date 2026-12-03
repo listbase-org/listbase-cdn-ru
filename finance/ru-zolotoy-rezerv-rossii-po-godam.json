@@ -1,0 +1,320 @@
+{
+  "id": "ru-zolotoy-rezerv-rossii-po-godam",
+  "name": "Золотой резерв России по годам",
+  "title": "Золотой резерв России по годам",
+  "description": "Масса (т и млн тройских унций) и стоимость (млрд долл.) золотого резерва России на 1 января каждого года с 1993 г., доля золота в международных резервах и годовое изменение массы.",
+  "category": "finance",
+  "source": "https://ru.wikipedia.org/wiki/Золотой_резерв_России",
+  "source_url": "https://ru.wikipedia.org/wiki/Золотой_резерв_России",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "gold_tonnes",
+      "label": "Gold Tonnes",
+      "type": "number"
+    },
+    {
+      "key": "gold_million_troy_oz",
+      "label": "Gold Million Troy Oz",
+      "type": "number"
+    },
+    {
+      "key": "value_billion_usd",
+      "label": "Value Billion Usd",
+      "type": "number"
+    },
+    {
+      "key": "share_of_reserves_pct",
+      "label": "Share Of Reserves Pct",
+      "type": "number"
+    },
+    {
+      "key": "change_tonnes",
+      "label": "Change Tonnes",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "date": "01.01.2025",
+      "gold_tonnes": 2333.55,
+      "gold_million_troy_oz": 75,
+      "value_billion_usd": 195.707,
+      "share_of_reserves_pct": "",
+      "change_tonnes": ""
+    },
+    {
+      "date": "01.01.2024",
+      "gold_tonnes": 2333.55,
+      "gold_million_troy_oz": 75,
+      "value_billion_usd": 155.858,
+      "share_of_reserves_pct": "",
+      "change_tonnes": ""
+    },
+    {
+      "date": "01.01.2023",
+      "gold_tonnes": 2332.76,
+      "gold_million_troy_oz": 75,
+      "value_billion_usd": 136.0774,
+      "share_of_reserves_pct": 23.38,
+      "change_tonnes": 32.39
+    },
+    {
+      "date": "01.01.2022",
+      "gold_tonnes": 2300.37,
+      "gold_million_troy_oz": 73.96,
+      "value_billion_usd": 133.07,
+      "share_of_reserves_pct": 21.1,
+      "change_tonnes": 1.78
+    },
+    {
+      "date": "01.01.2021",
+      "gold_tonnes": 2298.59,
+      "gold_million_troy_oz": 73.9,
+      "value_billion_usd": 138.754,
+      "share_of_reserves_pct": 23.29,
+      "change_tonnes": 27.28
+    },
+    {
+      "date": "01.01.2020",
+      "gold_tonnes": 2271.31,
+      "gold_million_troy_oz": 73,
+      "value_billion_usd": 110.376,
+      "share_of_reserves_pct": 19.91,
+      "change_tonnes": 157.95
+    },
+    {
+      "date": "01.01.2019",
+      "gold_tonnes": 2113.36,
+      "gold_million_troy_oz": 67.9,
+      "value_billion_usd": 86.903,
+      "share_of_reserves_pct": 18.61,
+      "change_tonnes": 275.15
+    },
+    {
+      "date": "01.01.2018",
+      "gold_tonnes": 1838.21,
+      "gold_million_troy_oz": 59.1,
+      "value_billion_usd": 76.647,
+      "share_of_reserves_pct": 17.71,
+      "change_tonnes": 223.02
+    },
+    {
+      "date": "01.01.2017",
+      "gold_tonnes": 1615.19,
+      "gold_million_troy_oz": 51.9,
+      "value_billion_usd": 60.194,
+      "share_of_reserves_pct": 15.94,
+      "change_tonnes": 200.65
+    },
+    {
+      "date": "01.01.2016",
+      "gold_tonnes": 1414.54,
+      "gold_million_troy_oz": 45.48,
+      "value_billion_usd": 48.5626,
+      "share_of_reserves_pct": 13.18,
+      "change_tonnes": 206.36
+    },
+    {
+      "date": "01.01.2015",
+      "gold_tonnes": 1208.19,
+      "gold_million_troy_oz": 38.84,
+      "value_billion_usd": 46.08895,
+      "share_of_reserves_pct": 11.96,
+      "change_tonnes": 172.98
+    },
+    {
+      "date": "01.01.2014",
+      "gold_tonnes": 1035.21,
+      "gold_million_troy_oz": 33.28,
+      "value_billion_usd": 39.99,
+      "share_of_reserves_pct": 7.85,
+      "change_tonnes": 77.45
+    },
+    {
+      "date": "01.01.2013",
+      "gold_tonnes": 957.76,
+      "gold_million_troy_oz": 30.79,
+      "value_billion_usd": 51.039,
+      "share_of_reserves_pct": 9.49,
+      "change_tonnes": 74.8
+    },
+    {
+      "date": "01.01.2012",
+      "gold_tonnes": 882.96,
+      "gold_million_troy_oz": 28.39,
+      "value_billion_usd": 44.697,
+      "share_of_reserves_pct": 8.96,
+      "change_tonnes": 94.34
+    },
+    {
+      "date": "01.01.2011",
+      "gold_tonnes": 788.62,
+      "gold_million_troy_oz": 25.35,
+      "value_billion_usd": 35.788,
+      "share_of_reserves_pct": 7.47,
+      "change_tonnes": 139.59
+    },
+    {
+      "date": "01.01.2010",
+      "gold_tonnes": 649.03,
+      "gold_million_troy_oz": 20.87,
+      "value_billion_usd": 22.798,
+      "share_of_reserves_pct": 5.19,
+      "change_tonnes": 129.45
+    },
+    {
+      "date": "01.01.2009",
+      "gold_tonnes": 519.58,
+      "gold_million_troy_oz": 16.7,
+      "value_billion_usd": 14.533,
+      "share_of_reserves_pct": 3.41,
+      "change_tonnes": 69.24
+    },
+    {
+      "date": "01.01.2008",
+      "gold_tonnes": 450.34,
+      "gold_million_troy_oz": 14.48,
+      "value_billion_usd": 12.012,
+      "share_of_reserves_pct": 2.51,
+      "change_tonnes": 48.86
+    },
+    {
+      "date": "01.01.2007",
+      "gold_tonnes": 401.48,
+      "gold_million_troy_oz": 12.91,
+      "value_billion_usd": 8.164,
+      "share_of_reserves_pct": 2.69,
+      "change_tonnes": 14.62
+    },
+    {
+      "date": "01.01.2006",
+      "gold_tonnes": 386.86,
+      "gold_million_troy_oz": 12.44,
+      "value_billion_usd": 6.349,
+      "share_of_reserves_pct": 3.48,
+      "change_tonnes": -0.09
+    },
+    {
+      "date": "01.01.2005",
+      "gold_tonnes": 386.96,
+      "gold_million_troy_oz": 12.44,
+      "value_billion_usd": 3.732,
+      "share_of_reserves_pct": 3,
+      "change_tonnes": -3.23
+    },
+    {
+      "date": "01.01.2004",
+      "gold_tonnes": 390.19,
+      "gold_million_troy_oz": 12.54,
+      "value_billion_usd": 3.763,
+      "share_of_reserves_pct": 4.89,
+      "change_tonnes": 2.52
+    },
+    {
+      "date": "01.01.2003",
+      "gold_tonnes": 387.67,
+      "gold_million_troy_oz": 12.46,
+      "value_billion_usd": 3.739,
+      "share_of_reserves_pct": 7.83,
+      "change_tonnes": -35.3
+    },
+    {
+      "date": "01.01.2002",
+      "gold_tonnes": 422.97,
+      "gold_million_troy_oz": 13.6,
+      "value_billion_usd": 4.08,
+      "share_of_reserves_pct": 11.14,
+      "change_tonnes": 38.57
+    },
+    {
+      "date": "01.01.2001",
+      "gold_tonnes": 384.4,
+      "gold_million_troy_oz": 12.36,
+      "value_billion_usd": 3.708,
+      "share_of_reserves_pct": 13.26,
+      "change_tonnes": -30.07
+    },
+    {
+      "date": "01.01.2000",
+      "gold_tonnes": 414.51,
+      "gold_million_troy_oz": 13.33,
+      "value_billion_usd": 3.998,
+      "share_of_reserves_pct": 32.1,
+      "change_tonnes": -43.96
+    },
+    {
+      "date": "01.01.1999",
+      "gold_tonnes": 458.47,
+      "gold_million_troy_oz": 14.74,
+      "value_billion_usd": 4.422,
+      "share_of_reserves_pct": 36.18,
+      "change_tonnes": -48.41
+    },
+    {
+      "date": "01.01.1998",
+      "gold_tonnes": 506.88,
+      "gold_million_troy_oz": 16.3,
+      "value_billion_usd": 4.889,
+      "share_of_reserves_pct": 27.49,
+      "change_tonnes": 87.29
+    },
+    {
+      "date": "01.01.1997",
+      "gold_tonnes": 419.59,
+      "gold_million_troy_oz": 13.49,
+      "value_billion_usd": 4.047,
+      "share_of_reserves_pct": 26.41,
+      "change_tonnes": 126.8
+    },
+    {
+      "date": "01.01.1996",
+      "gold_tonnes": 292.79,
+      "gold_million_troy_oz": 9.41,
+      "value_billion_usd": 2.824,
+      "share_of_reserves_pct": 16.41,
+      "change_tonnes": 30.59
+    },
+    {
+      "date": "01.01.1995",
+      "gold_tonnes": 262.2,
+      "gold_million_troy_oz": 8.43,
+      "value_billion_usd": 2.525,
+      "share_of_reserves_pct": 38.81,
+      "change_tonnes": -54.95
+    },
+    {
+      "date": "01.01.1994",
+      "gold_tonnes": 317.15,
+      "gold_million_troy_oz": 10.2,
+      "value_billion_usd": 3.059,
+      "share_of_reserves_pct": 34.39,
+      "change_tonnes": 49.87
+    },
+    {
+      "date": "01.01.1993",
+      "gold_tonnes": 267.28,
+      "gold_million_troy_oz": 8.59,
+      "value_billion_usd": 2.578,
+      "share_of_reserves_pct": 56.88,
+      "change_tonnes": ""
+    }
+  ],
+  "meta": {
+    "title": "Золотой резерв России по годам - Free Download",
+    "description": "Масса (т и млн тройских унций) и стоимость (млрд долл.) золотого резерва России на 1 января каждого года с 1993 г., доля золота в международных резервах и годовое изменение массы. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Золотой резерв России по годам | ListBase",
+    "seo_description": "Download Золотой резерв России по годам — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Золотой_резерв_России"
+    ]
+  }
+}
