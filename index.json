@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-03T02:27:18.879Z",
-  "total_datasets": 591,
-  "total_records": 228039,
+  "generated": "2026-12-04T02:22:32.922Z",
+  "total_datasets": 592,
+  "total_records": 229338,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -5867,6 +5867,33 @@
         "xlsx": {
           "name": "ru-konservatorii_RU.xlsx",
           "size": 7639
+        }
+      }
+    },
+    {
+      "id": "ru-opernye-pevtsy-rossii-i-sssr",
+      "name": "Оперные певцы России и СССР",
+      "category": "music",
+      "record_count": 1299,
+      "columns": [
+        "name",
+        "birth_year",
+        "death_year",
+        "voice_type",
+        "birthplace",
+        "wikidata_id"
+      ],
+      "source": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+      "updated": "2026-12",
+      "size": 313624,
+      "files": {
+        "csv": {
+          "name": "ru-opernye-pevtsy-rossii-i-sssr_RU.csv",
+          "size": 143313
+        },
+        "xlsx": {
+          "name": "ru-opernye-pevtsy-rossii-i-sssr_RU.xlsx",
+          "size": 75911
         }
       }
     },
