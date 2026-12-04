@@ -1,0 +1,424 @@
+{
+  "id": "ru-proizvodstvo-produktsii-zhivotnovodstva-po-godam",
+  "name": "Производство основных продуктов животноводства в России (1990–2018)",
+  "title": "Производство основных продуктов животноводства в России (1990–2018)",
+  "description": "Производство скота и птицы на убой (в убойном весе) — всего и по видам, молока (тыс. т), яиц (млн шт.), шерсти и мёда (т) в России по годам.",
+  "category": "food",
+  "source": "https://ru.wikipedia.org/wiki/Сельское_хозяйство_России",
+  "source_url": "https://ru.wikipedia.org/wiki/Сельское_хозяйство_России",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "meat_total_slaughter_weight_thousand_t",
+      "label": "Meat Total Slaughter Weight Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "beef_thousand_t",
+      "label": "Beef Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "pork_thousand_t",
+      "label": "Pork Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "mutton_goat_thousand_t",
+      "label": "Mutton Goat Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "poultry_thousand_t",
+      "label": "Poultry Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "milk_thousand_t",
+      "label": "Milk Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "eggs_million",
+      "label": "Eggs Million",
+      "type": "number"
+    },
+    {
+      "key": "wool_t",
+      "label": "Wool T",
+      "type": "number"
+    },
+    {
+      "key": "honey_t",
+      "label": "Honey T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1990,
+      "meat_total_slaughter_weight_thousand_t": 10111.6,
+      "beef_thousand_t": 4329.3,
+      "pork_thousand_t": 3480,
+      "mutton_goat_thousand_t": 395,
+      "poultry_thousand_t": 1801,
+      "milk_thousand_t": 55715.3,
+      "eggs_million": 47469.7,
+      "wool_t": 226743,
+      "honey_t": 46091
+    },
+    {
+      "year": 1991,
+      "meat_total_slaughter_weight_thousand_t": 9375.2,
+      "beef_thousand_t": 3989,
+      "pork_thousand_t": 3189.7,
+      "mutton_goat_thousand_t": 347.4,
+      "poultry_thousand_t": 1750.9,
+      "milk_thousand_t": 51885.5,
+      "eggs_million": 46874.9,
+      "wool_t": 204497,
+      "honey_t": 48433
+    },
+    {
+      "year": 1992,
+      "meat_total_slaughter_weight_thousand_t": 8260.3,
+      "beef_thousand_t": 3631.5,
+      "pork_thousand_t": 2783.5,
+      "mutton_goat_thousand_t": 329.4,
+      "poultry_thousand_t": 1427.8,
+      "milk_thousand_t": 47236,
+      "eggs_million": 42902.1,
+      "wool_t": 178640,
+      "honey_t": 49556
+    },
+    {
+      "year": 1993,
+      "meat_total_slaughter_weight_thousand_t": 7512.9,
+      "beef_thousand_t": 3358.8,
+      "pork_thousand_t": 2432.1,
+      "mutton_goat_thousand_t": 359.2,
+      "poultry_thousand_t": 1276.8,
+      "milk_thousand_t": 46524,
+      "eggs_million": 40297.1,
+      "wool_t": 158390,
+      "honey_t": 52747
+    },
+    {
+      "year": 1994,
+      "meat_total_slaughter_weight_thousand_t": 6803.3,
+      "beef_thousand_t": 3240.2,
+      "pork_thousand_t": 2103.5,
+      "mutton_goat_thousand_t": 315.5,
+      "poultry_thousand_t": 1068.4,
+      "milk_thousand_t": 42176.2,
+      "eggs_million": 37476.6,
+      "wool_t": 122166,
+      "honey_t": 43899
+    },
+    {
+      "year": 1995,
+      "meat_total_slaughter_weight_thousand_t": 5795.8,
+      "beef_thousand_t": 2733.5,
+      "pork_thousand_t": 1865.4,
+      "mutton_goat_thousand_t": 261.3,
+      "poultry_thousand_t": 859.2,
+      "milk_thousand_t": 39240.7,
+      "eggs_million": 33830.2,
+      "wool_t": 93012,
+      "honey_t": 57748
+    },
+    {
+      "year": 1996,
+      "meat_total_slaughter_weight_thousand_t": 5335.8,
+      "beef_thousand_t": 2630,
+      "pork_thousand_t": 1705.2,
+      "mutton_goat_thousand_t": 229.7,
+      "poultry_thousand_t": 689.6,
+      "milk_thousand_t": 35818.9,
+      "eggs_million": 31902.3,
+      "wool_t": 76930,
+      "honey_t": 46228
+    },
+    {
+      "year": 1997,
+      "meat_total_slaughter_weight_thousand_t": 4853.9,
+      "beef_thousand_t": 2394.9,
+      "pork_thousand_t": 1545.5,
+      "mutton_goat_thousand_t": 199.3,
+      "poultry_thousand_t": 630.3,
+      "milk_thousand_t": 34135.6,
+      "eggs_million": 32198.7,
+      "wool_t": 60768,
+      "honey_t": 48756
+    },
+    {
+      "year": 1998,
+      "meat_total_slaughter_weight_thousand_t": 4702.8,
+      "beef_thousand_t": 2246.5,
+      "pork_thousand_t": 1504.9,
+      "mutton_goat_thousand_t": 178.2,
+      "poultry_thousand_t": 690.2,
+      "milk_thousand_t": 33255.2,
+      "eggs_million": 32744.2,
+      "wool_t": 47883,
+      "honey_t": 49554
+    },
+    {
+      "year": 1999,
+      "meat_total_slaughter_weight_thousand_t": 4313,
+      "beef_thousand_t": 1867.6,
+      "pork_thousand_t": 1485,
+      "mutton_goat_thousand_t": 143.6,
+      "poultry_thousand_t": 748.1,
+      "milk_thousand_t": 32273.6,
+      "eggs_million": 33134.6,
+      "wool_t": 40234,
+      "honey_t": 51034
+    },
+    {
+      "year": 2000,
+      "meat_total_slaughter_weight_thousand_t": 4445.8,
+      "beef_thousand_t": 1897.9,
+      "pork_thousand_t": 1578.2,
+      "mutton_goat_thousand_t": 140.3,
+      "poultry_thousand_t": 767.5,
+      "milk_thousand_t": 32259,
+      "eggs_million": 34084.7,
+      "wool_t": 40088,
+      "honey_t": 54248
+    },
+    {
+      "year": 2001,
+      "meat_total_slaughter_weight_thousand_t": 4477.4,
+      "beef_thousand_t": 1878.6,
+      "pork_thousand_t": 1514.7,
+      "mutton_goat_thousand_t": 134.2,
+      "poultry_thousand_t": 885.7,
+      "milk_thousand_t": 32874.1,
+      "eggs_million": 35241.7,
+      "wool_t": 40515,
+      "honey_t": 52960
+    },
+    {
+      "year": 2002,
+      "meat_total_slaughter_weight_thousand_t": 4732.8,
+      "beef_thousand_t": 1967.4,
+      "pork_thousand_t": 1608.3,
+      "mutton_goat_thousand_t": 136.1,
+      "poultry_thousand_t": 955.7,
+      "milk_thousand_t": 33462.2,
+      "eggs_million": 36377.8,
+      "wool_t": 42870,
+      "honey_t": 49700
+    },
+    {
+      "year": 2003,
+      "meat_total_slaughter_weight_thousand_t": 4993.3,
+      "beef_thousand_t": 2002.3,
+      "pork_thousand_t": 1742.6,
+      "mutton_goat_thousand_t": 134.4,
+      "poultry_thousand_t": 1047.7,
+      "milk_thousand_t": 33315.5,
+      "eggs_million": 36625.2,
+      "wool_t": 44988,
+      "honey_t": 48495
+    },
+    {
+      "year": 2004,
+      "meat_total_slaughter_weight_thousand_t": 5046.4,
+      "beef_thousand_t": 1953.9,
+      "pork_thousand_t": 1685.8,
+      "mutton_goat_thousand_t": 144.8,
+      "poultry_thousand_t": 1192.2,
+      "milk_thousand_t": 31861.2,
+      "eggs_million": 35900.7,
+      "wool_t": 47359,
+      "honey_t": 52964
+    },
+    {
+      "year": 2005,
+      "meat_total_slaughter_weight_thousand_t": 4989.5,
+      "beef_thousand_t": 1809.2,
+      "pork_thousand_t": 1569.1,
+      "mutton_goat_thousand_t": 154.1,
+      "poultry_thousand_t": 1387.8,
+      "milk_thousand_t": 31069.9,
+      "eggs_million": 37139.7,
+      "wool_t": 48800,
+      "honey_t": 52469
+    },
+    {
+      "year": 2006,
+      "meat_total_slaughter_weight_thousand_t": 5278.1,
+      "beef_thousand_t": 1721.5,
+      "pork_thousand_t": 1699.2,
+      "mutton_goat_thousand_t": 156.3,
+      "poultry_thousand_t": 1632.1,
+      "milk_thousand_t": 31339.1,
+      "eggs_million": 38216.3,
+      "wool_t": 50276,
+      "honey_t": 55678
+    },
+    {
+      "year": 2007,
+      "meat_total_slaughter_weight_thousand_t": 5785.9,
+      "beef_thousand_t": 1699.8,
+      "pork_thousand_t": 1929.9,
+      "mutton_goat_thousand_t": 167.5,
+      "poultry_thousand_t": 1924.6,
+      "milk_thousand_t": 31984.2,
+      "eggs_million": 38161.8,
+      "wool_t": 52013,
+      "honey_t": 53720
+    },
+    {
+      "year": 2008,
+      "meat_total_slaughter_weight_thousand_t": 6276.7,
+      "beef_thousand_t": 1762.1,
+      "pork_thousand_t": 2054.4,
+      "mutton_goat_thousand_t": 173.8,
+      "poultry_thousand_t": 2220.2,
+      "milk_thousand_t": 32225.7,
+      "eggs_million": 38077.5,
+      "wool_t": 53513,
+      "honey_t": 57096
+    },
+    {
+      "year": 2009,
+      "meat_total_slaughter_weight_thousand_t": 6715,
+      "beef_thousand_t": 1729.2,
+      "pork_thousand_t": 2175.6,
+      "mutton_goat_thousand_t": 182.8,
+      "poultry_thousand_t": 2556.1,
+      "milk_thousand_t": 32315.1,
+      "eggs_million": 39468.4,
+      "wool_t": 54601,
+      "honey_t": 53164
+    },
+    {
+      "year": 2010,
+      "meat_total_slaughter_weight_thousand_t": 7164.8,
+      "beef_thousand_t": 1711.5,
+      "pork_thousand_t": 2337.4,
+      "mutton_goat_thousand_t": 184.4,
+      "poultry_thousand_t": 2855.4,
+      "milk_thousand_t": 31507.8,
+      "eggs_million": 40758.9,
+      "wool_t": 53443,
+      "honey_t": 51006
+    },
+    {
+      "year": 2011,
+      "meat_total_slaughter_weight_thousand_t": 7515.7,
+      "beef_thousand_t": 1608.1,
+      "pork_thousand_t": 2433.8,
+      "mutton_goat_thousand_t": 188.3,
+      "poultry_thousand_t": 3213.2,
+      "milk_thousand_t": 31204.3,
+      "eggs_million": 41288.8,
+      "wool_t": 52344,
+      "honey_t": 59323
+    },
+    {
+      "year": 2012,
+      "meat_total_slaughter_weight_thousand_t": 8077.6,
+      "beef_thousand_t": 1619.8,
+      "pork_thousand_t": 2563.3,
+      "mutton_goat_thousand_t": 190,
+      "poultry_thousand_t": 3632.2,
+      "milk_thousand_t": 31196.8,
+      "eggs_million": 42132.5,
+      "wool_t": 55038,
+      "honey_t": 64175
+    },
+    {
+      "year": 2013,
+      "meat_total_slaughter_weight_thousand_t": 8525.3,
+      "beef_thousand_t": 1608,
+      "pork_thousand_t": 2817,
+      "mutton_goat_thousand_t": 189.6,
+      "poultry_thousand_t": 3838.9,
+      "milk_thousand_t": 29865.3,
+      "eggs_million": 41390,
+      "wool_t": 54442,
+      "honey_t": 67767
+    },
+    {
+      "year": 2014,
+      "meat_total_slaughter_weight_thousand_t": 9026,
+      "beef_thousand_t": 1621.4,
+      "pork_thousand_t": 2963.6,
+      "mutton_goat_thousand_t": 202.9,
+      "poultry_thousand_t": 4164.3,
+      "milk_thousand_t": 29995.2,
+      "eggs_million": 41747.3,
+      "wool_t": 56044,
+      "honey_t": 74214
+    },
+    {
+      "year": 2015,
+      "meat_total_slaughter_weight_thousand_t": 9518.5,
+      "beef_thousand_t": 1617.1,
+      "pork_thousand_t": 3083.2,
+      "mutton_goat_thousand_t": 203.8,
+      "poultry_thousand_t": 4540.9,
+      "milk_thousand_t": 29887.5,
+      "eggs_million": 42509.6,
+      "wool_t": 55495,
+      "honey_t": 67120
+    },
+    {
+      "year": 2016,
+      "meat_total_slaughter_weight_thousand_t": 9853.3,
+      "beef_thousand_t": 1588.8,
+      "pork_thousand_t": 3355.1,
+      "mutton_goat_thousand_t": 213.2,
+      "poultry_thousand_t": 4622.4,
+      "milk_thousand_t": 29787.2,
+      "eggs_million": 43514.5,
+      "wool_t": 56006,
+      "honey_t": 69222
+    },
+    {
+      "year": 2017,
+      "meat_total_slaughter_weight_thousand_t": 10319,
+      "beef_thousand_t": 1569.3,
+      "pork_thousand_t": 3515.7,
+      "mutton_goat_thousand_t": 219.5,
+      "poultry_thousand_t": 4941,
+      "milk_thousand_t": 30184.5,
+      "eggs_million": 44829.2,
+      "wool_t": 56733,
+      "honey_t": 65167
+    },
+    {
+      "year": 2018,
+      "meat_total_slaughter_weight_thousand_t": 10629.4,
+      "beef_thousand_t": 1608.1,
+      "pork_thousand_t": 3744.2,
+      "mutton_goat_thousand_t": 223.8,
+      "poultry_thousand_t": 4980,
+      "milk_thousand_t": 30611.2,
+      "eggs_million": 44901.2,
+      "wool_t": 55471,
+      "honey_t": 65006
+    }
+  ],
+  "meta": {
+    "title": "Производство основных продуктов животноводства в России (1990–2018) - Free Download",
+    "description": "Производство скота и птицы на убой (в убойном весе) — всего и по видам, молока (тыс. т), яиц (млн шт.), шерсти и мёда (т) в России по годам. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Производство основных продуктов животноводства в России (1990–2018) | ListBase",
+    "seo_description": "Download Производство основных продуктов животноводства в России (1990–2018) — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Сельское_хозяйство_России"
+    ]
+  }
+}

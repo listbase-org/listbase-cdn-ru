@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-04T02:22:32.922Z",
-  "total_datasets": 592,
-  "total_records": 229338,
+  "generated": "2026-12-04T02:23:10.935Z",
+  "total_datasets": 593,
+  "total_records": 229367,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "geography",
@@ -1877,6 +1877,37 @@
         "xlsx": {
           "name": "ru-potreblenie-produktov-pitaniya_RU.xlsx",
           "size": 8115
+        }
+      }
+    },
+    {
+      "id": "ru-proizvodstvo-produktsii-zhivotnovodstva-po-godam",
+      "name": "Производство основных продуктов животноводства в России (1990–2018)",
+      "category": "food",
+      "record_count": 29,
+      "columns": [
+        "year",
+        "meat_total_slaughter_weight_thousand_t",
+        "beef_thousand_t",
+        "pork_thousand_t",
+        "mutton_goat_thousand_t",
+        "poultry_thousand_t",
+        "milk_thousand_t",
+        "eggs_million",
+        "wool_t",
+        "honey_t"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Сельское_хозяйство_России",
+      "updated": "2026-12",
+      "size": 12857,
+      "files": {
+        "csv": {
+          "name": "ru-proizvodstvo-produktsii-zhivotnovodstva-po-godam_RU.csv",
+          "size": 2669
+        },
+        "xlsx": {
+          "name": "ru-proizvodstvo-produktsii-zhivotnovodstva-po-godam_RU.xlsx",
+          "size": 8790
         }
       }
     },
