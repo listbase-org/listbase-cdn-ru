@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-04T02:23:10.935Z",
-  "total_datasets": 593,
-  "total_records": 229367,
+  "generated": "2026-12-05T02:24:16.719Z",
+  "total_datasets": 594,
+  "total_records": 229387,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "music",
@@ -5738,6 +5738,32 @@
         "xlsx": {
           "name": "ru-kassacionnye-i-apellyacionnye-sudy-obshchey-yurisdikcii_RU.xlsx",
           "size": 8932
+        }
+      }
+    },
+    {
+      "id": "ru-kodeksy-rossiyskoy-federatsii",
+      "name": "Действующие кодексы Российской Федерации: номера и даты принятия",
+      "category": "law",
+      "record_count": 20,
+      "columns": [
+        "name",
+        "law_number",
+        "adopted_by_duma",
+        "signed",
+        "entry_into_force"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Категория:Кодексы_Российской_Федерации",
+      "updated": "2026-12",
+      "size": 8831,
+      "files": {
+        "csv": {
+          "name": "ru-kodeksy-rossiyskoy-federatsii_RU.csv",
+          "size": 3662
+        },
+        "xlsx": {
+          "name": "ru-kodeksy-rossiyskoy-federatsii_RU.xlsx",
+          "size": 8093
         }
       }
     },
