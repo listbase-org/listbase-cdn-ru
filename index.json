@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-06T02:33:51.795Z",
-  "total_datasets": 595,
-  "total_records": 229466,
+  "generated": "2026-12-06T02:34:03.615Z",
+  "total_datasets": 596,
+  "total_records": 229553,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "sports",
@@ -13657,6 +13657,33 @@
         "xlsx": {
           "name": "ru-natsionalnyy-sostav-perepis-2021-2010_RU.xlsx",
           "size": 20120
+        }
+      }
+    },
+    {
+      "id": "ru-plotnost-naseleniya-subektov",
+      "name": "Плотность населения субъектов Российской Федерации (на 1 января 2025 года)",
+      "category": "society",
+      "record_count": 87,
+      "columns": [
+        "rank",
+        "subject",
+        "density_per_km2",
+        "population",
+        "area_km2",
+        "federal_district"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Плотность_населения_субъектов_Российской_Федерации",
+      "updated": "2026-12",
+      "size": 21176,
+      "files": {
+        "csv": {
+          "name": "ru-plotnost-naseleniya-subektov_RU.csv",
+          "size": 7033
+        },
+        "xlsx": {
+          "name": "ru-plotnost-naseleniya-subektov_RU.xlsx",
+          "size": 10978
         }
       }
     },

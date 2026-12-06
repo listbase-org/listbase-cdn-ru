@@ -1,0 +1,752 @@
+{
+  "id": "ru-plotnost-naseleniya-subektov",
+  "name": "Плотность населения субъектов Российской Федерации (на 1 января 2025 года)",
+  "title": "Плотность населения субъектов Российской Федерации (на 1 января 2025 года)",
+  "description": "Рейтинг субъектов Российской Федерации по плотности населения (чел./км²) с численностью населения на 1 января 2025 года, площадью и федеральным округом, по данным Росстата из Википедии.",
+  "category": "society",
+  "source": "https://ru.wikipedia.org/wiki/Плотность_населения_субъектов_Российской_Федерации",
+  "source_url": "https://ru.wikipedia.org/wiki/Плотность_населения_субъектов_Российской_Федерации",
+  "updated": "2026-12",
+  "record_count": 87,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "subject",
+      "label": "Subject",
+      "type": "string"
+    },
+    {
+      "key": "density_per_km2",
+      "label": "Density Per Km2",
+      "type": "number"
+    },
+    {
+      "key": "population",
+      "label": "Population",
+      "type": "number"
+    },
+    {
+      "key": "area_km2",
+      "label": "Area Km2",
+      "type": "number"
+    },
+    {
+      "key": "federal_district",
+      "label": "Federal District",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "subject": "Москва",
+      "density_per_km2": 5183.24,
+      "population": 13274285,
+      "area_km2": 2561,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 2,
+      "subject": "Санкт-Петербург",
+      "density_per_km2": 4029.17,
+      "population": 5652922,
+      "area_km2": 1403,
+      "federal_district": "СЗФО"
+    },
+    {
+      "rank": 3,
+      "subject": "Севастополь",
+      "density_per_km2": 646.18,
+      "population": 558302,
+      "area_km2": 864,
+      "federal_district": "ЮФО"
+    },
+    {
+      "rank": 4,
+      "subject": "Московская область",
+      "density_per_km2": 197.97,
+      "population": 8775735,
+      "area_km2": 44329,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 5,
+      "subject": "Республика Ингушетия",
+      "density_per_km2": 171.15,
+      "population": 534491,
+      "area_km2": 3123,
+      "federal_district": "СКФО"
+    },
+    {
+      "rank": 6,
+      "subject": "Чеченская Республика",
+      "density_per_km2": 97.49,
+      "population": 1576552,
+      "area_km2": 16171,
+      "federal_district": "СКФО"
+    },
+    {
+      "rank": 7,
+      "subject": "Республика Северная Осетия — Алания",
+      "density_per_km2": 84.99,
+      "population": 678826,
+      "area_km2": 7987,
+      "federal_district": "СКФО"
+    },
+    {
+      "rank": 8,
+      "subject": "Краснодарский край",
+      "density_per_km2": 77.4,
+      "population": 5842238,
+      "area_km2": 75485,
+      "federal_district": "ЮФО"
+    },
+    {
+      "rank": 9,
+      "subject": "Республика Крым",
+      "density_per_km2": 72.94,
+      "population": 1902249,
+      "area_km2": 26081,
+      "federal_district": "ЮФО"
+    },
+    {
+      "rank": 10,
+      "subject": "Кабардино-Балкария",
+      "density_per_km2": 72.83,
+      "population": 908214,
+      "area_km2": 12470,
+      "federal_district": "СКФО"
+    },
+    {
+      "rank": 11,
+      "subject": "Калининградская область",
+      "density_per_km2": 68.29,
+      "population": 1032904,
+      "area_km2": 15125,
+      "federal_district": "СЗФО"
+    },
+    {
+      "rank": 12,
+      "subject": "Республика Дагестан",
+      "density_per_km2": 64.85,
+      "population": 3259890,
+      "area_km2": 50270,
+      "federal_district": "СКФО"
+    },
+    {
+      "rank": 13,
+      "subject": "Республика Адыгея",
+      "density_per_km2": 64.26,
+      "population": 500731,
+      "area_km2": 7792,
+      "federal_district": "ЮФО"
+    },
+    {
+      "rank": 14,
+      "subject": "Чувашская Республика",
+      "density_per_km2": 63.23,
+      "population": 1159768,
+      "area_km2": 18343,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 15,
+      "subject": "Республика Татарстан",
+      "density_per_km2": 59.25,
+      "population": 4019606,
+      "area_km2": 67847,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 16,
+      "subject": "Самарская область",
+      "density_per_km2": 58.11,
+      "population": 3112566,
+      "area_km2": 53565,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 17,
+      "subject": "Тульская область",
+      "density_per_km2": 56.73,
+      "population": 1456791,
+      "area_km2": 25679,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 18,
+      "subject": "Белгородская область",
+      "density_per_km2": 54.62,
+      "population": 1482025,
+      "area_km2": 27134,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 19,
+      "subject": "Липецкая область",
+      "density_per_km2": 46.09,
+      "population": 1108295,
+      "area_km2": 24047,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 20,
+      "subject": "Владимирская область",
+      "density_per_km2": 44.63,
+      "population": 1297936,
+      "area_km2": 29084,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 21,
+      "subject": "Ставропольский край",
+      "density_per_km2": 43.6,
+      "population": 2884363,
+      "area_km2": 66160,
+      "federal_district": "СКФО"
+    },
+    {
+      "rank": 22,
+      "subject": "Воронежская область",
+      "density_per_km2": 43.28,
+      "population": 2260045,
+      "area_km2": 52216,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 23,
+      "subject": "Ивановская область",
+      "density_per_km2": 41.91,
+      "population": 898490,
+      "area_km2": 21437,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 24,
+      "subject": "Ростовская область",
+      "density_per_km2": 40.98,
+      "population": 4137335,
+      "area_km2": 100967,
+      "federal_district": "ЮФО"
+    },
+    {
+      "rank": 25,
+      "subject": "Нижегородская область",
+      "density_per_km2": 39.67,
+      "population": 3039421,
+      "area_km2": 76624,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 26,
+      "subject": "Челябинская область",
+      "density_per_km2": 38.24,
+      "population": 3385124,
+      "area_km2": 88529,
+      "federal_district": "УФО"
+    },
+    {
+      "rank": 27,
+      "subject": "Калужская область",
+      "density_per_km2": 35.82,
+      "population": 1066601,
+      "area_km2": 29777,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 28,
+      "subject": "Курская область",
+      "density_per_km2": 35,
+      "population": 1049783,
+      "area_km2": 29997,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 29,
+      "subject": "Удмуртская Республика",
+      "density_per_km2": 33.93,
+      "population": 1427282,
+      "area_km2": 42061,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 30,
+      "subject": "Карачаево-Черкесия",
+      "density_per_km2": 32.82,
+      "population": 468599,
+      "area_km2": 14277,
+      "federal_district": "СКФО"
+    },
+    {
+      "rank": 31,
+      "subject": "Ярославская область",
+      "density_per_km2": 32.62,
+      "population": 1180174,
+      "area_km2": 36177,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 32,
+      "subject": "Брянская область",
+      "density_per_km2": 32.5,
+      "population": 1132795,
+      "area_km2": 34857,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 33,
+      "subject": "Ульяновская область",
+      "density_per_km2": 31.34,
+      "population": 1165334,
+      "area_km2": 37181,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 34,
+      "subject": "Республика Мордовия",
+      "density_per_km2": 29.05,
+      "population": 758895,
+      "area_km2": 26128,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 35,
+      "subject": "Республика Марий Эл",
+      "density_per_km2": 28.5,
+      "population": 666202,
+      "area_km2": 23375,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 36,
+      "subject": "Пензенская область",
+      "density_per_km2": 28.3,
+      "population": 1226878,
+      "area_km2": 43352,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 37,
+      "subject": "Башкортостан",
+      "density_per_km2": 28.28,
+      "population": 4042377,
+      "area_km2": 142947,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 38,
+      "subject": "Орловская область",
+      "density_per_km2": 27.83,
+      "population": 686181,
+      "area_km2": 24652,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 39,
+      "subject": "Тамбовская область",
+      "density_per_km2": 27.47,
+      "population": 946657,
+      "area_km2": 34462,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 40,
+      "subject": "Рязанская область",
+      "density_per_km2": 27.13,
+      "population": 1074402,
+      "area_km2": 39605,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 41,
+      "subject": "Кемеровская область",
+      "density_per_km2": 26.4,
+      "population": 2527219,
+      "area_km2": 95725,
+      "federal_district": "СФО"
+    },
+    {
+      "rank": 42,
+      "subject": "Ленинградская область",
+      "density_per_km2": 24.54,
+      "population": 2059479,
+      "area_km2": 83908,
+      "federal_district": "СЗФО"
+    },
+    {
+      "rank": 43,
+      "subject": "Саратовская область",
+      "density_per_km2": 23.4,
+      "population": 2369405,
+      "area_km2": 101240,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 44,
+      "subject": "Свердловская область",
+      "density_per_km2": 21.73,
+      "population": 4221452,
+      "area_km2": 194307,
+      "federal_district": "УФО"
+    },
+    {
+      "rank": 45,
+      "subject": "Волгоградская область",
+      "density_per_km2": 21.56,
+      "population": 2434046,
+      "area_km2": 112877,
+      "federal_district": "ЮФО"
+    },
+    {
+      "rank": 46,
+      "subject": "Астраханская область",
+      "density_per_km2": 19.31,
+      "population": 946580,
+      "area_km2": 49024,
+      "federal_district": "ЮФО"
+    },
+    {
+      "rank": 47,
+      "subject": "Смоленская область",
+      "density_per_km2": 17.22,
+      "population": 857096,
+      "area_km2": 49779,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 48,
+      "subject": "Новосибирская область",
+      "density_per_km2": 15.68,
+      "population": 2786540,
+      "area_km2": 177756,
+      "federal_district": "СФО"
+    },
+    {
+      "rank": 49,
+      "subject": "Пермский край",
+      "density_per_km2": 15.5,
+      "population": 2483633,
+      "area_km2": 160236,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 50,
+      "subject": "Оренбургская область",
+      "density_per_km2": 14.69,
+      "population": 1816898,
+      "area_km2": 123702,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 51,
+      "subject": "Тверская область",
+      "density_per_km2": 14.14,
+      "population": 1190574,
+      "area_km2": 84201,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 52,
+      "subject": "Омская область",
+      "density_per_km2": 12.79,
+      "population": 1805806,
+      "area_km2": 141140,
+      "federal_district": "СФО"
+    },
+    {
+      "rank": 53,
+      "subject": "Алтайский край",
+      "density_per_km2": 12.5,
+      "population": 2099186,
+      "area_km2": 167996,
+      "federal_district": "СФО"
+    },
+    {
+      "rank": 54,
+      "subject": "Приморский край",
+      "density_per_km2": 10.93,
+      "population": 1799659,
+      "area_km2": 164673,
+      "federal_district": "ДВФО"
+    },
+    {
+      "rank": 55,
+      "subject": "Курганская область",
+      "density_per_km2": 10.41,
+      "population": 744465,
+      "area_km2": 71488,
+      "federal_district": "УФО"
+    },
+    {
+      "rank": 56,
+      "subject": "Новгородская область",
+      "density_per_km2": 10.4,
+      "population": 566960,
+      "area_km2": 54501,
+      "federal_district": "СЗФО"
+    },
+    {
+      "rank": 57,
+      "subject": "Псковская область",
+      "density_per_km2": 10.37,
+      "population": 574480,
+      "area_km2": 55399,
+      "federal_district": "СЗФО"
+    },
+    {
+      "rank": 57,
+      "subject": "Тюменская область без ХМАО и ЯНАО",
+      "density_per_km2": 10.16,
+      "population": 1626809,
+      "area_km2": 160122,
+      "federal_district": "УФО"
+    },
+    {
+      "rank": 58,
+      "subject": "Кировская область",
+      "density_per_km2": 9.31,
+      "population": 1120412,
+      "area_km2": 120374,
+      "federal_district": "ПФО"
+    },
+    {
+      "rank": 59,
+      "subject": "Костромская область",
+      "density_per_km2": 9.31,
+      "population": 560825,
+      "area_km2": 60211,
+      "federal_district": "ЦФО"
+    },
+    {
+      "rank": 60,
+      "subject": "Республика Хакасия",
+      "density_per_km2": 8.54,
+      "population": 525557,
+      "area_km2": 61569,
+      "federal_district": "СФО"
+    },
+    {
+      "rank": 61,
+      "subject": "Вологодская область",
+      "density_per_km2": 7.72,
+      "population": 1115371,
+      "area_km2": 144527,
+      "federal_district": "СЗФО"
+    },
+    {
+      "rank": 62,
+      "subject": "Сахалинская область",
+      "density_per_km2": 5.25,
+      "population": 457597,
+      "area_km2": 87101,
+      "federal_district": "ДВФО"
+    },
+    {
+      "rank": 63,
+      "subject": "Мурманская область",
+      "density_per_km2": 4.5,
+      "population": 651363,
+      "area_km2": 144902,
+      "federal_district": "СЗФО"
+    },
+    {
+      "rank": 64,
+      "subject": "Еврейская автономная область",
+      "density_per_km2": 3.98,
+      "population": 144428,
+      "area_km2": 36271,
+      "federal_district": "ДВФО"
+    },
+    {
+      "rank": 65,
+      "subject": "Республика Калмыкия",
+      "density_per_km2": 3.58,
+      "population": 267588,
+      "area_km2": 74731,
+      "federal_district": "ЮФО"
+    },
+    {
+      "rank": 66,
+      "subject": "Ханты-Мансийский автономный округ — Югра",
+      "density_per_km2": 3.33,
+      "population": 1781782,
+      "area_km2": 534801,
+      "federal_district": "УФО"
+    },
+    {
+      "rank": 67,
+      "subject": "Томская область",
+      "density_per_km2": 3.31,
+      "population": 1039728,
+      "area_km2": 314391,
+      "federal_district": "СФО"
+    },
+    {
+      "rank": 68,
+      "subject": "Иркутская область",
+      "density_per_km2": 3,
+      "population": 2322292,
+      "area_km2": 774846,
+      "federal_district": "СФО"
+    },
+    {
+      "rank": 69,
+      "subject": "Республика Карелия",
+      "density_per_km2": 2.87,
+      "population": 518950,
+      "area_km2": 180520,
+      "federal_district": "СЗФО"
+    },
+    {
+      "rank": 70,
+      "subject": "Бурятия",
+      "density_per_km2": 2.76,
+      "population": 971139,
+      "area_km2": 351334,
+      "federal_district": "ДВФО"
+    },
+    {
+      "rank": 71,
+      "subject": "Тюменская область (с ХМАО и ЯНАО)",
+      "density_per_km2": 2.69,
+      "population": 3931696,
+      "area_km2": 1464173,
+      "federal_district": "УФО"
+    },
+    {
+      "rank": 71,
+      "subject": "Архангельская область без НАО",
+      "density_per_km2": 2.29,
+      "population": 947528,
+      "area_km2": 413103,
+      "federal_district": "СЗФО"
+    },
+    {
+      "rank": 72,
+      "subject": "Забайкальский край",
+      "density_per_km2": 2.28,
+      "population": 983838,
+      "area_km2": 431892,
+      "federal_district": "ДВФО"
+    },
+    {
+      "rank": 73,
+      "subject": "Республика Алтай",
+      "density_per_km2": 2.26,
+      "population": 210095,
+      "area_km2": 92903,
+      "federal_district": "СФО"
+    },
+    {
+      "rank": 74,
+      "subject": "Амурская область",
+      "density_per_km2": 2.08,
+      "population": 753046,
+      "area_km2": 361908,
+      "federal_district": "ДВФО"
+    },
+    {
+      "rank": 75,
+      "subject": "Республика Тыва",
+      "density_per_km2": 2.01,
+      "population": 338483,
+      "area_km2": 168604,
+      "federal_district": "СФО"
+    },
+    {
+      "rank": 76,
+      "subject": "Республика Коми",
+      "density_per_km2": 1.72,
+      "population": 714785,
+      "area_km2": 416774,
+      "federal_district": "СЗФО"
+    },
+    {
+      "rank": 77,
+      "subject": "Архангельская область (с НАО)",
+      "density_per_km2": 1.68,
+      "population": 989434,
+      "area_km2": 589913,
+      "federal_district": "СЗФО"
+    },
+    {
+      "rank": 78,
+      "subject": "Хабаровский край",
+      "density_per_km2": 1.62,
+      "population": 1273488,
+      "area_km2": 787633,
+      "federal_district": "ДВФО"
+    },
+    {
+      "rank": 79,
+      "subject": "Красноярский край",
+      "density_per_km2": 1.2,
+      "population": 2837988,
+      "area_km2": 2366797,
+      "federal_district": "СФО"
+    },
+    {
+      "rank": 80,
+      "subject": "Ямало-Ненецкий автономный округ",
+      "density_per_km2": 0.68,
+      "population": 523105,
+      "area_km2": 769250,
+      "federal_district": "УФО"
+    },
+    {
+      "rank": 81,
+      "subject": "Камчатский край",
+      "density_per_km2": 0.62,
+      "population": 288200,
+      "area_km2": 464275,
+      "federal_district": "ДВФО"
+    },
+    {
+      "rank": 82,
+      "subject": "Республика Саха (Якутия)",
+      "density_per_km2": 0.33,
+      "population": 1006561,
+      "area_km2": 3083523,
+      "federal_district": "ДВФО"
+    },
+    {
+      "rank": 83,
+      "subject": "Магаданская область",
+      "density_per_km2": 0.29,
+      "population": 134544,
+      "area_km2": 462464,
+      "federal_district": "ДВФО"
+    },
+    {
+      "rank": 84,
+      "subject": "Ненецкий автономный округ",
+      "density_per_km2": 0.24,
+      "population": 41906,
+      "area_km2": 176810,
+      "federal_district": "СЗФО"
+    },
+    {
+      "rank": 85,
+      "subject": "Чукотский автономный округ",
+      "density_per_km2": 0.07,
+      "population": 47778,
+      "area_km2": 721481,
+      "federal_district": "ДВФО"
+    }
+  ],
+  "meta": {
+    "title": "Плотность населения субъектов Российской Федерации (на 1 января 2025 года) - Free Download",
+    "description": "Рейтинг субъектов Российской Федерации по плотности населения (чел./км²) с численностью населения на 1 января 2025 года, площадью и федеральным округом, по данным Росстата из Википедии. Contains 87 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Плотность населения субъектов Российской Федерации (на 1 января 2025 года) | ListBase",
+    "seo_description": "Download Плотность населения субъектов Российской Федерации (на 1 января 2025 года) — 87 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 87 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Плотность_населения_субъектов_Российской_Федерации"
+    ]
+  }
+}
