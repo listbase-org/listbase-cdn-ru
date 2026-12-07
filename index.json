@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-06T02:34:15.784Z",
-  "total_datasets": 597,
-  "total_records": 229573,
+  "generated": "2026-12-07T02:19:43.737Z",
+  "total_datasets": 598,
+  "total_records": 229588,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "entertainment",
@@ -902,6 +902,34 @@
         "xlsx": {
           "name": "ru-vrp-subektov-rf_RU.xlsx",
           "size": 11703
+        }
+      }
+    },
+    {
+      "id": "ru-ege-struktura-ekzamenov-i-minimalnye-bally",
+      "name": "ЕГЭ: структура экзаменов по предметам и минимальные баллы",
+      "category": "education",
+      "record_count": 15,
+      "columns": [
+        "subject",
+        "duration_minutes",
+        "part1_tasks",
+        "part2_tasks",
+        "max_primary_score",
+        "min_score_certificate_or_university",
+        "min_score_ministry_universities"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Единый_государственный_экзамен",
+      "updated": "2026-12",
+      "size": 7359,
+      "files": {
+        "csv": {
+          "name": "ru-ege-struktura-ekzamenov-i-minimalnye-bally_RU.csv",
+          "size": 1118
+        },
+        "xlsx": {
+          "name": "ru-ege-struktura-ekzamenov-i-minimalnye-bally_RU.xlsx",
+          "size": 7671
         }
       }
     },

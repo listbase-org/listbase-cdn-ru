@@ -1,0 +1,196 @@
+{
+  "id": "ru-ege-struktura-ekzamenov-i-minimalnye-bally",
+  "name": "ЕГЭ: структура экзаменов по предметам и минимальные баллы",
+  "title": "ЕГЭ: структура экзаменов по предметам и минимальные баллы",
+  "description": "Структура Единого государственного экзамена по предметам — длительность экзамена в минутах, число заданий первой и второй частей, максимальный первичный балл и минимальные тестовые баллы для получения аттестата и поступления в вузы, по данным Википедии на русском языке.",
+  "category": "education",
+  "source": "https://ru.wikipedia.org/wiki/Единый_государственный_экзамен",
+  "source_url": "https://ru.wikipedia.org/wiki/Единый_государственный_экзамен",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "subject",
+      "label": "Subject",
+      "type": "string"
+    },
+    {
+      "key": "duration_minutes",
+      "label": "Duration Minutes",
+      "type": "number"
+    },
+    {
+      "key": "part1_tasks",
+      "label": "Part1 Tasks",
+      "type": "number"
+    },
+    {
+      "key": "part2_tasks",
+      "label": "Part2 Tasks",
+      "type": "number"
+    },
+    {
+      "key": "max_primary_score",
+      "label": "Max Primary Score",
+      "type": "number"
+    },
+    {
+      "key": "min_score_certificate_or_university",
+      "label": "Min Score Certificate Or University",
+      "type": "string"
+    },
+    {
+      "key": "min_score_ministry_universities",
+      "label": "Min Score Ministry Universities",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "subject": "Русский язык",
+      "duration_minutes": "210",
+      "part1_tasks": 26,
+      "part2_tasks": 1,
+      "max_primary_score": 50,
+      "min_score_certificate_or_university": "24/36",
+      "min_score_ministry_universities": "40"
+    },
+    {
+      "subject": "Математика (базовый)",
+      "duration_minutes": "180",
+      "part1_tasks": 21,
+      "part2_tasks": 0,
+      "max_primary_score": 21,
+      "min_score_certificate_or_university": "7 (первичных баллов)",
+      "min_score_ministry_universities": "экзамен не учитывается при поступлении"
+    },
+    {
+      "subject": "Математика (профильный)",
+      "duration_minutes": "235",
+      "part1_tasks": 13,
+      "part2_tasks": 7,
+      "max_primary_score": 33,
+      "min_score_certificate_or_university": "27",
+      "min_score_ministry_universities": "40"
+    },
+    {
+      "subject": "Физика",
+      "duration_minutes": "235",
+      "part1_tasks": 20,
+      "part2_tasks": 6,
+      "max_primary_score": 45,
+      "min_score_certificate_or_university": "36",
+      "min_score_ministry_universities": "39"
+    },
+    {
+      "subject": "Химия",
+      "duration_minutes": "210",
+      "part1_tasks": 28,
+      "part2_tasks": 6,
+      "max_primary_score": 56,
+      "min_score_certificate_or_university": "36",
+      "min_score_ministry_universities": "39"
+    },
+    {
+      "subject": "Информатика",
+      "duration_minutes": "235",
+      "part1_tasks": 26,
+      "part2_tasks": 0,
+      "max_primary_score": 29,
+      "min_score_certificate_or_university": "40",
+      "min_score_ministry_universities": "46"
+    },
+    {
+      "subject": "Биология",
+      "duration_minutes": "235",
+      "part1_tasks": 21,
+      "part2_tasks": 7,
+      "max_primary_score": 57,
+      "min_score_certificate_or_university": "36",
+      "min_score_ministry_universities": "40"
+    },
+    {
+      "subject": "История",
+      "duration_minutes": "210",
+      "part1_tasks": 12,
+      "part2_tasks": 9,
+      "max_primary_score": 42,
+      "min_score_certificate_or_university": "32",
+      "min_score_ministry_universities": "36"
+    },
+    {
+      "subject": "География",
+      "duration_minutes": "180",
+      "part1_tasks": 21,
+      "part2_tasks": 8,
+      "max_primary_score": 38,
+      "min_score_certificate_or_university": "37",
+      "min_score_ministry_universities": "40"
+    },
+    {
+      "subject": "Английский язык",
+      "duration_minutes": "190+17",
+      "part1_tasks": 36,
+      "part2_tasks": 6,
+      "max_primary_score": 82,
+      "min_score_certificate_or_university": "22",
+      "min_score_ministry_universities": "30"
+    },
+    {
+      "subject": "Немецкий язык",
+      "duration_minutes": "190+17",
+      "part1_tasks": 36,
+      "part2_tasks": 6,
+      "max_primary_score": 82,
+      "min_score_certificate_or_university": "22",
+      "min_score_ministry_universities": "30"
+    },
+    {
+      "subject": "Французский язык",
+      "duration_minutes": "190+17",
+      "part1_tasks": 36,
+      "part2_tasks": 6,
+      "max_primary_score": 82,
+      "min_score_certificate_or_university": "22",
+      "min_score_ministry_universities": "30"
+    },
+    {
+      "subject": "Испанский язык",
+      "duration_minutes": "190+17",
+      "part1_tasks": 36,
+      "part2_tasks": 6,
+      "max_primary_score": 82,
+      "min_score_certificate_or_university": "22",
+      "min_score_ministry_universities": "30"
+    },
+    {
+      "subject": "Обществознание",
+      "duration_minutes": "210",
+      "part1_tasks": 16,
+      "part2_tasks": 9,
+      "max_primary_score": 58,
+      "min_score_certificate_or_university": "42",
+      "min_score_ministry_universities": "45"
+    },
+    {
+      "subject": "Литература",
+      "duration_minutes": "235",
+      "part1_tasks": 6,
+      "part2_tasks": 5,
+      "max_primary_score": 48,
+      "min_score_certificate_or_university": "32",
+      "min_score_ministry_universities": "40"
+    }
+  ],
+  "meta": {
+    "title": "ЕГЭ: структура экзаменов по предметам и минимальные баллы - Free Download",
+    "description": "Структура Единого государственного экзамена по предметам — длительность экзамена в минутах, число заданий первой и второй частей, максимальный первичный балл и минимальные тестовые баллы для получения аттестата и поступления в вузы, по данным Википедии на русском языке. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "ЕГЭ: структура экзаменов по предметам и минимальные баллы | ListBase",
+    "seo_description": "Download ЕГЭ: структура экзаменов по предметам и минимальные баллы — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Единый_государственный_экзамен"
+    ]
+  }
+}
