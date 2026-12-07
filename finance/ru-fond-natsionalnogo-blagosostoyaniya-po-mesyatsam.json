@@ -1,0 +1,1360 @@
+{
+  "id": "ru-fond-natsionalnogo-blagosostoyaniya-po-mesyatsam",
+  "name": "Размер Фонда национального благосостояния России по месяцам (2008–2026)",
+  "title": "Размер Фонда национального благосостояния России по месяцам (2008–2026)",
+  "description": "Объём Фонда национального благосостояния на первое число месяца — в млрд рублей, в эквиваленте в млрд долларов США по текущему курсу и в процентах к ВВП, по данным Википедии на русском языке (на основе данных Минфина России).",
+  "category": "finance",
+  "source": "https://ru.wikipedia.org/wiki/Фонд_национального_благосостояния",
+  "source_url": "https://ru.wikipedia.org/wiki/Фонд_национального_благосостояния",
+  "updated": "2026-12",
+  "record_count": 219,
+  "columns": [
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "date"
+    },
+    {
+      "key": "size_bln_rub",
+      "label": "Size Bln Rub",
+      "type": "number"
+    },
+    {
+      "key": "size_bln_usd",
+      "label": "Size Bln Usd",
+      "type": "number"
+    },
+    {
+      "key": "pct_of_gdp",
+      "label": "Pct Of Gdp",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "date": "2008-02-01",
+      "size_bln_rub": 783.31,
+      "size_bln_usd": 32,
+      "pct_of_gdp": 1.9
+    },
+    {
+      "date": "2008-03-01",
+      "size_bln_rub": 777.03,
+      "size_bln_usd": 32.22,
+      "pct_of_gdp": 1.9
+    },
+    {
+      "date": "2008-04-01",
+      "size_bln_rub": 773.57,
+      "size_bln_usd": 32.9,
+      "pct_of_gdp": 1.9
+    },
+    {
+      "date": "2008-05-01",
+      "size_bln_rub": 773.82,
+      "size_bln_usd": 32.72,
+      "pct_of_gdp": 1.9
+    },
+    {
+      "date": "2008-06-01",
+      "size_bln_rub": 773.93,
+      "size_bln_usd": 32.6,
+      "pct_of_gdp": 1.9
+    },
+    {
+      "date": "2008-07-01",
+      "size_bln_rub": 770.56,
+      "size_bln_usd": 32.85,
+      "pct_of_gdp": 1.9
+    },
+    {
+      "date": "2008-08-01",
+      "size_bln_rub": 766.48,
+      "size_bln_usd": 32.69,
+      "pct_of_gdp": 1.9
+    },
+    {
+      "date": "2008-09-01",
+      "size_bln_rub": 784.51,
+      "size_bln_usd": 31.92,
+      "pct_of_gdp": 1.9
+    },
+    {
+      "date": "2008-10-01",
+      "size_bln_rub": 1228.88,
+      "size_bln_usd": 48.68,
+      "pct_of_gdp": 3
+    },
+    {
+      "date": "2008-11-01",
+      "size_bln_rub": 1667.48,
+      "size_bln_usd": 62.82,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2008-12-01",
+      "size_bln_rub": 2108.46,
+      "size_bln_usd": 76.38,
+      "pct_of_gdp": 5.1
+    },
+    {
+      "date": "2009-01-01",
+      "size_bln_rub": 2584.49,
+      "size_bln_usd": 87.97,
+      "pct_of_gdp": 6.3
+    },
+    {
+      "date": "2009-02-01",
+      "size_bln_rub": 2991.5,
+      "size_bln_usd": 84.47,
+      "pct_of_gdp": 7.7
+    },
+    {
+      "date": "2009-03-01",
+      "size_bln_rub": 2995.51,
+      "size_bln_usd": 83.86,
+      "pct_of_gdp": 7.7
+    },
+    {
+      "date": "2009-04-01",
+      "size_bln_rub": 2915.21,
+      "size_bln_usd": 85.71,
+      "pct_of_gdp": 7.5
+    },
+    {
+      "date": "2009-05-01",
+      "size_bln_rub": 2869.44,
+      "size_bln_usd": 86.3,
+      "pct_of_gdp": 7.4
+    },
+    {
+      "date": "2009-06-01",
+      "size_bln_rub": 2784.14,
+      "size_bln_usd": 89.86,
+      "pct_of_gdp": 7.2
+    },
+    {
+      "date": "2009-07-01",
+      "size_bln_rub": 2813.94,
+      "size_bln_usd": 89.93,
+      "pct_of_gdp": 7.3
+    },
+    {
+      "date": "2009-08-01",
+      "size_bln_rub": 2858.7,
+      "size_bln_usd": 90.02,
+      "pct_of_gdp": 7.4
+    },
+    {
+      "date": "2009-09-01",
+      "size_bln_rub": 2863.08,
+      "size_bln_usd": 90.69,
+      "pct_of_gdp": 7.4
+    },
+    {
+      "date": "2009-10-01",
+      "size_bln_rub": 2764.37,
+      "size_bln_usd": 91.86,
+      "pct_of_gdp": 7.1
+    },
+    {
+      "date": "2009-11-01",
+      "size_bln_rub": 2712.56,
+      "size_bln_usd": 93.38,
+      "pct_of_gdp": 7
+    },
+    {
+      "date": "2009-12-01",
+      "size_bln_rub": 2769.84,
+      "size_bln_usd": 92.89,
+      "pct_of_gdp": 7.1
+    },
+    {
+      "date": "2010-01-01",
+      "size_bln_rub": 2769.02,
+      "size_bln_usd": 91.56,
+      "pct_of_gdp": 7.1
+    },
+    {
+      "date": "2010-02-01",
+      "size_bln_rub": 2757.89,
+      "size_bln_usd": 90.63,
+      "pct_of_gdp": 6
+    },
+    {
+      "date": "2010-03-01",
+      "size_bln_rub": 2684.21,
+      "size_bln_usd": 89.63,
+      "pct_of_gdp": 5.8
+    },
+    {
+      "date": "2010-04-01",
+      "size_bln_rub": 2630.27,
+      "size_bln_usd": 89.58,
+      "pct_of_gdp": 5.7
+    },
+    {
+      "date": "2010-05-01",
+      "size_bln_rub": 2601.62,
+      "size_bln_usd": 88.83,
+      "pct_of_gdp": 5.6
+    },
+    {
+      "date": "2010-06-01",
+      "size_bln_rub": 2616.54,
+      "size_bln_usd": 85.8,
+      "pct_of_gdp": 5.7
+    },
+    {
+      "date": "2010-07-01",
+      "size_bln_rub": 2666.41,
+      "size_bln_usd": 85.47,
+      "pct_of_gdp": 5.8
+    },
+    {
+      "date": "2010-08-01",
+      "size_bln_rub": 2663.76,
+      "size_bln_usd": 88.24,
+      "pct_of_gdp": 5.8
+    },
+    {
+      "date": "2010-09-01",
+      "size_bln_rub": 2671.54,
+      "size_bln_usd": 87.12,
+      "pct_of_gdp": 5.8
+    },
+    {
+      "date": "2010-10-01",
+      "size_bln_rub": 2722.15,
+      "size_bln_usd": 89.54,
+      "pct_of_gdp": 5.9
+    },
+    {
+      "date": "2010-11-01",
+      "size_bln_rub": 2772.8,
+      "size_bln_usd": 90.08,
+      "pct_of_gdp": 6
+    },
+    {
+      "date": "2010-12-01",
+      "size_bln_rub": 2761.96,
+      "size_bln_usd": 88.22,
+      "pct_of_gdp": 6
+    },
+    {
+      "date": "2011-01-01",
+      "size_bln_rub": 2695.52,
+      "size_bln_usd": 88.44,
+      "pct_of_gdp": 5.8
+    },
+    {
+      "date": "2011-02-01",
+      "size_bln_rub": 2674.53,
+      "size_bln_usd": 90.15,
+      "pct_of_gdp": 4.4
+    },
+    {
+      "date": "2011-03-01",
+      "size_bln_rub": 2631.98,
+      "size_bln_usd": 90.94,
+      "pct_of_gdp": 4.4
+    },
+    {
+      "date": "2011-04-01",
+      "size_bln_rub": 2609.66,
+      "size_bln_usd": 91.8,
+      "pct_of_gdp": 4.3
+    },
+    {
+      "date": "2011-05-01",
+      "size_bln_rub": 2594.58,
+      "size_bln_usd": 94.34,
+      "pct_of_gdp": 4.3
+    },
+    {
+      "date": "2011-06-01",
+      "size_bln_rub": 2597.55,
+      "size_bln_usd": 92.54,
+      "pct_of_gdp": 4.3
+    },
+    {
+      "date": "2011-07-01",
+      "size_bln_rub": 2600,
+      "size_bln_usd": 92.61,
+      "pct_of_gdp": 4.3
+    },
+    {
+      "date": "2011-08-01",
+      "size_bln_rub": 2566.04,
+      "size_bln_usd": 92.7,
+      "pct_of_gdp": 4.3
+    },
+    {
+      "date": "2011-09-01",
+      "size_bln_rub": 2673.05,
+      "size_bln_usd": 92.63,
+      "pct_of_gdp": 4.4
+    },
+    {
+      "date": "2011-10-01",
+      "size_bln_rub": 2827.1,
+      "size_bln_usd": 88.69,
+      "pct_of_gdp": 4.7
+    },
+    {
+      "date": "2011-11-01",
+      "size_bln_rub": 2726.42,
+      "size_bln_usd": 91.19,
+      "pct_of_gdp": 4.5
+    },
+    {
+      "date": "2011-12-01",
+      "size_bln_rub": 2764.4,
+      "size_bln_usd": 88.26,
+      "pct_of_gdp": 4.6
+    },
+    {
+      "date": "2012-01-01",
+      "size_bln_rub": 2794.43,
+      "size_bln_usd": 86.79,
+      "pct_of_gdp": 4.6
+    },
+    {
+      "date": "2012-02-01",
+      "size_bln_rub": 2682.21,
+      "size_bln_usd": 88.33,
+      "pct_of_gdp": 3.9
+    },
+    {
+      "date": "2012-03-01",
+      "size_bln_rub": 2600.88,
+      "size_bln_usd": 89.84,
+      "pct_of_gdp": 3.8
+    },
+    {
+      "date": "2012-04-01",
+      "size_bln_rub": 2624.78,
+      "size_bln_usd": 89.5,
+      "pct_of_gdp": 3.9
+    },
+    {
+      "date": "2012-05-01",
+      "size_bln_rub": 2619.52,
+      "size_bln_usd": 89.21,
+      "pct_of_gdp": 3.8
+    },
+    {
+      "date": "2012-06-01",
+      "size_bln_rub": 2773.78,
+      "size_bln_usd": 85.48,
+      "pct_of_gdp": 4.1
+    },
+    {
+      "date": "2012-07-01",
+      "size_bln_rub": 2810.45,
+      "size_bln_usd": 85.64,
+      "pct_of_gdp": 4.1
+    },
+    {
+      "date": "2012-08-01",
+      "size_bln_rub": 2742.85,
+      "size_bln_usd": 85.21,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2012-09-01",
+      "size_bln_rub": 2772.45,
+      "size_bln_usd": 85.85,
+      "pct_of_gdp": 4.1
+    },
+    {
+      "date": "2012-10-01",
+      "size_bln_rub": 2708.58,
+      "size_bln_usd": 87.61,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2012-11-01",
+      "size_bln_rub": 2748.67,
+      "size_bln_usd": 87.19,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2012-12-01",
+      "size_bln_rub": 2716.61,
+      "size_bln_usd": 87.47,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2013-01-01",
+      "size_bln_rub": 2690.63,
+      "size_bln_usd": 88.59,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2013-02-01",
+      "size_bln_rub": 2678.63,
+      "size_bln_usd": 89.21,
+      "pct_of_gdp": 3.7
+    },
+    {
+      "date": "2013-03-01",
+      "size_bln_rub": 2682.58,
+      "size_bln_usd": 87.61,
+      "pct_of_gdp": 3.7
+    },
+    {
+      "date": "2013-04-01",
+      "size_bln_rub": 2696.73,
+      "size_bln_usd": 86.76,
+      "pct_of_gdp": 3.7
+    },
+    {
+      "date": "2013-05-01",
+      "size_bln_rub": 2727.79,
+      "size_bln_usd": 87.27,
+      "pct_of_gdp": 3.7
+    },
+    {
+      "date": "2013-06-01",
+      "size_bln_rub": 2739.33,
+      "size_bln_usd": 86.72,
+      "pct_of_gdp": 3.8
+    },
+    {
+      "date": "2013-07-01",
+      "size_bln_rub": 2828.23,
+      "size_bln_usd": 86.47,
+      "pct_of_gdp": 3.9
+    },
+    {
+      "date": "2013-08-01",
+      "size_bln_rub": 2858.04,
+      "size_bln_usd": 86.9,
+      "pct_of_gdp": 3.9
+    },
+    {
+      "date": "2013-09-01",
+      "size_bln_rub": 2884.79,
+      "size_bln_usd": 86.77,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2013-10-01",
+      "size_bln_rub": 2847.35,
+      "size_bln_usd": 88.03,
+      "pct_of_gdp": 3.9
+    },
+    {
+      "date": "2013-11-01",
+      "size_bln_rub": 2845.19,
+      "size_bln_usd": 88.74,
+      "pct_of_gdp": 3.9
+    },
+    {
+      "date": "2013-12-01",
+      "size_bln_rub": 2922.79,
+      "size_bln_usd": 88.06,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2014-01-01",
+      "size_bln_rub": 2900.64,
+      "size_bln_usd": 88.63,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2014-02-01",
+      "size_bln_rub": 3079.94,
+      "size_bln_usd": 87.39,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2014-03-01",
+      "size_bln_rub": 3145.34,
+      "size_bln_usd": 87.25,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2014-04-01",
+      "size_bln_rub": 3122.51,
+      "size_bln_usd": 87.5,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2014-05-01",
+      "size_bln_rub": 3127.94,
+      "size_bln_usd": 87.62,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2014-06-01",
+      "size_bln_rub": 3033.17,
+      "size_bln_usd": 87.32,
+      "pct_of_gdp": 3.8
+    },
+    {
+      "date": "2014-07-01",
+      "size_bln_rub": 2957.38,
+      "size_bln_usd": 87.94,
+      "pct_of_gdp": 3.7
+    },
+    {
+      "date": "2014-08-01",
+      "size_bln_rub": 3088.79,
+      "size_bln_usd": 86.46,
+      "pct_of_gdp": 3.9
+    },
+    {
+      "date": "2014-09-01",
+      "size_bln_rub": 3150.5,
+      "size_bln_usd": 85.31,
+      "pct_of_gdp": 4
+    },
+    {
+      "date": "2014-10-01",
+      "size_bln_rub": 3276.79,
+      "size_bln_usd": 83.2,
+      "pct_of_gdp": 4.1
+    },
+    {
+      "date": "2014-11-01",
+      "size_bln_rub": 3547.02,
+      "size_bln_usd": 81.74,
+      "pct_of_gdp": 4.5
+    },
+    {
+      "date": "2014-12-01",
+      "size_bln_rub": 3994.12,
+      "size_bln_usd": 79.97,
+      "pct_of_gdp": 5
+    },
+    {
+      "date": "2015-01-01",
+      "size_bln_rub": 4388.09,
+      "size_bln_usd": 78,
+      "pct_of_gdp": 5.3
+    },
+    {
+      "date": "2015-02-01",
+      "size_bln_rub": 5101.83,
+      "size_bln_usd": 74.02,
+      "pct_of_gdp": 6.1
+    },
+    {
+      "date": "2015-03-01",
+      "size_bln_rub": 4590.59,
+      "size_bln_usd": 74.92,
+      "pct_of_gdp": 5.5
+    },
+    {
+      "date": "2015-04-01",
+      "size_bln_rub": 4346.94,
+      "size_bln_usd": 74.35,
+      "pct_of_gdp": 5.2
+    },
+    {
+      "date": "2015-05-01",
+      "size_bln_rub": 3946.42,
+      "size_bln_usd": 76.33,
+      "pct_of_gdp": 4.7
+    },
+    {
+      "date": "2015-06-01",
+      "size_bln_rub": 4018.51,
+      "size_bln_usd": 75.86,
+      "pct_of_gdp": 4.8
+    },
+    {
+      "date": "2015-07-01",
+      "size_bln_rub": 4200.53,
+      "size_bln_usd": 75.65,
+      "pct_of_gdp": 5.1
+    },
+    {
+      "date": "2015-08-01",
+      "size_bln_rub": 4398.15,
+      "size_bln_usd": 74.56,
+      "pct_of_gdp": 5.3
+    },
+    {
+      "date": "2015-09-01",
+      "size_bln_rub": 4903.67,
+      "size_bln_usd": 73.76,
+      "pct_of_gdp": 5.9
+    },
+    {
+      "date": "2015-10-01",
+      "size_bln_rub": 4878.8,
+      "size_bln_usd": 73.66,
+      "pct_of_gdp": 5.9
+    },
+    {
+      "date": "2015-11-01",
+      "size_bln_rub": 4728.39,
+      "size_bln_usd": 73.45,
+      "pct_of_gdp": 5.7
+    },
+    {
+      "date": "2015-12-01",
+      "size_bln_rub": 4784.05,
+      "size_bln_usd": 72.22,
+      "pct_of_gdp": 5.8
+    },
+    {
+      "date": "2016-01-01",
+      "size_bln_rub": 5227.18,
+      "size_bln_usd": 71.72,
+      "pct_of_gdp": 6.1
+    },
+    {
+      "date": "2016-02-01",
+      "size_bln_rub": 5348.66,
+      "size_bln_usd": 71.15,
+      "pct_of_gdp": 6.2
+    },
+    {
+      "date": "2016-03-01",
+      "size_bln_rub": 5356.96,
+      "size_bln_usd": 71.34,
+      "pct_of_gdp": 6.3
+    },
+    {
+      "date": "2016-04-01",
+      "size_bln_rub": 4947.33,
+      "size_bln_usd": 73.18,
+      "pct_of_gdp": 5.8
+    },
+    {
+      "date": "2016-05-01",
+      "size_bln_rub": 4751.69,
+      "size_bln_usd": 73.86,
+      "pct_of_gdp": 5.5
+    },
+    {
+      "date": "2016-06-01",
+      "size_bln_rub": 4823.19,
+      "size_bln_usd": 72.99,
+      "pct_of_gdp": 5.6
+    },
+    {
+      "date": "2016-07-01",
+      "size_bln_rub": 4675.36,
+      "size_bln_usd": 72.76,
+      "pct_of_gdp": 5.5
+    },
+    {
+      "date": "2016-08-01",
+      "size_bln_rub": 4842,
+      "size_bln_usd": 72.21,
+      "pct_of_gdp": 5.7
+    },
+    {
+      "date": "2016-09-01",
+      "size_bln_rub": 4719.17,
+      "size_bln_usd": 72.71,
+      "pct_of_gdp": 5.5
+    },
+    {
+      "date": "2016-10-01",
+      "size_bln_rub": 4617.54,
+      "size_bln_usd": 72.71,
+      "pct_of_gdp": 5.4
+    },
+    {
+      "date": "2016-11-01",
+      "size_bln_rub": 4541.93,
+      "size_bln_usd": 72.2,
+      "pct_of_gdp": 5.3
+    },
+    {
+      "date": "2016-12-01",
+      "size_bln_rub": 4628.09,
+      "size_bln_usd": 71.26,
+      "pct_of_gdp": 5.4
+    },
+    {
+      "date": "2017-01-01",
+      "size_bln_rub": 4359.16,
+      "size_bln_usd": 71.87,
+      "pct_of_gdp": 4.7
+    },
+    {
+      "date": "2017-02-01",
+      "size_bln_rub": 4359.3,
+      "size_bln_usd": 72.46,
+      "pct_of_gdp": 4.7
+    },
+    {
+      "date": "2017-03-01",
+      "size_bln_rub": 4206.38,
+      "size_bln_usd": 72.6,
+      "pct_of_gdp": 4.6
+    },
+    {
+      "date": "2017-04-01",
+      "size_bln_rub": 4134.27,
+      "size_bln_usd": 73.33,
+      "pct_of_gdp": 4.5
+    },
+    {
+      "date": "2017-05-01",
+      "size_bln_rub": 4192.5,
+      "size_bln_usd": 73.57,
+      "pct_of_gdp": 4.5
+    },
+    {
+      "date": "2017-06-01",
+      "size_bln_rub": 4192.3,
+      "size_bln_usd": 74.18,
+      "pct_of_gdp": 4.6
+    },
+    {
+      "date": "2017-07-01",
+      "size_bln_rub": 4385.49,
+      "size_bln_usd": 74.22,
+      "pct_of_gdp": 4.8
+    },
+    {
+      "date": "2017-08-01",
+      "size_bln_rub": 4449.35,
+      "size_bln_usd": 74.72,
+      "pct_of_gdp": 4.8
+    },
+    {
+      "date": "2017-09-01",
+      "size_bln_rub": 4425.68,
+      "size_bln_usd": 75.36,
+      "pct_of_gdp": 4.8
+    },
+    {
+      "date": "2017-10-01",
+      "size_bln_rub": 4210.36,
+      "size_bln_usd": 72.57,
+      "pct_of_gdp": 4.6
+    },
+    {
+      "date": "2017-11-01",
+      "size_bln_rub": 4130.81,
+      "size_bln_usd": 69.36,
+      "pct_of_gdp": 4.4
+    },
+    {
+      "date": "2017-12-01",
+      "size_bln_rub": 3904.76,
+      "size_bln_usd": 66.94,
+      "pct_of_gdp": 4.3
+    },
+    {
+      "date": "2018-01-01",
+      "size_bln_rub": 3752.94,
+      "size_bln_usd": 65.15,
+      "pct_of_gdp": 3.6
+    },
+    {
+      "date": "2018-02-01",
+      "size_bln_rub": 3729.71,
+      "size_bln_usd": 66.26,
+      "pct_of_gdp": 3.6
+    },
+    {
+      "date": "2018-03-01",
+      "size_bln_rub": 3698.96,
+      "size_bln_usd": 66.44,
+      "pct_of_gdp": 3.5
+    },
+    {
+      "date": "2018-04-01",
+      "size_bln_rub": 3772.83,
+      "size_bln_usd": 65.88,
+      "pct_of_gdp": 3.6
+    },
+    {
+      "date": "2018-05-01",
+      "size_bln_rub": 3962.67,
+      "size_bln_usd": 63.91,
+      "pct_of_gdp": 3.8
+    },
+    {
+      "date": "2018-06-01",
+      "size_bln_rub": 3927.58,
+      "size_bln_usd": 62.75,
+      "pct_of_gdp": 3.8
+    },
+    {
+      "date": "2018-07-01",
+      "size_bln_rub": 4839.26,
+      "size_bln_usd": 77.11,
+      "pct_of_gdp": 4.6
+    },
+    {
+      "date": "2018-08-01",
+      "size_bln_rub": 4844.38,
+      "size_bln_usd": 77.16,
+      "pct_of_gdp": 4.6
+    },
+    {
+      "date": "2018-09-01",
+      "size_bln_rub": 5160.28,
+      "size_bln_usd": 75.79,
+      "pct_of_gdp": 4.9
+    },
+    {
+      "date": "2018-10-01",
+      "size_bln_rub": 5004.49,
+      "size_bln_usd": 76.2,
+      "pct_of_gdp": 4.8
+    },
+    {
+      "date": "2018-11-01",
+      "size_bln_rub": 4972.44,
+      "size_bln_usd": 75.59,
+      "pct_of_gdp": 4.8
+    },
+    {
+      "date": "2018-12-01",
+      "size_bln_rub": 4567.74,
+      "size_bln_usd": 68.55,
+      "pct_of_gdp": 4.4
+    },
+    {
+      "date": "2019-01-01",
+      "size_bln_rub": 4036.05,
+      "size_bln_usd": 58.1,
+      "pct_of_gdp": 3.7
+    },
+    {
+      "date": "2019-02-01",
+      "size_bln_rub": 3903,
+      "size_bln_usd": 59.05,
+      "pct_of_gdp": 3.5
+    },
+    {
+      "date": "2019-03-01",
+      "size_bln_rub": 3887.88,
+      "size_bln_usd": 59.12,
+      "pct_of_gdp": 3.5
+    },
+    {
+      "date": "2019-04-01",
+      "size_bln_rub": 3828.25,
+      "size_bln_usd": 59.14,
+      "pct_of_gdp": 3.5
+    },
+    {
+      "date": "2019-05-01",
+      "size_bln_rub": 3814.44,
+      "size_bln_usd": 58.96,
+      "pct_of_gdp": 3.5
+    },
+    {
+      "date": "2019-06-01",
+      "size_bln_rub": 3821.72,
+      "size_bln_usd": 58.74,
+      "pct_of_gdp": 3.5
+    },
+    {
+      "date": "2019-07-01",
+      "size_bln_rub": 3762.96,
+      "size_bln_usd": 59.66,
+      "pct_of_gdp": 3.4
+    },
+    {
+      "date": "2019-08-01",
+      "size_bln_rub": 7867.7,
+      "size_bln_usd": 124.14,
+      "pct_of_gdp": 7.1
+    },
+    {
+      "date": "2019-09-01",
+      "size_bln_rub": 8170.49,
+      "size_bln_usd": 122.88,
+      "pct_of_gdp": 7.4
+    },
+    {
+      "date": "2019-10-01",
+      "size_bln_rub": 7927.69,
+      "size_bln_usd": 123.07,
+      "pct_of_gdp": 7.2
+    },
+    {
+      "date": "2019-11-01",
+      "size_bln_rub": 7949.61,
+      "size_bln_usd": 124.46,
+      "pct_of_gdp": 7.2
+    },
+    {
+      "date": "2019-12-01",
+      "size_bln_rub": 7946.22,
+      "size_bln_usd": 124,
+      "pct_of_gdp": 7.2
+    },
+    {
+      "date": "2020-01-01",
+      "size_bln_rub": 7773.06,
+      "size_bln_usd": 125.56,
+      "pct_of_gdp": 6.8
+    },
+    {
+      "date": "2020-02-01",
+      "size_bln_rub": 7840.55,
+      "size_bln_usd": 124.38,
+      "pct_of_gdp": 6.9
+    },
+    {
+      "date": "2020-03-01",
+      "size_bln_rub": 8249.59,
+      "size_bln_usd": 123.4,
+      "pct_of_gdp": 7.3
+    },
+    {
+      "date": "2020-04-01",
+      "size_bln_rub": 12855.75,
+      "size_bln_usd": 165.38,
+      "pct_of_gdp": 11.3
+    },
+    {
+      "date": "2020-05-01",
+      "size_bln_rub": 12405.77,
+      "size_bln_usd": 168.35,
+      "pct_of_gdp": 10.9
+    },
+    {
+      "date": "2020-06-01",
+      "size_bln_rub": 12161.48,
+      "size_bln_usd": 171.89,
+      "pct_of_gdp": 10.7
+    },
+    {
+      "date": "2020-07-01",
+      "size_bln_rub": 12139.6,
+      "size_bln_usd": 173.54,
+      "pct_of_gdp": 10.7
+    },
+    {
+      "date": "2020-08-01",
+      "size_bln_rub": 12958.68,
+      "size_bln_usd": 176.64,
+      "pct_of_gdp": 11.4
+    },
+    {
+      "date": "2020-09-01",
+      "size_bln_rub": 13256.66,
+      "size_bln_usd": 177.61,
+      "pct_of_gdp": 11.7
+    },
+    {
+      "date": "2020-10-01",
+      "size_bln_rub": 13733.05,
+      "size_bln_usd": 172.34,
+      "pct_of_gdp": 12.1
+    },
+    {
+      "date": "2020-11-01",
+      "size_bln_rub": 13298.63,
+      "size_bln_usd": 167.63,
+      "pct_of_gdp": 11.7
+    },
+    {
+      "date": "2020-12-01",
+      "size_bln_rub": 13457,
+      "size_bln_usd": 177.393,
+      "pct_of_gdp": 11.8
+    },
+    {
+      "date": "2021-01-01",
+      "size_bln_rub": 13546,
+      "size_bln_usd": 183.362,
+      "pct_of_gdp": 11.9
+    },
+    {
+      "date": "2021-02-01",
+      "size_bln_rub": 13649,
+      "size_bln_usd": 179,
+      "pct_of_gdp": 11.8
+    },
+    {
+      "date": "2021-03-01",
+      "size_bln_rub": 13552.05,
+      "size_bln_usd": 182.06,
+      "pct_of_gdp": 11.7
+    },
+    {
+      "date": "2021-04-01",
+      "size_bln_rub": 13802.1185,
+      "size_bln_usd": 182.3,
+      "pct_of_gdp": 11.9
+    },
+    {
+      "date": "2021-05-01",
+      "size_bln_rub": 13825,
+      "size_bln_usd": 185.9,
+      "pct_of_gdp": 12
+    },
+    {
+      "date": "2021-06-01",
+      "size_bln_rub": 13938,
+      "size_bln_usd": 189.4,
+      "pct_of_gdp": 12.1
+    },
+    {
+      "date": "2021-07-01",
+      "size_bln_rub": 13574,
+      "size_bln_usd": 187.57,
+      "pct_of_gdp": 11.7
+    },
+    {
+      "date": "2021-08-01",
+      "size_bln_rub": 13757,
+      "size_bln_usd": 188.1,
+      "pct_of_gdp": 11.9
+    },
+    {
+      "date": "2021-09-01",
+      "size_bln_rub": 14016.05,
+      "size_bln_usd": 190.51,
+      "pct_of_gdp": 12.1
+    },
+    {
+      "date": "2021-10-01",
+      "size_bln_rub": 13898.52,
+      "size_bln_usd": 191.02,
+      "pct_of_gdp": 10.6
+    },
+    {
+      "date": "2021-11-01",
+      "size_bln_rub": 13945.07,
+      "size_bln_usd": 197.75,
+      "pct_of_gdp": 10.6
+    },
+    {
+      "date": "2021-12-01",
+      "size_bln_rub": 13886.33,
+      "size_bln_usd": 185.2,
+      "pct_of_gdp": 10.6
+    },
+    {
+      "date": "2022-01-01",
+      "size_bln_rub": 13565.35,
+      "size_bln_usd": 182.59,
+      "pct_of_gdp": 10.4
+    },
+    {
+      "date": "2022-02-01",
+      "size_bln_rub": 13610.27,
+      "size_bln_usd": 174.9,
+      "pct_of_gdp": 10.2
+    },
+    {
+      "date": "2022-03-01",
+      "size_bln_rub": 12935.11,
+      "size_bln_usd": 154.82,
+      "pct_of_gdp": 9.7
+    },
+    {
+      "date": "2022-04-01",
+      "size_bln_rub": 13052.3,
+      "size_bln_usd": 155.23,
+      "pct_of_gdp": 9.8
+    },
+    {
+      "date": "2022-05-01",
+      "size_bln_rub": 11005.37,
+      "size_bln_usd": 154.95,
+      "pct_of_gdp": 8.3
+    },
+    {
+      "date": "2022-06-01",
+      "size_bln_rub": 12476.37,
+      "size_bln_usd": 197.725,
+      "pct_of_gdp": 9.4
+    },
+    {
+      "date": "2022-08-01",
+      "size_bln_rub": 12155.885,
+      "size_bln_usd": 198.269,
+      "pct_of_gdp": 9.1
+    },
+    {
+      "date": "2022-09-01",
+      "size_bln_rub": 11869.9,
+      "size_bln_usd": 196.63,
+      "pct_of_gdp": 8.9
+    },
+    {
+      "date": "2022-10-01",
+      "size_bln_rub": 10792.19,
+      "size_bln_usd": 187.97,
+      "pct_of_gdp": 8.1
+    },
+    {
+      "date": "2022-11-01",
+      "size_bln_rub": 11374.082,
+      "size_bln_usd": 184.841,
+      "pct_of_gdp": 8.5
+    },
+    {
+      "date": "2022-12-01",
+      "size_bln_rub": 11389.51,
+      "size_bln_usd": 186.49,
+      "pct_of_gdp": 8.5
+    },
+    {
+      "date": "2023-01-01",
+      "size_bln_rub": 10434.58,
+      "size_bln_usd": 148.35,
+      "pct_of_gdp": 7.8
+    },
+    {
+      "date": "2023-02-01",
+      "size_bln_rub": 10807.595,
+      "size_bln_usd": 155.298,
+      "pct_of_gdp": 7.2
+    },
+    {
+      "date": "2023-03-01",
+      "size_bln_rub": 11106.4,
+      "size_bln_usd": 147.237,
+      "pct_of_gdp": 7.4
+    },
+    {
+      "date": "2023-04-01",
+      "size_bln_rub": 11906.061,
+      "size_bln_usd": 154.451,
+      "pct_of_gdp": 7.9
+    },
+    {
+      "date": "2023-05-01",
+      "size_bln_rub": 12475.588,
+      "size_bln_usd": 154.958,
+      "pct_of_gdp": 8.3
+    },
+    {
+      "date": "2023-08-01",
+      "size_bln_rub": 13313.45,
+      "size_bln_usd": 146.337,
+      "pct_of_gdp": 8.9
+    },
+    {
+      "date": "2023-09-01",
+      "size_bln_rub": 13703.6,
+      "size_bln_usd": 142.853,
+      "pct_of_gdp": 9.1
+    },
+    {
+      "date": "2023-10-01",
+      "size_bln_rub": 13648.3,
+      "size_bln_usd": 140.106,
+      "pct_of_gdp": 9.1
+    },
+    {
+      "date": "2023-11-01",
+      "size_bln_rub": 13541.2,
+      "size_bln_usd": 145.224,
+      "pct_of_gdp": 9
+    },
+    {
+      "date": "2023-12-01",
+      "size_bln_rub": 13432.97,
+      "size_bln_usd": 151.129,
+      "pct_of_gdp": 9
+    },
+    {
+      "date": "2024-01-01",
+      "size_bln_rub": 11965.1,
+      "size_bln_usd": 133.407,
+      "pct_of_gdp": 8
+    },
+    {
+      "date": "2024-02-01",
+      "size_bln_rub": 11922.4,
+      "size_bln_usd": 133.526,
+      "pct_of_gdp": 6.6
+    },
+    {
+      "date": "2024-03-01",
+      "size_bln_rub": 12259,
+      "size_bln_usd": 133.436,
+      "pct_of_gdp": 6.8
+    },
+    {
+      "date": "2024-04-01",
+      "size_bln_rub": 12534.4,
+      "size_bln_usd": 135.704,
+      "pct_of_gdp": 7
+    },
+    {
+      "date": "2024-05-01",
+      "size_bln_rub": 12750.8,
+      "size_bln_usd": 138.929,
+      "pct_of_gdp": 7.1
+    },
+    {
+      "date": "2024-06-01",
+      "size_bln_rub": 12601.4,
+      "size_bln_usd": 141.489,
+      "pct_of_gdp": 7
+    },
+    {
+      "date": "2024-07-01",
+      "size_bln_rub": 12601.7,
+      "size_bln_usd": 146.962,
+      "pct_of_gdp": 7
+    },
+    {
+      "date": "2024-08-01",
+      "size_bln_rub": 12165.8,
+      "size_bln_usd": 133.416,
+      "pct_of_gdp": 6.4
+    },
+    {
+      "date": "2024-09-01",
+      "size_bln_rub": 12277.511,
+      "size_bln_usd": 142.216,
+      "pct_of_gdp": 6.4
+    },
+    {
+      "date": "2024-10-01",
+      "size_bln_rub": 12787.132,
+      "size_bln_usd": 137.922,
+      "pct_of_gdp": 6.7
+    },
+    {
+      "date": "2024-11-01",
+      "size_bln_rub": 12726.198,
+      "size_bln_usd": 131.126,
+      "pct_of_gdp": 6.6
+    },
+    {
+      "date": "2024-12-01",
+      "size_bln_rub": 13096.719,
+      "size_bln_usd": 121.558,
+      "pct_of_gdp": 6.8
+    },
+    {
+      "date": "2025-01-01",
+      "size_bln_rub": 11879.973,
+      "size_bln_usd": 116.837,
+      "pct_of_gdp": 6.2
+    },
+    {
+      "date": "2025-02-01",
+      "size_bln_rub": 11965.8,
+      "size_bln_usd": 122.09,
+      "pct_of_gdp": 5.6
+    },
+    {
+      "date": "2025-03-01",
+      "size_bln_rub": 11880.61,
+      "size_bln_usd": 135.47,
+      "pct_of_gdp": 5.5
+    },
+    {
+      "date": "2025-04-01",
+      "size_bln_rub": 11750,
+      "size_bln_usd": 140.4,
+      "pct_of_gdp": 5.5
+    },
+    {
+      "date": "2025-05-01",
+      "size_bln_rub": 11791.774,
+      "size_bln_usd": 144.575,
+      "pct_of_gdp": 5.5
+    },
+    {
+      "date": "2025-07-01",
+      "size_bln_rub": 13090.6,
+      "size_bln_usd": 166.8,
+      "pct_of_gdp": 5.9
+    },
+    {
+      "date": "2025-08-01",
+      "size_bln_rub": 13080.455,
+      "size_bln_usd": 159.84,
+      "pct_of_gdp": 5.9
+    },
+    {
+      "date": "2025-09-01",
+      "size_bln_rub": 13142.341,
+      "size_bln_usd": 163.601,
+      "pct_of_gdp": 5.9
+    },
+    {
+      "date": "2025-10-01",
+      "size_bln_rub": 13162.797,
+      "size_bln_usd": 158.841,
+      "pct_of_gdp": 5.9
+    },
+    {
+      "date": "2025-11-01",
+      "size_bln_rub": 13201.461,
+      "size_bln_usd": 163.986,
+      "pct_of_gdp": 6
+    },
+    {
+      "date": "2025-12-01",
+      "size_bln_rub": 13259.02,
+      "size_bln_usd": 169.491,
+      "pct_of_gdp": 6.1
+    },
+    {
+      "date": "2026-01-01",
+      "size_bln_rub": 13415.16,
+      "size_bln_usd": 171.49,
+      "pct_of_gdp": 6.2
+    },
+    {
+      "date": "2026-02-01",
+      "size_bln_rub": 13639,
+      "size_bln_usd": 180.097,
+      "pct_of_gdp": 5.8
+    },
+    {
+      "date": "2026-05-01",
+      "size_bln_rub": 13213.19,
+      "size_bln_usd": 176.457,
+      "pct_of_gdp": 5.6
+    },
+    {
+      "date": "2026-06-01",
+      "size_bln_rub": 12955.28,
+      "size_bln_usd": 182.411,
+      "pct_of_gdp": 5.5
+    },
+    {
+      "date": "2026-07-01",
+      "size_bln_rub": 13104.15,
+      "size_bln_usd": 168.534,
+      "pct_of_gdp": 5.6
+    },
+    {
+      "date": "2026-08-01",
+      "size_bln_rub": 12720.85,
+      "size_bln_usd": 159.295,
+      "pct_of_gdp": 5.4
+    },
+    {
+      "date": "2026-09-01",
+      "size_bln_rub": 13194.88,
+      "size_bln_usd": 154.145,
+      "pct_of_gdp": 5.6
+    },
+    {
+      "date": "2026-10-01",
+      "size_bln_rub": 12984.6,
+      "size_bln_usd": 153.795,
+      "pct_of_gdp": 5.5
+    }
+  ],
+  "meta": {
+    "title": "Размер Фонда национального благосостояния России по месяцам (2008–2026) - Free Download",
+    "description": "Объём Фонда национального благосостояния на первое число месяца — в млрд рублей, в эквиваленте в млрд долларов США по текущему курсу и в процентах к ВВП, по данным Википедии на русском языке (на основе данных Минфина России). Contains 219 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Размер Фонда национального благосостояния России по месяцам (2008–2026) | ListBase",
+    "seo_description": "Download Размер Фонда национального благосостояния России по месяцам (2008–2026) — 219 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 219 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Фонд_национального_благосостояния"
+    ]
+  }
+}

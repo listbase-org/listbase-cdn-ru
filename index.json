@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-07T02:19:43.737Z",
-  "total_datasets": 598,
-  "total_records": 229588,
+  "generated": "2026-12-07T02:19:56.287Z",
+  "total_datasets": 599,
+  "total_records": 229807,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "food",
@@ -1664,6 +1664,31 @@
         "xlsx": {
           "name": "ru-banknoty-banka-rossii_RU.xlsx",
           "size": 9321
+        }
+      }
+    },
+    {
+      "id": "ru-fond-natsionalnogo-blagosostoyaniya-po-mesyatsam",
+      "name": "Размер Фонда национального благосостояния России по месяцам (2008–2026)",
+      "category": "finance",
+      "record_count": 219,
+      "columns": [
+        "date",
+        "size_bln_rub",
+        "size_bln_usd",
+        "pct_of_gdp"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Фонд_национального_благосостояния",
+      "updated": "2026-12",
+      "size": 30215,
+      "files": {
+        "csv": {
+          "name": "ru-fond-natsionalnogo-blagosostoyaniya-po-mesyatsam_RU.csv",
+          "size": 8222
+        },
+        "xlsx": {
+          "name": "ru-fond-natsionalnogo-blagosostoyaniya-po-mesyatsam_RU.xlsx",
+          "size": 13325
         }
       }
     },
