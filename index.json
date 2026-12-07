@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-07T02:19:56.287Z",
-  "total_datasets": 599,
-  "total_records": 229807,
+  "generated": "2026-12-07T02:20:07.291Z",
+  "total_datasets": 600,
+  "total_records": 229846,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "transport",
@@ -14658,6 +14658,33 @@
         "xlsx": {
           "name": "ru-muzei-zapovedniki_RU.xlsx",
           "size": 12232
+        }
+      }
+    },
+    {
+      "id": "ru-poezdki-inostrantsev-v-rossiyu-po-stranam-2014-2017",
+      "name": "Поездки иностранных граждан в Россию по странам (2014–2017)",
+      "category": "tourism",
+      "record_count": 39,
+      "columns": [
+        "no",
+        "country",
+        "trips_2014",
+        "trips_2015",
+        "trips_2016",
+        "trips_2017_rounded"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Туризм_в_России",
+      "updated": "2026-12",
+      "size": 10028,
+      "files": {
+        "csv": {
+          "name": "ru-poezdki-inostrantsev-v-rossiyu-po-stranam-2014-2017_RU.csv",
+          "size": 2378
+        },
+        "xlsx": {
+          "name": "ru-poezdki-inostrantsev-v-rossiyu-po-stranam-2014-2017_RU.xlsx",
+          "size": 8636
         }
       }
     },

@@ -1,0 +1,368 @@
+{
+  "id": "ru-poezdki-inostrantsev-v-rossiyu-po-stranam-2014-2017",
+  "name": "Поездки иностранных граждан в Россию по странам (2014–2017)",
+  "title": "Поездки иностранных граждан в Россию по странам (2014–2017)",
+  "description": "Число въездов (поездок) иностранных граждан в Российскую Федерацию по странам в 2014–2017 годах (значения за 2017 г. округлены, отдельные значения приблизительные), по данным Википедии на русском языке (на основе данных Пограничной службы ФСБ России и Росстата).",
+  "category": "tourism",
+  "source": "https://ru.wikipedia.org/wiki/Туризм_в_России",
+  "source_url": "https://ru.wikipedia.org/wiki/Туризм_в_России",
+  "updated": "2026-12",
+  "record_count": 39,
+  "columns": [
+    {
+      "key": "no",
+      "label": "No",
+      "type": "number"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string"
+    },
+    {
+      "key": "trips_2014",
+      "label": "Trips 2014",
+      "type": "number"
+    },
+    {
+      "key": "trips_2015",
+      "label": "Trips 2015",
+      "type": "number"
+    },
+    {
+      "key": "trips_2016",
+      "label": "Trips 2016",
+      "type": "number"
+    },
+    {
+      "key": "trips_2017_rounded",
+      "label": "Trips 2017 Rounded",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "no": 1,
+      "country": "Украина",
+      "trips_2014": 8435654,
+      "trips_2015": 8911705,
+      "trips_2016": 8569264,
+      "trips_2017_rounded": 8723000
+    },
+    {
+      "no": 2,
+      "country": "Казахстан",
+      "trips_2014": 3733319,
+      "trips_2015": 4711082,
+      "trips_2016": 3564152,
+      "trips_2017_rounded": 3485000
+    },
+    {
+      "no": 3,
+      "country": "Финляндия",
+      "trips_2014": 1380179,
+      "trips_2015": 1415853,
+      "trips_2016": 1319030,
+      "trips_2017_rounded": 1017000
+    },
+    {
+      "no": 4,
+      "country": "Китай",
+      "trips_2014": 873792,
+      "trips_2015": 1121536,
+      "trips_2016": 1288720,
+      "trips_2017_rounded": 1478000
+    },
+    {
+      "no": 5,
+      "country": "Польша",
+      "trips_2014": 1772336,
+      "trips_2015": 1725157,
+      "trips_2016": 1017462,
+      "trips_2017_rounded": 714000
+    },
+    {
+      "no": 6,
+      "country": "Азербайджан",
+      "trips_2014": 818467,
+      "trips_2015": 856349,
+      "trips_2016": 898426,
+      "trips_2017_rounded": 876000
+    },
+    {
+      "no": 7,
+      "country": "Узбекистан",
+      "trips_2014": 874437,
+      "trips_2015": 797484,
+      "trips_2016": 596520,
+      "trips_2017_rounded": 425000
+    },
+    {
+      "no": 8,
+      "country": "Германия",
+      "trips_2014": 583824,
+      "trips_2015": 553493,
+      "trips_2016": 566434,
+      "trips_2017_rounded": 580000
+    },
+    {
+      "no": 9,
+      "country": "Армения",
+      "trips_2014": 601409,
+      "trips_2015": 552142,
+      "trips_2016": 596041,
+      "trips_2017_rounded": 584000
+    },
+    {
+      "no": 10,
+      "country": "Монголия",
+      "trips_2014": 157663,
+      "trips_2015": 378196,
+      "trips_2016": 522026,
+      "trips_2017_rounded": 396000
+    },
+    {
+      "no": 11,
+      "country": "Эстония",
+      "trips_2014": 330814,
+      "trips_2015": 357377,
+      "trips_2016": 414147,
+      "trips_2017_rounded": 415000
+    },
+    {
+      "no": 12,
+      "country": "Республика Абхазия",
+      "trips_2014": 357271,
+      "trips_2015": 416673,
+      "trips_2016": 410566,
+      "trips_2017_rounded": 432000
+    },
+    {
+      "no": 13,
+      "country": "Таджикистан",
+      "trips_2014": 481733,
+      "trips_2015": 458021,
+      "trips_2016": 410013,
+      "trips_2017_rounded": 360000
+    },
+    {
+      "no": 14,
+      "country": "Молдова",
+      "trips_2014": 618453,
+      "trips_2015": 491196,
+      "trips_2016": 409194,
+      "trips_2017_rounded": 519000
+    },
+    {
+      "no": 15,
+      "country": "Кыргызстан",
+      "trips_2014": 339254,
+      "trips_2015": 373616,
+      "trips_2016": 397842,
+      "trips_2017_rounded": 421000
+    },
+    {
+      "no": 16,
+      "country": "Латвия",
+      "trips_2014": 295081,
+      "trips_2015": 278265,
+      "trips_2016": 288682,
+      "trips_2017_rounded": 261000
+    },
+    {
+      "no": 17,
+      "country": "Литва",
+      "trips_2014": 425132,
+      "trips_2015": 237000,
+      "trips_2016": "",
+      "trips_2017_rounded": 226000
+    },
+    {
+      "no": 18,
+      "country": "США",
+      "trips_2014": 245184,
+      "trips_2015": 233379,
+      "trips_2016": 238633,
+      "trips_2017_rounded": 282000
+    },
+    {
+      "no": 19,
+      "country": "Италия",
+      "trips_2014": 206807,
+      "trips_2015": 191071,
+      "trips_2016": 192140,
+      "trips_2017_rounded": 189000
+    },
+    {
+      "no": 20,
+      "country": "Израиль",
+      "trips_2014": 149575,
+      "trips_2015": 162046,
+      "trips_2016": 178633,
+      "trips_2017_rounded": 182000
+    },
+    {
+      "no": 21,
+      "country": "Великобритания",
+      "trips_2014": 214909,
+      "trips_2015": 179674,
+      "trips_2016": 177080,
+      "trips_2017_rounded": 178000
+    },
+    {
+      "no": 22,
+      "country": "Франция",
+      "trips_2014": 198644,
+      "trips_2015": 171436,
+      "trips_2016": 176855,
+      "trips_2017_rounded": 185000
+    },
+    {
+      "no": 23,
+      "country": "Республика Корея",
+      "trips_2014": 114320,
+      "trips_2015": 136039,
+      "trips_2016": 161267,
+      "trips_2017_rounded": 254000
+    },
+    {
+      "no": 24,
+      "country": "Беларусь",
+      "trips_2014": 318958,
+      "trips_2015": 249000,
+      "trips_2016": 133740,
+      "trips_2017_rounded": 152000
+    },
+    {
+      "no": 25,
+      "country": "Южная Осетия",
+      "trips_2014": 49170,
+      "trips_2015": 117707,
+      "trips_2016": 111370,
+      "trips_2017_rounded": 134000
+    },
+    {
+      "no": 26,
+      "country": "Испания",
+      "trips_2014": 90851,
+      "trips_2015": 103756,
+      "trips_2016": 108900,
+      "trips_2017_rounded": 110000
+    },
+    {
+      "no": 27,
+      "country": "Япония",
+      "trips_2014": 97779,
+      "trips_2015": 86173,
+      "trips_2016": 84631,
+      "trips_2017_rounded": 102000
+    },
+    {
+      "no": 28,
+      "country": "Индия",
+      "trips_2014": 48920,
+      "trips_2015": 50853,
+      "trips_2016": 70375,
+      "trips_2017_rounded": 71000
+    },
+    {
+      "no": 29,
+      "country": "Иран",
+      "trips_2014": 25810,
+      "trips_2015": 41431,
+      "trips_2016": 67166,
+      "trips_2017_rounded": 80000
+    },
+    {
+      "no": 30,
+      "country": "Грузия",
+      "trips_2014": 42960,
+      "trips_2015": 47216,
+      "trips_2016": 65336,
+      "trips_2017_rounded": 79000
+    },
+    {
+      "no": 31,
+      "country": "Нидерланды",
+      "trips_2014": 69888,
+      "trips_2015": 54808,
+      "trips_2016": 57408,
+      "trips_2017_rounded": 60000
+    },
+    {
+      "no": 32,
+      "country": "Сербия",
+      "trips_2014": 66550,
+      "trips_2015": 58070,
+      "trips_2016": 50498,
+      "trips_2017_rounded": 55000
+    },
+    {
+      "no": 33,
+      "country": "Австрия",
+      "trips_2014": 59557,
+      "trips_2015": 50587,
+      "trips_2016": 49026,
+      "trips_2017_rounded": 52000
+    },
+    {
+      "no": 34,
+      "country": "Швейцария",
+      "trips_2014": 44997,
+      "trips_2015": 41998,
+      "trips_2016": 48485,
+      "trips_2017_rounded": 49000
+    },
+    {
+      "no": 35,
+      "country": "Норвегия",
+      "trips_2014": 54573,
+      "trips_2015": 48248,
+      "trips_2016": 45135,
+      "trips_2017_rounded": 51000
+    },
+    {
+      "no": 36,
+      "country": "Турция",
+      "trips_2014": 262549,
+      "trips_2015": 238541,
+      "trips_2016": 42658,
+      "trips_2017_rounded": 80000
+    },
+    {
+      "no": 37,
+      "country": "Австралия",
+      "trips_2014": 44182,
+      "trips_2015": 38044,
+      "trips_2016": 41882,
+      "trips_2017_rounded": 47000
+    },
+    {
+      "no": 38,
+      "country": "Канада",
+      "trips_2014": 50944,
+      "trips_2015": 41569,
+      "trips_2016": 40410,
+      "trips_2017_rounded": 51000
+    },
+    {
+      "no": 39,
+      "country": "Лица без гражданства",
+      "trips_2014": 243419,
+      "trips_2015": "",
+      "trips_2016": "",
+      "trips_2017_rounded": ""
+    }
+  ],
+  "meta": {
+    "title": "Поездки иностранных граждан в Россию по странам (2014–2017) - Free Download",
+    "description": "Число въездов (поездок) иностранных граждан в Российскую Федерацию по странам в 2014–2017 годах (значения за 2017 г. округлены, отдельные значения приблизительные), по данным Википедии на русском языке (на основе данных Пограничной службы ФСБ России и Росстата). Contains 39 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Поездки иностранных граждан в Россию по странам (2014–2017) | ListBase",
+    "seo_description": "Download Поездки иностранных граждан в Россию по странам (2014–2017) — 39 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 39 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Туризм_в_России"
+    ]
+  }
+}
