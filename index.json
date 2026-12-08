@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-08T02:20:40.651Z",
-  "total_datasets": 601,
-  "total_records": 229878,
+  "generated": "2026-12-08T02:20:53.735Z",
+  "total_datasets": 602,
+  "total_records": 229984,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "language",
@@ -5387,6 +5387,34 @@
         "xlsx": {
           "name": "ru-goroda-voinskoy-slavy_RU.xlsx",
           "size": 9143
+        }
+      }
+    },
+    {
+      "id": "ru-gubernii-rossiyskoy-imperii",
+      "name": "Губернии Российской империи — периоды существования",
+      "category": "history",
+      "record_count": 106,
+      "columns": [
+        "guberniya",
+        "gruppa",
+        "god_obrazovaniya",
+        "god_uprazdneniya",
+        "period",
+        "obrazovana_ukazom",
+        "primechaniya"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Список_губерний",
+      "updated": "2026-12",
+      "size": 57756,
+      "files": {
+        "csv": {
+          "name": "ru-gubernii-rossiyskoy-imperii_RU.csv",
+          "size": 37248
+        },
+        "xlsx": {
+          "name": "ru-gubernii-rossiyskoy-imperii_RU.xlsx",
+          "size": 13818
         }
       }
     },
