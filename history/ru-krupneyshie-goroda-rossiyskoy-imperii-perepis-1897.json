@@ -1,0 +1,504 @@
+{
+  "id": "ru-krupneyshie-goroda-rossiyskoy-imperii-perepis-1897",
+  "name": "Крупнейшие города Российской империи по переписи 1897 года",
+  "title": "Крупнейшие города Российской империи по переписи 1897 года",
+  "description": "Крупнейшие города Российской империи по данным Первой всеобщей переписи населения 1897 года: место, название города, современное название, численность населения, губерния/область и современное государство.",
+  "category": "history",
+  "source": "https://ru.wikipedia.org/wiki/Перепись_населения_Российской_империи_(1897)",
+  "source_url": "https://ru.wikipedia.org/wiki/Перепись_населения_Российской_империи_(1897)",
+  "updated": "2026-12",
+  "record_count": 56,
+  "columns": [
+    {
+      "key": "mesto",
+      "label": "Mesto",
+      "type": "number"
+    },
+    {
+      "key": "gorod",
+      "label": "Gorod",
+      "type": "string"
+    },
+    {
+      "key": "sovremennoe_nazvanie",
+      "label": "Sovremennoe Nazvanie",
+      "type": "string"
+    },
+    {
+      "key": "naselenie_1897",
+      "label": "Naselenie 1897",
+      "type": "number"
+    },
+    {
+      "key": "administrativnaya_edinitsa",
+      "label": "Administrativnaya Edinitsa",
+      "type": "string"
+    },
+    {
+      "key": "sovremennoe_gosudarstvo",
+      "label": "Sovremennoe Gosudarstvo",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "mesto": 1,
+      "gorod": "Санкт-Петербург",
+      "sovremennoe_nazvanie": "Санкт-Петербург",
+      "naselenie_1897": 1264900,
+      "administrativnaya_edinitsa": "Санкт-Петербургская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 2,
+      "gorod": "Москва",
+      "sovremennoe_nazvanie": "Москва",
+      "naselenie_1897": 1038600,
+      "administrativnaya_edinitsa": "Московская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 3,
+      "gorod": "Варшава",
+      "sovremennoe_nazvanie": "Варшава",
+      "naselenie_1897": 683700,
+      "administrativnaya_edinitsa": "Варшавская губерния",
+      "sovremennoe_gosudarstvo": "Польша"
+    },
+    {
+      "mesto": 4,
+      "gorod": "Одесса",
+      "sovremennoe_nazvanie": "Одесса",
+      "naselenie_1897": 403800,
+      "administrativnaya_edinitsa": "Одесское градоначальство",
+      "sovremennoe_gosudarstvo": "Украина"
+    },
+    {
+      "mesto": 5,
+      "gorod": "Лодзь",
+      "sovremennoe_nazvanie": "Лодзь",
+      "naselenie_1897": 314000,
+      "administrativnaya_edinitsa": "Петроковская губерния",
+      "sovremennoe_gosudarstvo": "Польша"
+    },
+    {
+      "mesto": 6,
+      "gorod": "Рига",
+      "sovremennoe_nazvanie": "Рига",
+      "naselenie_1897": 282900,
+      "administrativnaya_edinitsa": "Лифляндская губерния",
+      "sovremennoe_gosudarstvo": "Латвия"
+    },
+    {
+      "mesto": 7,
+      "gorod": "Киев",
+      "sovremennoe_nazvanie": "Киев",
+      "naselenie_1897": 247700,
+      "administrativnaya_edinitsa": "Киевская губерния",
+      "sovremennoe_gosudarstvo": "Украина"
+    },
+    {
+      "mesto": 8,
+      "gorod": "Харьков",
+      "sovremennoe_nazvanie": "Харьков",
+      "naselenie_1897": 174000,
+      "administrativnaya_edinitsa": "Харьковская губерния",
+      "sovremennoe_gosudarstvo": "Украина"
+    },
+    {
+      "mesto": 9,
+      "gorod": "Тифлис",
+      "sovremennoe_nazvanie": "Тбилиси",
+      "naselenie_1897": 160600,
+      "administrativnaya_edinitsa": "Тифлисская губерния",
+      "sovremennoe_gosudarstvo": "Грузия"
+    },
+    {
+      "mesto": 10,
+      "gorod": "Вильна",
+      "sovremennoe_nazvanie": "Вильнюс",
+      "naselenie_1897": 159600,
+      "administrativnaya_edinitsa": "Виленская губерния",
+      "sovremennoe_gosudarstvo": "Литва"
+    },
+    {
+      "mesto": 11,
+      "gorod": "Ташкент",
+      "sovremennoe_nazvanie": "Ташкент",
+      "naselenie_1897": 156400,
+      "administrativnaya_edinitsa": "Сырдарьинская область",
+      "sovremennoe_gosudarstvo": "Узбекистан"
+    },
+    {
+      "mesto": 12,
+      "gorod": "Саратов",
+      "sovremennoe_nazvanie": "Саратов",
+      "naselenie_1897": 137100,
+      "administrativnaya_edinitsa": "Саратовская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 13,
+      "gorod": "Казань",
+      "sovremennoe_nazvanie": "Казань",
+      "naselenie_1897": 130000,
+      "administrativnaya_edinitsa": "Казанская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 14,
+      "gorod": "Ростов-на-Дону",
+      "sovremennoe_nazvanie": "Ростов-на-Дону",
+      "naselenie_1897": 119500,
+      "administrativnaya_edinitsa": "Область Войска Донского",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 15,
+      "gorod": "Тула",
+      "sovremennoe_nazvanie": "Тула",
+      "naselenie_1897": 114700,
+      "administrativnaya_edinitsa": "Тульская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 16,
+      "gorod": "Астрахань",
+      "sovremennoe_nazvanie": "Астрахань",
+      "naselenie_1897": 113000,
+      "administrativnaya_edinitsa": "Астраханская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 17,
+      "gorod": "Баку",
+      "sovremennoe_nazvanie": "Баку",
+      "naselenie_1897": 112300,
+      "administrativnaya_edinitsa": "Бакинская губерния",
+      "sovremennoe_gosudarstvo": "Азербайджан"
+    },
+    {
+      "mesto": 18,
+      "gorod": "Екатеринослав",
+      "sovremennoe_nazvanie": "Днепр",
+      "naselenie_1897": 112800,
+      "administrativnaya_edinitsa": "Екатеринославская губерния",
+      "sovremennoe_gosudarstvo": "Украина"
+    },
+    {
+      "mesto": 19,
+      "gorod": "Кишинёв",
+      "sovremennoe_nazvanie": "Кишинёв",
+      "naselenie_1897": 108500,
+      "administrativnaya_edinitsa": "Бессарабская губерния",
+      "sovremennoe_gosudarstvo": "Молдова"
+    },
+    {
+      "mesto": 20,
+      "gorod": "Гельсингфорс",
+      "sovremennoe_nazvanie": "Хельсинки",
+      "naselenie_1897": 93000,
+      "administrativnaya_edinitsa": "Нюландская губерния",
+      "sovremennoe_gosudarstvo": "Финляндия"
+    },
+    {
+      "mesto": 21,
+      "gorod": "Николаев",
+      "sovremennoe_nazvanie": "Николаев",
+      "naselenie_1897": 92000,
+      "administrativnaya_edinitsa": "Херсонская губерния",
+      "sovremennoe_gosudarstvo": "Украина"
+    },
+    {
+      "mesto": 22,
+      "gorod": "Минск",
+      "sovremennoe_nazvanie": "Минск",
+      "naselenie_1897": 91500,
+      "administrativnaya_edinitsa": "Минская губерния",
+      "sovremennoe_gosudarstvo": "Беларусь"
+    },
+    {
+      "mesto": 23,
+      "gorod": "Нижний Новгород",
+      "sovremennoe_nazvanie": "Нижний Новгород",
+      "naselenie_1897": 90102,
+      "administrativnaya_edinitsa": "Нижегородская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 24,
+      "gorod": "Самара",
+      "sovremennoe_nazvanie": "Самара",
+      "naselenie_1897": 90153,
+      "administrativnaya_edinitsa": "Самарская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 25,
+      "gorod": "Коканд",
+      "sovremennoe_nazvanie": "Коканд",
+      "naselenie_1897": 81400,
+      "administrativnaya_edinitsa": "Ферганская область",
+      "sovremennoe_gosudarstvo": "Узбекистан"
+    },
+    {
+      "mesto": 26,
+      "gorod": "Воронеж",
+      "sovremennoe_nazvanie": "Воронеж",
+      "naselenie_1897": 81000,
+      "administrativnaya_edinitsa": "Воронежская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 27,
+      "gorod": "Курск",
+      "sovremennoe_nazvanie": "Курск",
+      "naselenie_1897": 76000,
+      "administrativnaya_edinitsa": "Курская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 28,
+      "gorod": "Ковно",
+      "sovremennoe_nazvanie": "Каунас",
+      "naselenie_1897": 73500,
+      "administrativnaya_edinitsa": "Ковенская губерния",
+      "sovremennoe_gosudarstvo": "Литва"
+    },
+    {
+      "mesto": 29,
+      "gorod": "Оренбург",
+      "sovremennoe_nazvanie": "Оренбург",
+      "naselenie_1897": 72400,
+      "administrativnaya_edinitsa": "Оренбургская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 30,
+      "gorod": "Ярославль",
+      "sovremennoe_nazvanie": "Ярославль",
+      "naselenie_1897": 71600,
+      "administrativnaya_edinitsa": "Ярославская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 31,
+      "gorod": "Орёл",
+      "sovremennoe_nazvanie": "Орёл",
+      "naselenie_1897": 70000,
+      "administrativnaya_edinitsa": "Орловская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 32,
+      "gorod": "Двинск",
+      "sovremennoe_nazvanie": "Даугавпилс",
+      "naselenie_1897": 69700,
+      "administrativnaya_edinitsa": "Витебская губерния",
+      "sovremennoe_gosudarstvo": "Латвия"
+    },
+    {
+      "mesto": 33,
+      "gorod": "Белосток",
+      "sovremennoe_nazvanie": "Белосток",
+      "naselenie_1897": 66000,
+      "administrativnaya_edinitsa": "Гродненская губерния",
+      "sovremennoe_gosudarstvo": "Польша"
+    },
+    {
+      "mesto": 34,
+      "gorod": "Витебск",
+      "sovremennoe_nazvanie": "Витебск",
+      "naselenie_1897": 65900,
+      "administrativnaya_edinitsa": "Витебская губерния",
+      "sovremennoe_gosudarstvo": "Беларусь"
+    },
+    {
+      "mesto": 35,
+      "gorod": "Житомир",
+      "sovremennoe_nazvanie": "Житомир",
+      "naselenie_1897": 65900,
+      "administrativnaya_edinitsa": "Волынская губерния",
+      "sovremennoe_gosudarstvo": "Украина"
+    },
+    {
+      "mesto": 36,
+      "gorod": "Екатеринодар",
+      "sovremennoe_nazvanie": "Краснодар",
+      "naselenie_1897": 65600,
+      "administrativnaya_edinitsa": "Кубанская область",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 37,
+      "gorod": "Ревель",
+      "sovremennoe_nazvanie": "Таллин",
+      "naselenie_1897": 64600,
+      "administrativnaya_edinitsa": "Эстляндская губерния",
+      "sovremennoe_gosudarstvo": "Эстония"
+    },
+    {
+      "mesto": 38,
+      "gorod": "Либава",
+      "sovremennoe_nazvanie": "Лиепая",
+      "naselenie_1897": 64500,
+      "administrativnaya_edinitsa": "Курляндская губерния",
+      "sovremennoe_gosudarstvo": "Латвия"
+    },
+    {
+      "mesto": 39,
+      "gorod": "Кременчуг",
+      "sovremennoe_nazvanie": "Кременчуг",
+      "naselenie_1897": 63000,
+      "administrativnaya_edinitsa": "Полтавская губерния",
+      "sovremennoe_gosudarstvo": "Украина"
+    },
+    {
+      "mesto": 40,
+      "gorod": "Наманган",
+      "sovremennoe_nazvanie": "Наманган",
+      "naselenie_1897": 62000,
+      "administrativnaya_edinitsa": "Ферганская область",
+      "sovremennoe_gosudarstvo": "Узбекистан"
+    },
+    {
+      "mesto": 41,
+      "gorod": "Елисаветград",
+      "sovremennoe_nazvanie": "Кропивницкий",
+      "naselenie_1897": 61500,
+      "administrativnaya_edinitsa": "Херсонская губерния",
+      "sovremennoe_gosudarstvo": "Украина"
+    },
+    {
+      "mesto": 42,
+      "gorod": "Пенза",
+      "sovremennoe_nazvanie": "Пенза",
+      "naselenie_1897": 60000,
+      "administrativnaya_edinitsa": "Пензенская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 43,
+      "gorod": "Кронштадт",
+      "sovremennoe_nazvanie": "Кронштадт",
+      "naselenie_1897": 59500,
+      "administrativnaya_edinitsa": "Санкт-Петербургская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 44,
+      "gorod": "Херсон",
+      "sovremennoe_nazvanie": "Херсон",
+      "naselenie_1897": 59100,
+      "administrativnaya_edinitsa": "Херсонская губерния",
+      "sovremennoe_gosudarstvo": "Украина"
+    },
+    {
+      "mesto": 45,
+      "gorod": "Полтава",
+      "sovremennoe_nazvanie": "Полтава",
+      "naselenie_1897": 55700,
+      "administrativnaya_edinitsa": "Полтавская губерния",
+      "sovremennoe_gosudarstvo": "Украина"
+    },
+    {
+      "mesto": 46,
+      "gorod": "Царицын",
+      "sovremennoe_nazvanie": "Волгоград",
+      "naselenie_1897": 55200,
+      "administrativnaya_edinitsa": "Саратовская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 47,
+      "gorod": "Самарканд",
+      "sovremennoe_nazvanie": "Самарканд",
+      "naselenie_1897": 55100,
+      "administrativnaya_edinitsa": "Самаркандская область",
+      "sovremennoe_gosudarstvo": "Узбекистан"
+    },
+    {
+      "mesto": 48,
+      "gorod": "Иваново-Вознесенск",
+      "sovremennoe_nazvanie": "Иваново",
+      "naselenie_1897": 54200,
+      "administrativnaya_edinitsa": "Владимирская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 49,
+      "gorod": "Севастополь",
+      "sovremennoe_nazvanie": "Севастополь",
+      "naselenie_1897": 53600,
+      "administrativnaya_edinitsa": "Севастопольское градоначальство",
+      "sovremennoe_gosudarstvo": "Украина"
+    },
+    {
+      "mesto": 50,
+      "gorod": "Тверь",
+      "sovremennoe_nazvanie": "Тверь",
+      "naselenie_1897": 53500,
+      "administrativnaya_edinitsa": "Тверская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 51,
+      "gorod": "Бердичев",
+      "sovremennoe_nazvanie": "Бердичев",
+      "naselenie_1897": 53400,
+      "administrativnaya_edinitsa": "Киевская губерния",
+      "sovremennoe_gosudarstvo": "Украина"
+    },
+    {
+      "mesto": 52,
+      "gorod": "Томск",
+      "sovremennoe_nazvanie": "Томск",
+      "naselenie_1897": 52200,
+      "administrativnaya_edinitsa": "Томская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 53,
+      "gorod": "Новочеркасск",
+      "sovremennoe_nazvanie": "Новочеркасск",
+      "naselenie_1897": 52000,
+      "administrativnaya_edinitsa": "Область Войска Донского",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 54,
+      "gorod": "Иркутск",
+      "sovremennoe_nazvanie": "Иркутск",
+      "naselenie_1897": 51500,
+      "administrativnaya_edinitsa": "Иркутская губерния",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 55,
+      "gorod": "Таганрог",
+      "sovremennoe_nazvanie": "Таганрог",
+      "naselenie_1897": 51400,
+      "administrativnaya_edinitsa": "Область Войска Донского",
+      "sovremennoe_gosudarstvo": "Россия"
+    },
+    {
+      "mesto": 56,
+      "gorod": "Люблин",
+      "sovremennoe_nazvanie": "Люблин",
+      "naselenie_1897": 50300,
+      "administrativnaya_edinitsa": "Люблинская губерния",
+      "sovremennoe_gosudarstvo": "Польша"
+    }
+  ],
+  "meta": {
+    "title": "Крупнейшие города Российской империи по переписи 1897 года - Free Download",
+    "description": "Крупнейшие города Российской империи по данным Первой всеобщей переписи населения 1897 года: место, название города, современное название, численность населения, губерния/область и современное государство. Contains 56 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Крупнейшие города Российской империи по переписи 1897 года | ListBase",
+    "seo_description": "Download Крупнейшие города Российской империи по переписи 1897 года — 56 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 56 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Перепись_населения_Российской_империи_(1897)"
+    ]
+  }
+}
