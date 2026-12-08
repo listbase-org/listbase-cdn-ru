@@ -1,0 +1,306 @@
+{
+  "id": "ru-pokazateli-zdravookhraneniya-po-godam",
+  "name": "Показатели здравоохранения России по годам (2000–2023)",
+  "title": "Показатели здравоохранения России по годам (2000–2023)",
+  "description": "Основные показатели здравоохранения России по годам: расходы на здравоохранение (% ВВП и на душу населения, долл. США), заболеваемость туберкулёзом на 100 тыс. человек, охват вакцинацией против кори и АКДС (%), смертность детей до 5 лет на 1000 рождённых, материнская смертность на 100 тыс. рождений — по данным Всемирного банка (ВОЗ).",
+  "category": "health",
+  "source": "https://data.worldbank.org/country/russian-federation",
+  "source_url": "https://data.worldbank.org/country/russian-federation",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "health_expenditure_pct_gdp",
+      "label": "Health Expenditure Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "health_expenditure_per_capita_usd",
+      "label": "Health Expenditure Per Capita Usd",
+      "type": "number"
+    },
+    {
+      "key": "tuberculosis_incidence_per_100k",
+      "label": "Tuberculosis Incidence Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "measles_immunization_pct",
+      "label": "Measles Immunization Pct",
+      "type": "number"
+    },
+    {
+      "key": "dpt_immunization_pct",
+      "label": "Dpt Immunization Pct",
+      "type": "number"
+    },
+    {
+      "key": "under5_mortality_per_1000",
+      "label": "Under5 Mortality Per 1000",
+      "type": "number"
+    },
+    {
+      "key": "maternal_mortality_per_100k",
+      "label": "Maternal Mortality Per 100k",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "health_expenditure_pct_gdp": 5.02,
+      "health_expenditure_per_capita_usd": 95.21,
+      "tuberculosis_incidence_per_100k": 95,
+      "measles_immunization_pct": 97,
+      "dpt_immunization_pct": 96,
+      "under5_mortality_per_1000": 19.4,
+      "maternal_mortality_per_100k": 51
+    },
+    {
+      "year": 2001,
+      "health_expenditure_pct_gdp": 5.24,
+      "health_expenditure_per_capita_usd": 117.88,
+      "tuberculosis_incidence_per_100k": 92,
+      "measles_immunization_pct": 97,
+      "dpt_immunization_pct": 96,
+      "under5_mortality_per_1000": 18.4,
+      "maternal_mortality_per_100k": 48
+    },
+    {
+      "year": 2002,
+      "health_expenditure_pct_gdp": 5.52,
+      "health_expenditure_per_capita_usd": 140.06,
+      "tuberculosis_incidence_per_100k": 90,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 17.3,
+      "maternal_mortality_per_100k": 47
+    },
+    {
+      "year": 2003,
+      "health_expenditure_pct_gdp": 5.16,
+      "health_expenditure_per_capita_usd": 163.31,
+      "tuberculosis_incidence_per_100k": 88,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 96,
+      "under5_mortality_per_1000": 16.1,
+      "maternal_mortality_per_100k": 45
+    },
+    {
+      "year": 2004,
+      "health_expenditure_pct_gdp": 4.76,
+      "health_expenditure_per_capita_usd": 207.61,
+      "tuberculosis_incidence_per_100k": 87,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 15,
+      "maternal_mortality_per_100k": 41
+    },
+    {
+      "year": 2005,
+      "health_expenditure_pct_gdp": 4.77,
+      "health_expenditure_per_capita_usd": 270.14,
+      "tuberculosis_incidence_per_100k": 88,
+      "measles_immunization_pct": 99,
+      "dpt_immunization_pct": 98,
+      "under5_mortality_per_1000": 13.9,
+      "maternal_mortality_per_100k": 38
+    },
+    {
+      "year": 2006,
+      "health_expenditure_pct_gdp": 4.77,
+      "health_expenditure_per_capita_usd": 350.84,
+      "tuberculosis_incidence_per_100k": 88,
+      "measles_immunization_pct": 99,
+      "dpt_immunization_pct": 98,
+      "under5_mortality_per_1000": 12.8,
+      "maternal_mortality_per_100k": 32
+    },
+    {
+      "year": 2007,
+      "health_expenditure_pct_gdp": 4.75,
+      "health_expenditure_per_capita_usd": 459.6,
+      "tuberculosis_incidence_per_100k": 90,
+      "measles_immunization_pct": 99,
+      "dpt_immunization_pct": 98,
+      "under5_mortality_per_1000": 12,
+      "maternal_mortality_per_100k": 29
+    },
+    {
+      "year": 2008,
+      "health_expenditure_pct_gdp": 4.9,
+      "health_expenditure_per_capita_usd": 606.78,
+      "tuberculosis_incidence_per_100k": 90,
+      "measles_immunization_pct": 99,
+      "dpt_immunization_pct": 98,
+      "under5_mortality_per_1000": 11.3,
+      "maternal_mortality_per_100k": 27
+    },
+    {
+      "year": 2009,
+      "health_expenditure_pct_gdp": 5.64,
+      "health_expenditure_per_capita_usd": 513.91,
+      "tuberculosis_incidence_per_100k": 89,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 98,
+      "under5_mortality_per_1000": 10.7,
+      "maternal_mortality_per_100k": 24
+    },
+    {
+      "year": 2010,
+      "health_expenditure_pct_gdp": 4.97,
+      "health_expenditure_per_capita_usd": 564.3,
+      "tuberculosis_incidence_per_100k": 85,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 10.4,
+      "maternal_mortality_per_100k": 23
+    },
+    {
+      "year": 2011,
+      "health_expenditure_pct_gdp": 4.79,
+      "health_expenditure_per_capita_usd": 681.04,
+      "tuberculosis_incidence_per_100k": 81,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 10.2,
+      "maternal_mortality_per_100k": 19
+    },
+    {
+      "year": 2012,
+      "health_expenditure_pct_gdp": 4.94,
+      "health_expenditure_per_capita_usd": 755.49,
+      "tuberculosis_incidence_per_100k": 77,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 9.9,
+      "maternal_mortality_per_100k": 18
+    },
+    {
+      "year": 2013,
+      "health_expenditure_pct_gdp": 5.08,
+      "health_expenditure_per_capita_usd": 805.52,
+      "tuberculosis_incidence_per_100k": 73,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 9.5,
+      "maternal_mortality_per_100k": 16
+    },
+    {
+      "year": 2014,
+      "health_expenditure_pct_gdp": 5.18,
+      "health_expenditure_per_capita_usd": 736.32,
+      "tuberculosis_incidence_per_100k": 70,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 8.9,
+      "maternal_mortality_per_100k": 16
+    },
+    {
+      "year": 2015,
+      "health_expenditure_pct_gdp": 5.3,
+      "health_expenditure_per_capita_usd": 496.95,
+      "tuberculosis_incidence_per_100k": 67,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 8.2,
+      "maternal_mortality_per_100k": 15
+    },
+    {
+      "year": 2016,
+      "health_expenditure_pct_gdp": 5.29,
+      "health_expenditure_per_capita_usd": 463.29,
+      "tuberculosis_incidence_per_100k": 63,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 7.5,
+      "maternal_mortality_per_100k": 14
+    },
+    {
+      "year": 2017,
+      "health_expenditure_pct_gdp": 5.36,
+      "health_expenditure_per_capita_usd": 577.07,
+      "tuberculosis_incidence_per_100k": 59,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 6.9,
+      "maternal_mortality_per_100k": 12
+    },
+    {
+      "year": 2018,
+      "health_expenditure_pct_gdp": 5.36,
+      "health_expenditure_per_capita_usd": 606.11,
+      "tuberculosis_incidence_per_100k": 54,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 6.4,
+      "maternal_mortality_per_100k": 12
+    },
+    {
+      "year": 2019,
+      "health_expenditure_pct_gdp": 5.65,
+      "health_expenditure_per_capita_usd": 650.47,
+      "tuberculosis_incidence_per_100k": 50,
+      "measles_immunization_pct": 98,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 6,
+      "maternal_mortality_per_100k": 12
+    },
+    {
+      "year": 2020,
+      "health_expenditure_pct_gdp": 8.04,
+      "health_expenditure_per_capita_usd": 814.94,
+      "tuberculosis_incidence_per_100k": 49,
+      "measles_immunization_pct": 97,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 5.7,
+      "maternal_mortality_per_100k": 19
+    },
+    {
+      "year": 2021,
+      "health_expenditure_pct_gdp": 7.03,
+      "health_expenditure_per_capita_usd": 881.74,
+      "tuberculosis_incidence_per_100k": 47,
+      "measles_immunization_pct": 97,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 5.5,
+      "maternal_mortality_per_100k": 21
+    },
+    {
+      "year": 2022,
+      "health_expenditure_pct_gdp": 6.88,
+      "health_expenditure_per_capita_usd": 1082.82,
+      "tuberculosis_incidence_per_100k": 39,
+      "measles_immunization_pct": 97,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 5.4,
+      "maternal_mortality_per_100k": 13
+    },
+    {
+      "year": 2023,
+      "health_expenditure_pct_gdp": 7.04,
+      "health_expenditure_per_capita_usd": 1003.33,
+      "tuberculosis_incidence_per_100k": 38,
+      "measles_immunization_pct": 97,
+      "dpt_immunization_pct": 97,
+      "under5_mortality_per_1000": 5.3,
+      "maternal_mortality_per_100k": 9
+    }
+  ],
+  "meta": {
+    "title": "Показатели здравоохранения России по годам (2000–2023) - Free Download",
+    "description": "Основные показатели здравоохранения России по годам: расходы на здравоохранение (% ВВП и на душу населения, долл. США), заболеваемость туберкулёзом на 100 тыс. человек, охват вакцинацией против кори и АКДС (%), смертность детей до 5 лет на 1000 рождённых, материнская смертность на 100 тыс. рождений — по данным Всемирного банка (ВОЗ). Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Показатели здравоохранения России по годам (2000–2023) | ListBase",
+    "seo_description": "Download Показатели здравоохранения России по годам (2000–2023) — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/country/russian-federation"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-08T02:21:05.009Z",
-  "total_datasets": 603,
-  "total_records": 230040,
+  "generated": "2026-12-08T02:21:17.101Z",
+  "total_datasets": 604,
+  "total_records": 230064,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "history",
@@ -5253,6 +5253,35 @@
         "xlsx": {
           "name": "ru-ozhidaemaya-prodolzhitelnost-zhizni-po-godam_RU.xlsx",
           "size": 7248
+        }
+      }
+    },
+    {
+      "id": "ru-pokazateli-zdravookhraneniya-po-godam",
+      "name": "Показатели здравоохранения России по годам (2000–2023)",
+      "category": "health",
+      "record_count": 24,
+      "columns": [
+        "year",
+        "health_expenditure_pct_gdp",
+        "health_expenditure_per_capita_usd",
+        "tuberculosis_incidence_per_100k",
+        "measles_immunization_pct",
+        "dpt_immunization_pct",
+        "under5_mortality_per_1000",
+        "maternal_mortality_per_100k"
+      ],
+      "source": "https://data.worldbank.org/country/russian-federation",
+      "updated": "2026-12",
+      "size": 11188,
+      "files": {
+        "csv": {
+          "name": "ru-pokazateli-zdravookhraneniya-po-godam_RU.csv",
+          "size": 1394
+        },
+        "xlsx": {
+          "name": "ru-pokazateli-zdravookhraneniya-po-godam_RU.xlsx",
+          "size": 7880
         }
       }
     },
