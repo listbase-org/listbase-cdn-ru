@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-08T02:21:17.101Z",
-  "total_datasets": 604,
-  "total_records": 230064,
+  "generated": "2026-12-09T02:34:30.697Z",
+  "total_datasets": 605,
+  "total_records": 230094,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "time",
@@ -14271,6 +14271,35 @@
         "xlsx": {
           "name": "ru-biblioteki_RU.xlsx",
           "size": 19651
+        }
+      }
+    },
+    {
+      "id": "ru-internet-i-mobilnaya-svyaz-po-godam",
+      "name": "Интернет и мобильная связь в России по годам (1995–2024)",
+      "category": "tech",
+      "record_count": 30,
+      "columns": [
+        "year",
+        "internet_users_pct",
+        "mobile_subscriptions",
+        "mobile_subscriptions_per_100",
+        "fixed_broadband_subscriptions",
+        "fixed_broadband_per_100",
+        "fixed_telephone_per_100",
+        "secure_internet_servers_per_million"
+      ],
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=RU",
+      "updated": "2026-12",
+      "size": 13441,
+      "files": {
+        "csv": {
+          "name": "ru-internet-i-mobilnaya-svyaz-po-godam_RU.csv",
+          "size": 2067
+        },
+        "xlsx": {
+          "name": "ru-internet-i-mobilnaya-svyaz-po-godam_RU.xlsx",
+          "size": 8398
         }
       }
     },

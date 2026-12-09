@@ -1,0 +1,366 @@
+{
+  "id": "ru-internet-i-mobilnaya-svyaz-po-godam",
+  "name": "Интернет и мобильная связь в России по годам (1995–2024)",
+  "title": "Интернет и мобильная связь в России по годам (1995–2024)",
+  "description": "Доля пользователей интернета в населении России (%), число абонентов мобильной связи (всего и на 100 жителей), число абонентов фиксированного широкополосного доступа (всего и на 100 жителей), число фиксированных телефонных линий на 100 жителей и число защищённых интернет-серверов на 1 млн жителей по годам — данные Всемирного банка (МСЭ, Netcraft). Пустые ячейки — данных нет.",
+  "category": "tech",
+  "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=RU",
+  "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=RU",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "internet_users_pct",
+      "label": "Internet Users Pct",
+      "type": "number"
+    },
+    {
+      "key": "mobile_subscriptions",
+      "label": "Mobile Subscriptions",
+      "type": "number"
+    },
+    {
+      "key": "mobile_subscriptions_per_100",
+      "label": "Mobile Subscriptions Per 100",
+      "type": "number"
+    },
+    {
+      "key": "fixed_broadband_subscriptions",
+      "label": "Fixed Broadband Subscriptions",
+      "type": "number"
+    },
+    {
+      "key": "fixed_broadband_per_100",
+      "label": "Fixed Broadband Per 100",
+      "type": "number"
+    },
+    {
+      "key": "fixed_telephone_per_100",
+      "label": "Fixed Telephone Per 100",
+      "type": "number"
+    },
+    {
+      "key": "secure_internet_servers_per_million",
+      "label": "Secure Internet Servers Per Million",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1995,
+      "internet_users_pct": 0.15,
+      "mobile_subscriptions": 88526,
+      "mobile_subscriptions_per_100": 0.06,
+      "fixed_broadband_subscriptions": "",
+      "fixed_broadband_per_100": "",
+      "fixed_telephone_per_100": 16.9,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 1996,
+      "internet_users_pct": 0.27,
+      "mobile_subscriptions": 223002,
+      "mobile_subscriptions_per_100": 0.15,
+      "fixed_broadband_subscriptions": "",
+      "fixed_broadband_per_100": "",
+      "fixed_telephone_per_100": 17.5,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 1997,
+      "internet_users_pct": 0.47,
+      "mobile_subscriptions": 484883,
+      "mobile_subscriptions_per_100": 0.33,
+      "fixed_broadband_subscriptions": "",
+      "fixed_broadband_per_100": "",
+      "fixed_telephone_per_100": 19.1,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 1998,
+      "internet_users_pct": 0.81,
+      "mobile_subscriptions": 747160,
+      "mobile_subscriptions_per_100": 0.51,
+      "fixed_broadband_subscriptions": "",
+      "fixed_broadband_per_100": "",
+      "fixed_telephone_per_100": 19.8,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 1999,
+      "internet_users_pct": 1.02,
+      "mobile_subscriptions": 1370630,
+      "mobile_subscriptions_per_100": 0.93,
+      "fixed_broadband_subscriptions": "",
+      "fixed_broadband_per_100": "",
+      "fixed_telephone_per_100": 21,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 2000,
+      "internet_users_pct": 1.98,
+      "mobile_subscriptions": 3263200,
+      "mobile_subscriptions_per_100": 2.22,
+      "fixed_broadband_subscriptions": "",
+      "fixed_broadband_per_100": "",
+      "fixed_telephone_per_100": 21.86,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 2001,
+      "internet_users_pct": 2.94,
+      "mobile_subscriptions": 7750499,
+      "mobile_subscriptions_per_100": 5.3,
+      "fixed_broadband_subscriptions": "",
+      "fixed_broadband_per_100": "",
+      "fixed_telephone_per_100": 22.77,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 2002,
+      "internet_users_pct": 4.13,
+      "mobile_subscriptions": 17608756,
+      "mobile_subscriptions_per_100": 12.07,
+      "fixed_broadband_subscriptions": 11000,
+      "fixed_broadband_per_100": 0.01,
+      "fixed_telephone_per_100": 24.33,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 2003,
+      "internet_users_pct": 8.3,
+      "mobile_subscriptions": 36135135,
+      "mobile_subscriptions_per_100": 24.79,
+      "fixed_broadband_subscriptions": 343000,
+      "fixed_broadband_per_100": 0.24,
+      "fixed_telephone_per_100": 24.76,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 2004,
+      "internet_users_pct": 12.86,
+      "mobile_subscriptions": 73722222,
+      "mobile_subscriptions_per_100": 50.78,
+      "fixed_broadband_subscriptions": 675000,
+      "fixed_broadband_per_100": 0.46,
+      "fixed_telephone_per_100": 26.52,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 2005,
+      "internet_users_pct": 15.23,
+      "mobile_subscriptions": 120000000,
+      "mobile_subscriptions_per_100": 82.99,
+      "fixed_broadband_subscriptions": 1589000,
+      "fixed_broadband_per_100": 1.1,
+      "fixed_telephone_per_100": 27.73,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 2006,
+      "internet_users_pct": 18.02,
+      "mobile_subscriptions": 150674000,
+      "mobile_subscriptions_per_100": 104.56,
+      "fixed_broadband_subscriptions": 2900000,
+      "fixed_broadband_per_100": 2.01,
+      "fixed_telephone_per_100": 30.46,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 2007,
+      "internet_users_pct": 24.66,
+      "mobile_subscriptions": 171200000,
+      "mobile_subscriptions_per_100": 119,
+      "fixed_broadband_subscriptions": 4900000,
+      "fixed_broadband_per_100": 3.41,
+      "fixed_telephone_per_100": 31.43,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 2008,
+      "internet_users_pct": 32,
+      "mobile_subscriptions": 199522340,
+      "mobile_subscriptions_per_100": 138.74,
+      "fixed_broadband_subscriptions": 9280000,
+      "fixed_broadband_per_100": 6.45,
+      "fixed_telephone_per_100": 31.67,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 2009,
+      "internet_users_pct": 42.55,
+      "mobile_subscriptions": 230050000,
+      "mobile_subscriptions_per_100": 159.9,
+      "fixed_broadband_subscriptions": 12900000,
+      "fixed_broadband_per_100": 8.97,
+      "fixed_telephone_per_100": 31.54,
+      "secure_internet_servers_per_million": ""
+    },
+    {
+      "year": 2010,
+      "internet_users_pct": 49,
+      "mobile_subscriptions": 237689224,
+      "mobile_subscriptions_per_100": 165.14,
+      "fixed_broadband_subscriptions": 15700000,
+      "fixed_broadband_per_100": 10.91,
+      "fixed_telephone_per_100": 31.21,
+      "secure_internet_servers_per_million": 17.1
+    },
+    {
+      "year": 2011,
+      "internet_users_pct": 58,
+      "mobile_subscriptions": 203751647,
+      "mobile_subscriptions_per_100": 141.45,
+      "fixed_broadband_subscriptions": 17634806,
+      "fixed_broadband_per_100": 12.24,
+      "fixed_telephone_per_100": 30.65,
+      "secure_internet_servers_per_million": 28.9
+    },
+    {
+      "year": 2012,
+      "internet_users_pct": 66,
+      "mobile_subscriptions": 208065063,
+      "mobile_subscriptions_per_100": 144.2,
+      "fixed_broadband_subscriptions": 20923296,
+      "fixed_broadband_per_100": 14.5,
+      "fixed_telephone_per_100": 29.22,
+      "secure_internet_servers_per_million": 57.5
+    },
+    {
+      "year": 2013,
+      "internet_users_pct": 67.97,
+      "mobile_subscriptions": 218300372,
+      "mobile_subscriptions_per_100": 150.96,
+      "fixed_broadband_subscriptions": 23745346,
+      "fixed_broadband_per_100": 16.42,
+      "fixed_telephone_per_100": 27.99,
+      "secure_internet_servers_per_million": 79.6
+    },
+    {
+      "year": 2014,
+      "internet_users_pct": 70.52,
+      "mobile_subscriptions": 221030353,
+      "mobile_subscriptions_per_100": 152.51,
+      "fixed_broadband_subscriptions": 24950550,
+      "fixed_broadband_per_100": 17.22,
+      "fixed_telephone_per_100": 26.37,
+      "secure_internet_servers_per_million": 120
+    },
+    {
+      "year": 2015,
+      "internet_users_pct": 70.1,
+      "mobile_subscriptions": 227288088,
+      "mobile_subscriptions_per_100": 156.42,
+      "fixed_broadband_subscriptions": 26881463,
+      "fixed_broadband_per_100": 18.5,
+      "fixed_telephone_per_100": 24.47,
+      "secure_internet_servers_per_million": 320.2
+    },
+    {
+      "year": 2016,
+      "internet_users_pct": 73.09,
+      "mobile_subscriptions": 229126152,
+      "mobile_subscriptions_per_100": 157.17,
+      "fixed_broadband_subscriptions": 27522702,
+      "fixed_broadband_per_100": 18.88,
+      "fixed_telephone_per_100": 22.14,
+      "secure_internet_servers_per_million": 1158.5
+    },
+    {
+      "year": 2017,
+      "internet_users_pct": 76.01,
+      "mobile_subscriptions": 227299663,
+      "mobile_subscriptions_per_100": 155.49,
+      "fixed_broadband_subscriptions": 31103235,
+      "fixed_broadband_per_100": 21.28,
+      "fixed_telephone_per_100": 21.86,
+      "secure_internet_servers_per_million": 3521.7
+    },
+    {
+      "year": 2018,
+      "internet_users_pct": 80.86,
+      "mobile_subscriptions": 229431008,
+      "mobile_subscriptions_per_100": 156.68,
+      "fixed_broadband_subscriptions": 32062780,
+      "fixed_broadband_per_100": 21.9,
+      "fixed_telephone_per_100": 20.56,
+      "secure_internet_servers_per_million": 5157.8
+    },
+    {
+      "year": 2019,
+      "internet_users_pct": 82.64,
+      "mobile_subscriptions": 239795946,
+      "mobile_subscriptions_per_100": 163.65,
+      "fixed_broadband_subscriptions": 32857614,
+      "fixed_broadband_per_100": 22.42,
+      "fixed_telephone_per_100": 18.89,
+      "secure_internet_servers_per_million": 9269.7
+    },
+    {
+      "year": 2020,
+      "internet_users_pct": 84.99,
+      "mobile_subscriptions": 238733217,
+      "mobile_subscriptions_per_100": 163.1,
+      "fixed_broadband_subscriptions": 33893305,
+      "fixed_broadband_per_100": 23.16,
+      "fixed_telephone_per_100": 17.69,
+      "secure_internet_servers_per_million": 13239.9
+    },
+    {
+      "year": 2021,
+      "internet_users_pct": 88.21,
+      "mobile_subscriptions": 246569033,
+      "mobile_subscriptions_per_100": 169.07,
+      "fixed_broadband_subscriptions": 34622836,
+      "fixed_broadband_per_100": 23.74,
+      "fixed_telephone_per_100": 16.36,
+      "secure_internet_servers_per_million": 16210
+    },
+    {
+      "year": 2022,
+      "internet_users_pct": 90.42,
+      "mobile_subscriptions": 245266945,
+      "mobile_subscriptions_per_100": 168.48,
+      "fixed_broadband_subscriptions": 35862963,
+      "fixed_broadband_per_100": 24.63,
+      "fixed_telephone_per_100": 15.1,
+      "secure_internet_servers_per_million": 19939
+    },
+    {
+      "year": 2023,
+      "internet_users_pct": 92.24,
+      "mobile_subscriptions": 263017184,
+      "mobile_subscriptions_per_100": 180.84,
+      "fixed_broadband_subscriptions": 37558365,
+      "fixed_broadband_per_100": 25.82,
+      "fixed_telephone_per_100": 14.31,
+      "secure_internet_servers_per_million": 23603.6
+    },
+    {
+      "year": 2024,
+      "internet_users_pct": 94.36,
+      "mobile_subscriptions": 269516292,
+      "mobile_subscriptions_per_100": 186.1,
+      "fixed_broadband_subscriptions": 39294634,
+      "fixed_broadband_per_100": 27.13,
+      "fixed_telephone_per_100": "",
+      "secure_internet_servers_per_million": 26105.3
+    }
+  ],
+  "meta": {
+    "title": "Интернет и мобильная связь в России по годам (1995–2024) - Free Download",
+    "description": "Доля пользователей интернета в населении России (%), число абонентов мобильной связи (всего и на 100 жителей), число абонентов фиксированного широкополосного доступа (всего и на 100 жителей), число фиксированных телефонных линий на 100 жителей и число защищённых интернет-серверов на 1 млн жителей по годам — данные Всемирного банка (МСЭ, Netcraft). Пустые ячейки — данных нет. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Интернет и мобильная связь в России по годам (1995–2024) | ListBase",
+    "seo_description": "Download Интернет и мобильная связь в России по годам (1995–2024) — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=RU"
+    ]
+  }
+}
