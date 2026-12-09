@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-09T02:34:42.361Z",
-  "total_datasets": 606,
-  "total_records": 230128,
+  "generated": "2026-12-09T02:34:54.281Z",
+  "total_datasets": 607,
+  "total_records": 230198,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -14211,6 +14211,35 @@
         "xlsx": {
           "name": "ru-prizyory-chempionata-rossii-po-gandbolu-muzhchiny_RU.xlsx",
           "size": 8465
+        }
+      }
+    },
+    {
+      "id": "ru-prizyory-chempionata-rossii-po-voleybolu-po-sezonam",
+      "name": "Призёры чемпионата России по волейболу по сезонам (мужчины и женщины, 1992–2026)",
+      "category": "sports",
+      "record_count": 70,
+      "columns": [
+        "sorevnovanie",
+        "sezon",
+        "zoloto_komanda",
+        "zoloto_gorod",
+        "serebro_komanda",
+        "serebro_gorod",
+        "bronza_komanda",
+        "bronza_gorod"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Чемпионат_России_по_волейболу_среди_мужчин",
+      "updated": "2026-12",
+      "size": 27959,
+      "files": {
+        "csv": {
+          "name": "ru-prizyory-chempionata-rossii-po-voleybolu-po-sezonam_RU.csv",
+          "size": 11194
+        },
+        "xlsx": {
+          "name": "ru-prizyory-chempionata-rossii-po-voleybolu-po-sezonam_RU.xlsx",
+          "size": 9929
         }
       }
     },

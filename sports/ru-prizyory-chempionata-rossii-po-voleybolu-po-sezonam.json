@@ -1,0 +1,766 @@
+{
+  "id": "ru-prizyory-chempionata-rossii-po-voleybolu-po-sezonam",
+  "name": "Призёры чемпионата России по волейболу по сезонам (мужчины и женщины, 1992–2026)",
+  "title": "Призёры чемпионата России по волейболу по сезонам (мужчины и женщины, 1992–2026)",
+  "description": "Чемпионы, серебряные и бронзовые призёры чемпионатов России по волейболу среди мужских и женских команд по сезонам с 1992 года: команда и город для каждого призового места.",
+  "category": "sports",
+  "source": "https://ru.wikipedia.org/wiki/Чемпионат_России_по_волейболу_среди_мужчин",
+  "source_url": "https://ru.wikipedia.org/wiki/Чемпионат_России_по_волейболу_среди_мужчин",
+  "updated": "2026-12",
+  "record_count": 70,
+  "columns": [
+    {
+      "key": "sorevnovanie",
+      "label": "Sorevnovanie",
+      "type": "string"
+    },
+    {
+      "key": "sezon",
+      "label": "Sezon",
+      "type": "number"
+    },
+    {
+      "key": "zoloto_komanda",
+      "label": "Zoloto Komanda",
+      "type": "string"
+    },
+    {
+      "key": "zoloto_gorod",
+      "label": "Zoloto Gorod",
+      "type": "string"
+    },
+    {
+      "key": "serebro_komanda",
+      "label": "Serebro Komanda",
+      "type": "string"
+    },
+    {
+      "key": "serebro_gorod",
+      "label": "Serebro Gorod",
+      "type": "string"
+    },
+    {
+      "key": "bronza_komanda",
+      "label": "Bronza Komanda",
+      "type": "string"
+    },
+    {
+      "key": "bronza_gorod",
+      "label": "Bronza Gorod",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "1992",
+      "zoloto_komanda": "Автомобилист",
+      "zoloto_gorod": "Санкт-Петербург",
+      "serebro_komanda": "МГТУ",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Московская область"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "1992/1993",
+      "zoloto_komanda": "Автомобилист",
+      "zoloto_gorod": "Санкт-Петербург",
+      "serebro_komanda": "ЦСКА",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Московская область"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "1993/1994",
+      "zoloto_komanda": "ЦСКА",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Искра",
+      "serebro_gorod": "Одинцово",
+      "bronza_komanda": "Самотлор",
+      "bronza_gorod": "Нижневартовск"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "1994/1995",
+      "zoloto_komanda": "ЦСКА",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Локомотив",
+      "serebro_gorod": "Белгород",
+      "bronza_komanda": "Автомобилист",
+      "bronza_gorod": "Санкт-Петербург"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "1995/1996",
+      "zoloto_komanda": "ЦСКА",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Белогорье",
+      "serebro_gorod": "Белгород",
+      "bronza_komanda": "Самотлор",
+      "bronza_gorod": "Нижневартовск"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "1996/1997",
+      "zoloto_komanda": "Белогорье-Динамо",
+      "zoloto_gorod": "Белгород",
+      "serebro_komanda": "УЭМ-«Изумруд",
+      "serebro_gorod": "Екатеринбург",
+      "bronza_komanda": "ЦСКА",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "1997/1998",
+      "zoloto_komanda": "Белогорье-Динамо",
+      "zoloto_gorod": "Белгород",
+      "serebro_komanda": "УЭМ-«Изумруд",
+      "serebro_gorod": "Екатеринбург",
+      "bronza_komanda": "ЦСКА",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "1998/1999",
+      "zoloto_komanda": "УЭМ-«Изумруд",
+      "zoloto_gorod": "Екатеринбург",
+      "serebro_komanda": "Белогорье-Динамо",
+      "serebro_gorod": "Белгород",
+      "bronza_komanda": "Искра»-РВСН",
+      "bronza_gorod": "Одинцово"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "1999/2000",
+      "zoloto_komanda": "Белогорье-Динамо",
+      "zoloto_gorod": "Белгород",
+      "serebro_komanda": "УЭМ-«Изумруд",
+      "serebro_gorod": "Екатеринбург",
+      "bronza_komanda": "Искра»-РВСН",
+      "bronza_gorod": "Одинцово"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2000/2001",
+      "zoloto_komanda": "МГТУ-«Лужники",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "УЭМ-«Изумруд",
+      "serebro_gorod": "Екатеринбург",
+      "bronza_komanda": "Искра»-РВСН",
+      "bronza_gorod": "Одинцово"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2001/2002",
+      "zoloto_komanda": "Локомотив-Белогорье",
+      "zoloto_gorod": "Белгород",
+      "serebro_komanda": "МГТУ-«Лужники",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Динамо-МГФСО-Олимп",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2002/2003",
+      "zoloto_komanda": "Локомотив-Белогорье",
+      "zoloto_gorod": "Белгород",
+      "serebro_komanda": "Искра",
+      "serebro_gorod": "Одинцово",
+      "bronza_komanda": "УЭМ-«Изумруд",
+      "bronza_gorod": "Екатеринбург"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2003/2004",
+      "zoloto_komanda": "Локомотив-Белогорье",
+      "zoloto_gorod": "Белгород",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Казань"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2004/2005",
+      "zoloto_komanda": "Локомотив-Белогорье",
+      "zoloto_gorod": "Белгород",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Динамо-Таттрансгаз",
+      "bronza_gorod": "Казань"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2005/2006",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Локомотив-Белогорье",
+      "serebro_gorod": "Белгород",
+      "bronza_komanda": "Искра",
+      "bronza_gorod": "Одинцово"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2006/2007",
+      "zoloto_komanda": "Динамо-Таттрансгаз",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Искра",
+      "bronza_gorod": "Одинцово"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2007/2008",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Искра",
+      "serebro_gorod": "Одинцово",
+      "bronza_komanda": "Динамо-Таттрансгаз",
+      "bronza_gorod": "Казань"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2008/2009",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Искра",
+      "serebro_gorod": "Одинцово",
+      "bronza_komanda": "Факел",
+      "bronza_gorod": "Новый Уренгой"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2009/2010",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Локомотив-Белогорье",
+      "serebro_gorod": "Белгород",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2010/2011",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Локомотив-Белогорье",
+      "bronza_gorod": "Белгород"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2011/2012",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Искра",
+      "bronza_gorod": "Одинцово"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2012/2013",
+      "zoloto_komanda": "Белогорье",
+      "zoloto_gorod": "Белгород",
+      "serebro_komanda": "Урал",
+      "serebro_gorod": "Уфа",
+      "bronza_komanda": "Зенит",
+      "bronza_gorod": "Казань"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2013/2014",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Локомотив",
+      "serebro_gorod": "Новосибирск",
+      "bronza_komanda": "Белогорье",
+      "bronza_gorod": "Белгород"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2014/2015",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Белогорье",
+      "serebro_gorod": "Белгород",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2015/2016",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Белогорье",
+      "bronza_gorod": "Белгород"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2016/2017",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Локомотив",
+      "bronza_gorod": "Новосибирск"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2017/2018",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Зенит",
+      "serebro_gorod": "Санкт-Петербург",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2018/2019",
+      "zoloto_komanda": "Кузбасс",
+      "zoloto_gorod": "Кемерово",
+      "serebro_komanda": "Зенит",
+      "serebro_gorod": "Казань",
+      "bronza_komanda": "Факел",
+      "bronza_gorod": "Новый Уренгой"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2019/2020",
+      "zoloto_komanda": "Локомотив",
+      "zoloto_gorod": "Новосибирск",
+      "serebro_komanda": "Зенит",
+      "serebro_gorod": "Казань",
+      "bronza_komanda": "Кузбасс",
+      "bronza_gorod": "Кемерово"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2020/2021",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Зенит",
+      "serebro_gorod": "Санкт-Петербург",
+      "bronza_komanda": "Локомотив",
+      "bronza_gorod": "Новосибирск"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2021/2022",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Локомотив",
+      "serebro_gorod": "Новосибирск",
+      "bronza_komanda": "Зенит",
+      "bronza_gorod": "Казань"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2022/2023",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Локомотив",
+      "bronza_gorod": "Новосибирск"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2023/2024",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Белогорье",
+      "bronza_gorod": "Белгород"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2024/2025",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Зенит",
+      "serebro_gorod": "Санкт-Петербург",
+      "bronza_komanda": "Белогорье",
+      "bronza_gorod": "Белгород"
+    },
+    {
+      "sorevnovanie": "мужчины",
+      "sezon": "2025/2026",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Зенит",
+      "serebro_gorod": "Казань",
+      "bronza_komanda": "Локомотив",
+      "bronza_gorod": "Новосибирск"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "1991/1992",
+      "zoloto_komanda": "Уралочка",
+      "zoloto_gorod": "Екатеринбург",
+      "serebro_komanda": "Младост",
+      "serebro_gorod": "Загреб, Югославия",
+      "bronza_komanda": "ЦСКА",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "1992/1993",
+      "zoloto_komanda": "Уралочка",
+      "zoloto_gorod": "Екатеринбург",
+      "serebro_komanda": "Юнезис",
+      "serebro_gorod": "Екатеринбург",
+      "bronza_komanda": "ЦСКА",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "1993/1994",
+      "zoloto_komanda": "Уралочка",
+      "zoloto_gorod": "Екатеринбург",
+      "serebro_komanda": "ЦСКА",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Уралочка-2",
+      "bronza_gorod": "Екатеринбург"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "1994/1995",
+      "zoloto_komanda": "Уралочка",
+      "zoloto_gorod": "Екатеринбург",
+      "serebro_komanda": "ЦСКА",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Уралочка-2",
+      "bronza_gorod": "Екатеринбург"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "1995/1996",
+      "zoloto_komanda": "Уралочка",
+      "zoloto_gorod": "Екатеринбург",
+      "serebro_komanda": "ЦСКА",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Уралочка-2-Уралтрансбанк",
+      "bronza_gorod": "Екатеринбург"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "1996/1997",
+      "zoloto_komanda": "Уралочка",
+      "zoloto_gorod": "Екатеринбург",
+      "serebro_komanda": "ЦСКА",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Уралочка-2-Уралтрансбанк",
+      "bronza_gorod": "Екатеринбург"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "1997/1998",
+      "zoloto_komanda": "Уралочка",
+      "zoloto_gorod": "Екатеринбург",
+      "serebro_komanda": "Уралочка-2-Уралтрансбанк",
+      "serebro_gorod": "Екатеринбург",
+      "bronza_komanda": "ЦСКА",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "1998/1999",
+      "zoloto_komanda": "Уралочка",
+      "zoloto_gorod": "Екатеринбург",
+      "serebro_komanda": "Уралочка-2-Уралтрансбанк",
+      "serebro_gorod": "Екатеринбург",
+      "bronza_komanda": "Факел",
+      "bronza_gorod": "Новый Уренгой"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "1999/2000",
+      "zoloto_komanda": "Уралочка",
+      "zoloto_gorod": "Екатеринбург",
+      "serebro_komanda": "Уралочка-2-Уралтрансбанк",
+      "serebro_gorod": "Екатеринбург",
+      "bronza_komanda": "ЦСКА",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2000/2001",
+      "zoloto_komanda": "Уралочка",
+      "zoloto_gorod": "Екатеринбург",
+      "serebro_komanda": "Университет",
+      "serebro_gorod": "Белгород",
+      "bronza_komanda": "Уралочка-2-Уралтрансбанк",
+      "bronza_gorod": "Екатеринбург"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2001/2002",
+      "zoloto_komanda": "Уралочка-НТМК",
+      "zoloto_gorod": "Свердловская область",
+      "serebro_komanda": "Аэрофлот-Малахит",
+      "serebro_gorod": "Свердловская область",
+      "bronza_komanda": "Университет",
+      "bronza_gorod": "Белгород"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2002/2003",
+      "zoloto_komanda": "Уралочка-НТМК",
+      "zoloto_gorod": "Свердловская область",
+      "serebro_komanda": "Университет",
+      "serebro_gorod": "Белгород",
+      "bronza_komanda": "Балаковская АЭС",
+      "bronza_gorod": "Балаково"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2003/2004",
+      "zoloto_komanda": "Уралочка-НТМК",
+      "zoloto_gorod": "Свердловская область",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Московская область",
+      "bronza_komanda": "Балаковская АЭС",
+      "bronza_gorod": "Балаково"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2004/2005",
+      "zoloto_komanda": "Уралочка-НТМК",
+      "zoloto_gorod": "Свердловская область",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Балаковская АЭС",
+      "bronza_gorod": "Балаково"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2005/2006",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Заречье-Одинцово",
+      "serebro_gorod": "Московская область",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Московская область"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2006/2007",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "ЦСКА",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Самородок",
+      "bronza_gorod": "Хабаровск"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2007/2008",
+      "zoloto_komanda": "Заречье-Одинцово",
+      "zoloto_gorod": "Московская область",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Уралочка-НТМК",
+      "bronza_gorod": "Свердловская область"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2008/2009",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Заречье-Одинцово",
+      "serebro_gorod": "Московская область",
+      "bronza_komanda": "Уралочка-НТМК",
+      "bronza_gorod": "Свердловская область"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2009/2010",
+      "zoloto_komanda": "Заречье-Одинцово",
+      "zoloto_gorod": "Московская область",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Краснодар"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2010/2011",
+      "zoloto_komanda": "Динамо-Казань",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Краснодар"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2011/2012",
+      "zoloto_komanda": "Динамо-Казань",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Уралочка-НТМК",
+      "bronza_gorod": "Свердловская область"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2012/2013",
+      "zoloto_komanda": "Динамо-Казань",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Омичка",
+      "bronza_gorod": "Омск"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2013/2014",
+      "zoloto_komanda": "Динамо-Казань",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Омичка",
+      "bronza_gorod": "Омск"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2014/2015",
+      "zoloto_komanda": "Динамо-Казань",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Уралочка-НТМК",
+      "bronza_gorod": "Свердловская область"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2015/2016",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Уралочка-НТМК",
+      "serebro_gorod": "Свердловская область",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Краснодар"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2016/2017",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Динамо-Казань",
+      "serebro_gorod": "Казань",
+      "bronza_komanda": "Енисей",
+      "bronza_gorod": "Красноярск"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2017/2018",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Динамо-Казань",
+      "serebro_gorod": "Казань",
+      "bronza_komanda": "Уралочка-НТМК",
+      "bronza_gorod": "Свердловская область"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2018/2019",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Локомотив",
+      "serebro_gorod": "Калининград",
+      "bronza_komanda": "Уралочка-НТМК",
+      "bronza_gorod": "Свердловская область"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2019/2020",
+      "zoloto_komanda": "Динамо-Казань",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Локомотив",
+      "serebro_gorod": "Калининград",
+      "bronza_komanda": "Уралочка-НТМК",
+      "bronza_gorod": "Свердловская область"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2020/2021",
+      "zoloto_komanda": "Локомотив",
+      "zoloto_gorod": "Калининград",
+      "serebro_komanda": "Динамо",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Динамо-Ак Барс",
+      "bronza_gorod": "Казань"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2021/2022",
+      "zoloto_komanda": "Локомотив",
+      "zoloto_gorod": "Калининград",
+      "serebro_komanda": "Уралочка-НТМК",
+      "serebro_gorod": "Свердловская область",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2022/2023",
+      "zoloto_komanda": "Динамо",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Локомотив",
+      "serebro_gorod": "Калининград",
+      "bronza_komanda": "Протон",
+      "bronza_gorod": "Саратов"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2023/2024",
+      "zoloto_komanda": "Динамо-Ак Барс",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Локомотив",
+      "serebro_gorod": "Калининград",
+      "bronza_komanda": "Ленинградка",
+      "bronza_gorod": "Санкт-Петербург"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2024/2025",
+      "zoloto_komanda": "Локомотив",
+      "zoloto_gorod": "Калининград",
+      "serebro_komanda": "Динамо-Ак Барс",
+      "serebro_gorod": "Казань",
+      "bronza_komanda": "Заречье-Одинцово",
+      "bronza_gorod": "Московская область"
+    },
+    {
+      "sorevnovanie": "женщины",
+      "sezon": "2025/2026",
+      "zoloto_komanda": "Динамо-Ак Барс",
+      "zoloto_gorod": "Казань",
+      "serebro_komanda": "Заречье-Одинцово",
+      "serebro_gorod": "Московская область",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Москва"
+    }
+  ],
+  "meta": {
+    "title": "Призёры чемпионата России по волейболу по сезонам (мужчины и женщины, 1992–2026) - Free Download",
+    "description": "Чемпионы, серебряные и бронзовые призёры чемпионатов России по волейболу среди мужских и женских команд по сезонам с 1992 года: команда и город для каждого призового места. Contains 70 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Призёры чемпионата России по волейболу по сезонам (мужчины и женщины, 1992–2026) | ListBase",
+    "seo_description": "Download Призёры чемпионата России по волейболу по сезонам (мужчины и женщины, 1992–2026) — 70 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 70 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Чемпионат_России_по_волейболу_среди_мужчин"
+    ]
+  }
+}
