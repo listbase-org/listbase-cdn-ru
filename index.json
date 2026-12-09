@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-09T02:34:30.697Z",
-  "total_datasets": 605,
-  "total_records": 230094,
+  "generated": "2026-12-09T02:34:42.361Z",
+  "total_datasets": 606,
+  "total_records": 230128,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tech",
@@ -14183,6 +14183,34 @@
         "xlsx": {
           "name": "ru-kubok-rossii-po-futbolu-finaly_RU.xlsx",
           "size": 9150
+        }
+      }
+    },
+    {
+      "id": "ru-prizyory-chempionata-rossii-po-gandbolu-muzhchiny",
+      "name": "Призёры чемпионата России по гандболу среди мужчин (1992/93–2025/26)",
+      "category": "sports",
+      "record_count": 34,
+      "columns": [
+        "sezon",
+        "zoloto_komanda",
+        "zoloto_gorod",
+        "serebro_komanda",
+        "serebro_gorod",
+        "bronza_komanda",
+        "bronza_gorod"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Чемпионат_России_по_гандболу_среди_мужчин",
+      "updated": "2026-12",
+      "size": 13948,
+      "files": {
+        "csv": {
+          "name": "ru-prizyory-chempionata-rossii-po-gandbolu-muzhchiny_RU.csv",
+          "size": 5286
+        },
+        "xlsx": {
+          "name": "ru-prizyory-chempionata-rossii-po-gandbolu-muzhchiny_RU.xlsx",
+          "size": 8465
         }
       }
     },

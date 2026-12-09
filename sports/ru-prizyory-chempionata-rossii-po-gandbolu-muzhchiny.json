@@ -1,0 +1,367 @@
+{
+  "id": "ru-prizyory-chempionata-rossii-po-gandbolu-muzhchiny",
+  "name": "Призёры чемпионата России по гандболу среди мужчин (1992/93–2025/26)",
+  "title": "Призёры чемпионата России по гандболу среди мужчин (1992/93–2025/26)",
+  "description": "Чемпионы, серебряные и бронзовые призёры чемпионатов России по гандболу среди мужских команд (Суперлига) по сезонам с 1992/93: команда и город для каждого призового места.",
+  "category": "sports",
+  "source": "https://ru.wikipedia.org/wiki/Чемпионат_России_по_гандболу_среди_мужчин",
+  "source_url": "https://ru.wikipedia.org/wiki/Чемпионат_России_по_гандболу_среди_мужчин",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "sezon",
+      "label": "Sezon",
+      "type": "string"
+    },
+    {
+      "key": "zoloto_komanda",
+      "label": "Zoloto Komanda",
+      "type": "string"
+    },
+    {
+      "key": "zoloto_gorod",
+      "label": "Zoloto Gorod",
+      "type": "string"
+    },
+    {
+      "key": "serebro_komanda",
+      "label": "Serebro Komanda",
+      "type": "string"
+    },
+    {
+      "key": "serebro_gorod",
+      "label": "Serebro Gorod",
+      "type": "string"
+    },
+    {
+      "key": "bronza_komanda",
+      "label": "Bronza Komanda",
+      "type": "string"
+    },
+    {
+      "key": "bronza_gorod",
+      "label": "Bronza Gorod",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sezon": "1992/93",
+      "zoloto_komanda": "Нева",
+      "zoloto_gorod": "Санкт-Петербург",
+      "serebro_komanda": "Полёт",
+      "serebro_gorod": "Челябинск",
+      "bronza_komanda": "ЦСКА",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sezon": "1993/94",
+      "zoloto_komanda": "ЦСКА",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Каустик",
+      "serebro_gorod": "Волгоград",
+      "bronza_komanda": "Полёт",
+      "bronza_gorod": "Челябинск"
+    },
+    {
+      "sezon": "1994/95",
+      "zoloto_komanda": "ЦСКА",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Каустик",
+      "serebro_gorod": "Волгоград",
+      "bronza_komanda": "Динамо",
+      "bronza_gorod": "Астрахань"
+    },
+    {
+      "sezon": "1995/96",
+      "zoloto_komanda": "Каустик",
+      "zoloto_gorod": "Волгоград",
+      "serebro_komanda": "Полёт",
+      "serebro_gorod": "Челябинск",
+      "bronza_komanda": "ЦСКА",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sezon": "1996/97",
+      "zoloto_komanda": "Каустик",
+      "zoloto_gorod": "Волгоград",
+      "serebro_komanda": "Полёт",
+      "serebro_gorod": "Челябинск",
+      "bronza_komanda": "ЦСКА",
+      "bronza_gorod": "Москва"
+    },
+    {
+      "sezon": "1997/98",
+      "zoloto_komanda": "Каустик",
+      "zoloto_gorod": "Волгоград",
+      "serebro_komanda": "Источник",
+      "serebro_gorod": "Ростов-на-Дону",
+      "bronza_komanda": "СКИФ",
+      "bronza_gorod": "Краснодар"
+    },
+    {
+      "sezon": "1998/99",
+      "zoloto_komanda": "Каустик",
+      "zoloto_gorod": "Волгоград",
+      "serebro_komanda": "Лукойл-Динамо",
+      "serebro_gorod": "Астрахань",
+      "bronza_komanda": "Полёт",
+      "bronza_gorod": "Челябинск"
+    },
+    {
+      "sezon": "1999/00",
+      "zoloto_komanda": "ЦСКА-Спортакадемклуб",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Каустик — СК ЖДВ",
+      "serebro_gorod": "Волгоград",
+      "bronza_komanda": "Лукойл-Динамо",
+      "bronza_gorod": "Астрахань"
+    },
+    {
+      "sezon": "2000/01",
+      "zoloto_komanda": "ЦСКА-Спортакадемклуб",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Лукойл-Динамо",
+      "serebro_gorod": "Астрахань",
+      "bronza_komanda": "Энергия",
+      "bronza_gorod": "Воронеж"
+    },
+    {
+      "sezon": "2001/02",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Лукойл-Динамо",
+      "serebro_gorod": "Астрахань",
+      "bronza_komanda": "Энергия",
+      "bronza_gorod": "Воронеж"
+    },
+    {
+      "sezon": "2002/03",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Лукойл-Динамо",
+      "serebro_gorod": "Астрахань",
+      "bronza_komanda": "УОР- Чеховские медведи",
+      "bronza_gorod": "Чехов"
+    },
+    {
+      "sezon": "2003/04",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Лукойл-Динамо",
+      "serebro_gorod": "Астрахань",
+      "bronza_komanda": "УОР- Чеховские медведи",
+      "bronza_gorod": "Чехов"
+    },
+    {
+      "sezon": "2004/05",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Лукойл-Динамо",
+      "serebro_gorod": "Астрахань",
+      "bronza_komanda": "Степан Разин — Нева",
+      "bronza_gorod": "Санкт-Петербург"
+    },
+    {
+      "sezon": "2005/06",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Лукойл-Динамо",
+      "serebro_gorod": "Астрахань",
+      "bronza_komanda": "СКИФ",
+      "bronza_gorod": "Краснодар"
+    },
+    {
+      "sezon": "2006/07",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Лукойл-Динамо",
+      "serebro_gorod": "Астрахань",
+      "bronza_komanda": "Каустик",
+      "bronza_gorod": "Волгоград"
+    },
+    {
+      "sezon": "2007/08",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Заря Каспия",
+      "serebro_gorod": "Астрахань",
+      "bronza_komanda": "Каустик",
+      "bronza_gorod": "Волгоград"
+    },
+    {
+      "sezon": "2008/09",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Каустик",
+      "serebro_gorod": "Волгоград",
+      "bronza_komanda": "СКИФ",
+      "bronza_gorod": "Краснодар"
+    },
+    {
+      "sezon": "2009/10",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Университет Лесгафта — Нева",
+      "serebro_gorod": "Санкт-Петербург",
+      "bronza_komanda": "Каустик",
+      "bronza_gorod": "Волгоград"
+    },
+    {
+      "sezon": "2010/11",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Университет Лесгафта — Нева",
+      "serebro_gorod": "Санкт-Петербург",
+      "bronza_komanda": "Каустик",
+      "bronza_gorod": "Волгоград"
+    },
+    {
+      "sezon": "2011/12",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Университет Лесгафта — Нева",
+      "serebro_gorod": "Санкт-Петербург",
+      "bronza_komanda": "Сунгуль",
+      "bronza_gorod": "Снежинск"
+    },
+    {
+      "sezon": "2012/13",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Университет Лесгафта — Нева",
+      "serebro_gorod": "Санкт-Петербург",
+      "bronza_komanda": "СКИФ",
+      "bronza_gorod": "Краснодар"
+    },
+    {
+      "sezon": "2013/14",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Университет Лесгафта — Нева",
+      "serebro_gorod": "Санкт-Петербург",
+      "bronza_komanda": "Пермские медведи",
+      "bronza_gorod": "Пермь"
+    },
+    {
+      "sezon": "2014/15",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Пермские медведи",
+      "serebro_gorod": "Пермь",
+      "bronza_komanda": "Университет Лесгафта — Нева",
+      "bronza_gorod": "Санкт-Петербург"
+    },
+    {
+      "sezon": "2015/16",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Пермские медведи",
+      "serebro_gorod": "Пермь",
+      "bronza_komanda": "Университет Лесгафта — Нева",
+      "bronza_gorod": "Санкт-Петербург"
+    },
+    {
+      "sezon": "2016/17",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Университет Лесгафта — Нева",
+      "serebro_gorod": "Санкт-Петербург",
+      "bronza_komanda": "СКИФ",
+      "bronza_gorod": "Краснодар"
+    },
+    {
+      "sezon": "2017/18",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Спартак",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Университет Лесгафта — Нева",
+      "bronza_gorod": "Санкт-Петербург"
+    },
+    {
+      "sezon": "2018/19",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Спартак",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Университет Лесгафта — Нева",
+      "bronza_gorod": "Санкт-Петербург"
+    },
+    {
+      "sezon": "2019/20",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "Викто́р",
+      "serebro_gorod": "Ставрополь",
+      "bronza_komanda": "Университет Лесгафта — Нева",
+      "bronza_gorod": "Санкт-Петербург"
+    },
+    {
+      "sezon": "2020/21",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "ЦСКА",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Викто́р",
+      "bronza_gorod": "Ставрополь"
+    },
+    {
+      "sezon": "2021/22",
+      "zoloto_komanda": "Чеховские медведи",
+      "zoloto_gorod": "Чехов",
+      "serebro_komanda": "ЦСКА",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Университет Лесгафта — Нева",
+      "bronza_gorod": "Санкт-Петербург"
+    },
+    {
+      "sezon": "2022/23",
+      "zoloto_komanda": "ЦСКА",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Пермские медведи",
+      "serebro_gorod": "Пермь",
+      "bronza_komanda": "Чеховские медведи",
+      "bronza_gorod": "Чехов"
+    },
+    {
+      "sezon": "2023/24",
+      "zoloto_komanda": "ЦСКА",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Чеховские медведи",
+      "serebro_gorod": "Чехов",
+      "bronza_komanda": "Зенит",
+      "bronza_gorod": "Санкт-Петербург"
+    },
+    {
+      "sezon": "2024/25",
+      "zoloto_komanda": "Зенит",
+      "zoloto_gorod": "Санкт-Петербург",
+      "serebro_komanda": "ЦСКА",
+      "serebro_gorod": "Москва",
+      "bronza_komanda": "Чеховские медведи",
+      "bronza_gorod": "Чехов"
+    },
+    {
+      "sezon": "2025/26",
+      "zoloto_komanda": "ЦСКА",
+      "zoloto_gorod": "Москва",
+      "serebro_komanda": "Зенит",
+      "serebro_gorod": "Санкт-Петербург",
+      "bronza_komanda": "Пермские медведи",
+      "bronza_gorod": "Пермь"
+    }
+  ],
+  "meta": {
+    "title": "Призёры чемпионата России по гандболу среди мужчин (1992/93–2025/26) - Free Download",
+    "description": "Чемпионы, серебряные и бронзовые призёры чемпионатов России по гандболу среди мужских команд (Суперлига) по сезонам с 1992/93: команда и город для каждого призового места. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Призёры чемпионата России по гандболу среди мужчин (1992/93–2025/26) | ListBase",
+    "seo_description": "Download Призёры чемпионата России по гандболу среди мужчин (1992/93–2025/26) — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Чемпионат_России_по_гандболу_среди_мужчин"
+    ]
+  }
+}
