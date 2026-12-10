@@ -1,0 +1,288 @@
+{
+  "id": "ru-proizvodstvo-i-torgovlya-prodovolstviem-indeksy-po-godam",
+  "name": "Индексы производства продовольствия и доля продовольствия во внешней торговле России (1996–2024)",
+  "title": "Индексы производства продовольствия и доля продовольствия во внешней торговле России (1996–2024)",
+  "description": "Индексы производства продовольствия, растениеводства и животноводства в России (2014–2016 = 100) и доля продовольственных товаров в товарном импорте и экспорте (%) по годам. Пустые значения — данные не опубликованы. Источник: Всемирный банк, World Development Indicators (на основе данных ФАО и UN Comtrade).",
+  "category": "food",
+  "source": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=RU",
+  "source_url": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=RU",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "food_production_index",
+      "label": "Food Production Index",
+      "type": "number"
+    },
+    {
+      "key": "crop_production_index",
+      "label": "Crop Production Index",
+      "type": "number"
+    },
+    {
+      "key": "livestock_production_index",
+      "label": "Livestock Production Index",
+      "type": "number"
+    },
+    {
+      "key": "food_imports_pct_merch_imports",
+      "label": "Food Imports Pct Merch Imports",
+      "type": "number"
+    },
+    {
+      "key": "food_exports_pct_merch_exports",
+      "label": "Food Exports Pct Merch Exports",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1996,
+      "food_production_index": 76.91,
+      "crop_production_index": 67.18,
+      "livestock_production_index": 89.8,
+      "food_imports_pct_merch_imports": 18,
+      "food_exports_pct_merch_exports": 1.77
+    },
+    {
+      "year": 1997,
+      "food_production_index": 78.74,
+      "crop_production_index": 74.91,
+      "livestock_production_index": 83.87,
+      "food_imports_pct_merch_imports": 18.96,
+      "food_exports_pct_merch_exports": 1.56
+    },
+    {
+      "year": 1998,
+      "food_production_index": 64.84,
+      "crop_production_index": 52.36,
+      "livestock_production_index": 81.06,
+      "food_imports_pct_merch_imports": 23.21,
+      "food_exports_pct_merch_exports": 1.62
+    },
+    {
+      "year": 1999,
+      "food_production_index": 65.02,
+      "crop_production_index": 56.93,
+      "livestock_production_index": 75.51,
+      "food_imports_pct_merch_imports": 18.73,
+      "food_exports_pct_merch_exports": 1.01
+    },
+    {
+      "year": 2000,
+      "food_production_index": 69.01,
+      "crop_production_index": 63.26,
+      "livestock_production_index": 76.47,
+      "food_imports_pct_merch_imports": 20.23,
+      "food_exports_pct_merch_exports": 1.25
+    },
+    {
+      "year": 2001,
+      "food_production_index": 73.64,
+      "crop_production_index": 70.83,
+      "livestock_production_index": 77.28,
+      "food_imports_pct_merch_imports": 20.48,
+      "food_exports_pct_merch_exports": 1.44
+    },
+    {
+      "year": 2002,
+      "food_production_index": 75.53,
+      "crop_production_index": 72.11,
+      "livestock_production_index": 79.97,
+      "food_imports_pct_merch_imports": 20.87,
+      "food_exports_pct_merch_exports": 2.03
+    },
+    {
+      "year": 2003,
+      "food_production_index": 72.92,
+      "crop_production_index": 66.43,
+      "livestock_production_index": 81.34,
+      "food_imports_pct_merch_imports": 19.32,
+      "food_exports_pct_merch_exports": 2
+    },
+    {
+      "year": 2004,
+      "food_production_index": 75.32,
+      "crop_production_index": 71.84,
+      "livestock_production_index": 79.86,
+      "food_imports_pct_merch_imports": 16.53,
+      "food_exports_pct_merch_exports": 1.36
+    },
+    {
+      "year": 2005,
+      "food_production_index": 75.79,
+      "crop_production_index": 74.27,
+      "livestock_production_index": 77.82,
+      "food_imports_pct_merch_imports": 16.09,
+      "food_exports_pct_merch_exports": 1.6
+    },
+    {
+      "year": 2006,
+      "food_production_index": 76.9,
+      "crop_production_index": 75.18,
+      "livestock_production_index": 79.21,
+      "food_imports_pct_merch_imports": 14.36,
+      "food_exports_pct_merch_exports": 1.59
+    },
+    {
+      "year": 2007,
+      "food_production_index": 78.62,
+      "crop_production_index": 76.14,
+      "livestock_production_index": 81.91,
+      "food_imports_pct_merch_imports": 12.62,
+      "food_exports_pct_merch_exports": 2.33
+    },
+    {
+      "year": 2008,
+      "food_production_index": 87.71,
+      "crop_production_index": 89.6,
+      "livestock_production_index": 85.33,
+      "food_imports_pct_merch_imports": 12.05,
+      "food_exports_pct_merch_exports": 1.78
+    },
+    {
+      "year": 2009,
+      "food_production_index": 86.49,
+      "crop_production_index": 85.59,
+      "livestock_production_index": 87.73,
+      "food_imports_pct_merch_imports": 15.98,
+      "food_exports_pct_merch_exports": 3.06
+    },
+    {
+      "year": 2010,
+      "food_production_index": 73.81,
+      "crop_production_index": 61.74,
+      "livestock_production_index": 89.46,
+      "food_imports_pct_merch_imports": 14.14,
+      "food_exports_pct_merch_exports": 1.89
+    },
+    {
+      "year": 2011,
+      "food_production_index": 91.43,
+      "crop_production_index": 92.21,
+      "livestock_production_index": 90.44,
+      "food_imports_pct_merch_imports": 12.33,
+      "food_exports_pct_merch_exports": 2.17
+    },
+    {
+      "year": 2012,
+      "food_production_index": 84.76,
+      "crop_production_index": 77.79,
+      "livestock_production_index": 93.83,
+      "food_imports_pct_merch_imports": 12.35,
+      "food_exports_pct_merch_exports": 3.16
+    },
+    {
+      "year": 2013,
+      "food_production_index": 92.51,
+      "crop_production_index": 90.73,
+      "livestock_production_index": 94.84,
+      "food_imports_pct_merch_imports": 13.26,
+      "food_exports_pct_merch_exports": 3.04
+    },
+    {
+      "year": 2014,
+      "food_production_index": 97.51,
+      "crop_production_index": 96.88,
+      "livestock_production_index": 98.34,
+      "food_imports_pct_merch_imports": 13.47,
+      "food_exports_pct_merch_exports": 3.78
+    },
+    {
+      "year": 2015,
+      "food_production_index": 100.04,
+      "crop_production_index": 99.62,
+      "livestock_production_index": 100.58,
+      "food_imports_pct_merch_imports": 13.88,
+      "food_exports_pct_merch_exports": 4.65
+    },
+    {
+      "year": 2016,
+      "food_production_index": 102.44,
+      "crop_production_index": 103.5,
+      "livestock_production_index": 101.07,
+      "food_imports_pct_merch_imports": 11.86,
+      "food_exports_pct_merch_exports": 5.68
+    },
+    {
+      "year": 2017,
+      "food_production_index": 107.43,
+      "crop_production_index": 110.11,
+      "livestock_production_index": 103.94,
+      "food_imports_pct_merch_imports": 11.06,
+      "food_exports_pct_merch_exports": 5.51
+    },
+    {
+      "year": 2018,
+      "food_production_index": 104.69,
+      "crop_production_index": 103.6,
+      "livestock_production_index": 106.06,
+      "food_imports_pct_merch_imports": 11.87,
+      "food_exports_pct_merch_exports": 5.46
+    },
+    {
+      "year": 2019,
+      "food_production_index": 110,
+      "crop_production_index": 111.52,
+      "livestock_production_index": 107.94,
+      "food_imports_pct_merch_imports": 11.7,
+      "food_exports_pct_merch_exports": 5.76
+    },
+    {
+      "year": 2020,
+      "food_production_index": 112.01,
+      "crop_production_index": 112.78,
+      "livestock_production_index": 110.91,
+      "food_imports_pct_merch_imports": 12.07,
+      "food_exports_pct_merch_exports": 8.32
+    },
+    {
+      "year": 2021,
+      "food_production_index": 111.63,
+      "crop_production_index": 111.38,
+      "livestock_production_index": 111.81,
+      "food_imports_pct_merch_imports": 10.86,
+      "food_exports_pct_merch_exports": 6.58
+    },
+    {
+      "year": 2022,
+      "food_production_index": 126.44,
+      "crop_production_index": 133.67,
+      "livestock_production_index": 116.88,
+      "food_imports_pct_merch_imports": "",
+      "food_exports_pct_merch_exports": ""
+    },
+    {
+      "year": 2023,
+      "food_production_index": 124.77,
+      "crop_production_index": 128.74,
+      "livestock_production_index": 119.41,
+      "food_imports_pct_merch_imports": "",
+      "food_exports_pct_merch_exports": ""
+    },
+    {
+      "year": 2024,
+      "food_production_index": 119.93,
+      "crop_production_index": 119.21,
+      "livestock_production_index": 120.61,
+      "food_imports_pct_merch_imports": "",
+      "food_exports_pct_merch_exports": ""
+    }
+  ],
+  "meta": {
+    "title": "Индексы производства продовольствия и доля продовольствия во внешней торговле России (1996–2024) - Free Download",
+    "description": "Индексы производства продовольствия, растениеводства и животноводства в России (2014–2016 = 100) и доля продовольственных товаров в товарном импорте и экспорте (%) по годам. Пустые значения — данные не опубликованы. Источник: Всемирный банк, World Development Indicators (на основе данных ФАО и UN Comtrade). Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Индексы производства продовольствия и доля продовольствия во внешней торговле России (1996–2024) | ListBase",
+    "seo_description": "Download Индексы производства продовольствия и доля продовольствия во внешней торговле России (1996–2024) — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=RU"
+    ]
+  }
+}

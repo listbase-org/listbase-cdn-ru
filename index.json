@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-09T02:34:54.281Z",
-  "total_datasets": 607,
-  "total_records": 230198,
+  "generated": "2026-12-10T02:32:35.740Z",
+  "total_datasets": 608,
+  "total_records": 230227,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -1994,6 +1994,33 @@
         "xlsx": {
           "name": "ru-potreblenie-produktov-pitaniya_RU.xlsx",
           "size": 8115
+        }
+      }
+    },
+    {
+      "id": "ru-proizvodstvo-i-torgovlya-prodovolstviem-indeksy-po-godam",
+      "name": "Индексы производства продовольствия и доля продовольствия во внешней торговле России (1996–2024)",
+      "category": "food",
+      "record_count": 29,
+      "columns": [
+        "year",
+        "food_production_index",
+        "crop_production_index",
+        "livestock_production_index",
+        "food_imports_pct_merch_imports",
+        "food_exports_pct_merch_exports"
+      ],
+      "source": "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD?locations=RU",
+      "updated": "2026-12",
+      "size": 10539,
+      "files": {
+        "csv": {
+          "name": "ru-proizvodstvo-i-torgovlya-prodovolstviem-indeksy-po-godam_RU.csv",
+          "size": 1472
+        },
+        "xlsx": {
+          "name": "ru-proizvodstvo-i-torgovlya-prodovolstviem-indeksy-po-godam_RU.xlsx",
+          "size": 7891
         }
       }
     },
