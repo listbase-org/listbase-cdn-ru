@@ -1,0 +1,320 @@
+{
+  "id": "ru-voennye-raskhody-i-chislennost-vooruzhyonnykh-sil-po-godam",
+  "name": "Военные расходы и численность вооружённых сил России по годам (1993–2025)",
+  "title": "Военные расходы и численность вооружённых сил России по годам (1993–2025)",
+  "description": "Военные расходы России по годам: в % ВВП, в долларах США (текущие цены) и в % от государственных расходов, а также численность персонала вооружённых сил и его доля в рабочей силе (данные о персонале — до 2020 г.). Пустые значения — данные отсутствуют. Источник: Всемирный банк, World Development Indicators (на основе данных SIPRI и IISS).",
+  "category": "politics",
+  "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=RU",
+  "source_url": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=RU",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "military_exp_pct_gdp",
+      "label": "Military Exp Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "military_exp_usd",
+      "label": "Military Exp Usd",
+      "type": "number"
+    },
+    {
+      "key": "military_exp_pct_gov_exp",
+      "label": "Military Exp Pct Gov Exp",
+      "type": "number"
+    },
+    {
+      "key": "armed_forces_personnel",
+      "label": "Armed Forces Personnel",
+      "type": "number"
+    },
+    {
+      "key": "armed_forces_pct_labour",
+      "label": "Armed Forces Pct Labour",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1993,
+      "military_exp_pct_gdp": 4.18,
+      "military_exp_usd": 7766720078,
+      "military_exp_pct_gov_exp": "",
+      "armed_forces_personnel": 1500000,
+      "armed_forces_pct_labour": 2.03
+    },
+    {
+      "year": 1994,
+      "military_exp_pct_gdp": 4.52,
+      "military_exp_usd": 13547871733,
+      "military_exp_pct_gov_exp": "",
+      "armed_forces_personnel": 1400000,
+      "armed_forces_pct_labour": 1.94
+    },
+    {
+      "year": 1995,
+      "military_exp_pct_gdp": 3.78,
+      "military_exp_usd": 12741629470,
+      "military_exp_pct_gov_exp": "",
+      "armed_forces_personnel": 1800000,
+      "armed_forces_pct_labour": 2.51
+    },
+    {
+      "year": 1996,
+      "military_exp_pct_gdp": 3.76,
+      "military_exp_usd": 15826340652,
+      "military_exp_pct_gov_exp": "",
+      "armed_forces_personnel": 1622000,
+      "armed_forces_pct_labour": 2.29
+    },
+    {
+      "year": 1997,
+      "military_exp_pct_gdp": 4.04,
+      "military_exp_usd": 17577353181,
+      "military_exp_pct_gov_exp": "",
+      "armed_forces_personnel": 1823000,
+      "armed_forces_pct_labour": 2.62
+    },
+    {
+      "year": 1998,
+      "military_exp_pct_gdp": 2.73,
+      "military_exp_usd": 7955730401,
+      "military_exp_pct_gov_exp": 6.91,
+      "armed_forces_personnel": 1702000,
+      "armed_forces_pct_labour": 2.46
+    },
+    {
+      "year": 1999,
+      "military_exp_pct_gdp": 3.07,
+      "military_exp_usd": 6469035211,
+      "military_exp_pct_gov_exp": 8.99,
+      "armed_forces_personnel": 1482100,
+      "armed_forces_pct_labour": 2.02
+    },
+    {
+      "year": 2000,
+      "military_exp_pct_gdp": 3.31,
+      "military_exp_usd": 9228204144,
+      "military_exp_pct_gov_exp": 10.82,
+      "armed_forces_personnel": 1427100,
+      "armed_forces_pct_labour": 1.94
+    },
+    {
+      "year": 2001,
+      "military_exp_pct_gdp": 3.55,
+      "military_exp_usd": 11683151345,
+      "military_exp_pct_gov_exp": 11.3,
+      "armed_forces_personnel": 1386200,
+      "armed_forces_pct_labour": 1.91
+    },
+    {
+      "year": 2002,
+      "military_exp_pct_gdp": 3.76,
+      "military_exp_usd": 13943825063,
+      "military_exp_pct_gov_exp": 11.14,
+      "armed_forces_personnel": 1397200,
+      "armed_forces_pct_labour": 1.91
+    },
+    {
+      "year": 2003,
+      "military_exp_pct_gdp": 3.67,
+      "military_exp_usd": 16973739085,
+      "military_exp_pct_gov_exp": 11.29,
+      "armed_forces_personnel": 1369700,
+      "armed_forces_pct_labour": 1.88
+    },
+    {
+      "year": 2004,
+      "military_exp_pct_gdp": 3.3,
+      "military_exp_usd": 20955413571,
+      "military_exp_pct_gov_exp": 11.17,
+      "armed_forces_personnel": 1452000,
+      "armed_forces_pct_labour": 1.97
+    },
+    {
+      "year": 2005,
+      "military_exp_pct_gdp": 3.33,
+      "military_exp_usd": 27336977274,
+      "military_exp_pct_gov_exp": 11.34,
+      "armed_forces_personnel": 1452000,
+      "armed_forces_pct_labour": 1.96
+    },
+    {
+      "year": 2006,
+      "military_exp_pct_gdp": 3.25,
+      "military_exp_usd": 34517781619,
+      "military_exp_pct_gov_exp": 11.21,
+      "armed_forces_personnel": 1446000,
+      "armed_forces_pct_labour": 1.94
+    },
+    {
+      "year": 2007,
+      "military_exp_pct_gdp": 3.12,
+      "military_exp_usd": 43534994996,
+      "military_exp_pct_gov_exp": 9.79,
+      "armed_forces_personnel": 1476000,
+      "armed_forces_pct_labour": 1.96
+    },
+    {
+      "year": 2008,
+      "military_exp_pct_gdp": 3.15,
+      "military_exp_usd": 56183785393,
+      "military_exp_pct_gov_exp": 9.86,
+      "armed_forces_personnel": 1476000,
+      "armed_forces_pct_labour": 1.94
+    },
+    {
+      "year": 2009,
+      "military_exp_pct_gdp": 3.92,
+      "military_exp_usd": 51532116798,
+      "military_exp_pct_gov_exp": 10.19,
+      "armed_forces_personnel": 1495000,
+      "armed_forces_pct_labour": 1.97
+    },
+    {
+      "year": 2010,
+      "military_exp_pct_gdp": 3.59,
+      "military_exp_usd": 58720227609,
+      "military_exp_pct_gov_exp": 10.12,
+      "armed_forces_personnel": 1430000,
+      "armed_forces_pct_labour": 1.88
+    },
+    {
+      "year": 2011,
+      "military_exp_pct_gdp": 3.43,
+      "military_exp_usd": 70237523951,
+      "military_exp_pct_gov_exp": 10.32,
+      "armed_forces_personnel": 1364000,
+      "armed_forces_pct_labour": 1.79
+    },
+    {
+      "year": 2012,
+      "military_exp_pct_gdp": 3.69,
+      "military_exp_usd": 81469399931,
+      "military_exp_pct_gov_exp": 10.84,
+      "armed_forces_personnel": 1364000,
+      "armed_forces_pct_labour": 1.79
+    },
+    {
+      "year": 2013,
+      "military_exp_pct_gdp": 3.85,
+      "military_exp_usd": 88352896464,
+      "military_exp_pct_gov_exp": 11.12,
+      "armed_forces_personnel": 1260000,
+      "armed_forces_pct_labour": 1.66
+    },
+    {
+      "year": 2014,
+      "military_exp_pct_gdp": 4.11,
+      "military_exp_usd": 84696504654,
+      "military_exp_pct_gov_exp": 11.77,
+      "armed_forces_personnel": 1287000,
+      "armed_forces_pct_labour": 1.7
+    },
+    {
+      "year": 2015,
+      "military_exp_pct_gdp": 4.87,
+      "military_exp_usd": 66421822180,
+      "military_exp_pct_gov_exp": 13.81,
+      "armed_forces_personnel": 1490000,
+      "armed_forces_pct_labour": 1.98
+    },
+    {
+      "year": 2016,
+      "military_exp_pct_gdp": 5.43,
+      "military_exp_usd": 69267531881,
+      "military_exp_pct_gov_exp": 14.83,
+      "armed_forces_personnel": 1454000,
+      "armed_forces_pct_labour": 1.93
+    },
+    {
+      "year": 2017,
+      "military_exp_pct_gdp": 4.25,
+      "military_exp_usd": 66887635162,
+      "military_exp_pct_gov_exp": 12.2,
+      "armed_forces_personnel": 1454000,
+      "armed_forces_pct_labour": 1.94
+    },
+    {
+      "year": 2018,
+      "military_exp_pct_gdp": 3.72,
+      "military_exp_usd": 61649658199,
+      "military_exp_pct_gov_exp": 11.4,
+      "armed_forces_personnel": 1454000,
+      "armed_forces_pct_labour": 1.94
+    },
+    {
+      "year": 2019,
+      "military_exp_pct_gdp": 3.85,
+      "military_exp_usd": 65141250218,
+      "military_exp_pct_gov_exp": 11.4,
+      "armed_forces_personnel": 1454000,
+      "armed_forces_pct_labour": 1.97
+    },
+    {
+      "year": 2020,
+      "military_exp_pct_gdp": 4.14,
+      "military_exp_usd": 61883789927,
+      "military_exp_pct_gov_exp": 10.59,
+      "armed_forces_personnel": 1454000,
+      "armed_forces_pct_labour": 1.98
+    },
+    {
+      "year": 2021,
+      "military_exp_pct_gdp": 3.6,
+      "military_exp_usd": 65918129751,
+      "military_exp_pct_gov_exp": 10.31,
+      "armed_forces_personnel": "",
+      "armed_forces_pct_labour": ""
+    },
+    {
+      "year": 2022,
+      "military_exp_pct_gdp": 4.56,
+      "military_exp_usd": 104402512815,
+      "military_exp_pct_gov_exp": 12.96,
+      "armed_forces_personnel": "",
+      "armed_forces_pct_labour": ""
+    },
+    {
+      "year": 2023,
+      "military_exp_pct_gdp": 5.27,
+      "military_exp_usd": 109203624738,
+      "military_exp_pct_gov_exp": 14.77,
+      "armed_forces_personnel": "",
+      "armed_forces_pct_labour": ""
+    },
+    {
+      "year": 2024,
+      "military_exp_pct_gdp": 6.87,
+      "military_exp_usd": 149401873965,
+      "military_exp_pct_gov_exp": 18.64,
+      "armed_forces_personnel": "",
+      "armed_forces_pct_labour": ""
+    },
+    {
+      "year": 2025,
+      "military_exp_pct_gdp": 7.5,
+      "military_exp_usd": 190416640325,
+      "military_exp_pct_gov_exp": 19.83,
+      "armed_forces_personnel": "",
+      "armed_forces_pct_labour": ""
+    }
+  ],
+  "meta": {
+    "title": "Военные расходы и численность вооружённых сил России по годам (1993–2025) - Free Download",
+    "description": "Военные расходы России по годам: в % ВВП, в долларах США (текущие цены) и в % от государственных расходов, а также численность персонала вооружённых сил и его доля в рабочей силе (данные о персонале — до 2020 г.). Пустые значения — данные отсутствуют. Источник: Всемирный банк, World Development Indicators (на основе данных SIPRI и IISS). Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Военные расходы и численность вооружённых сил России по годам (1993–2025) | ListBase",
+    "seo_description": "Download Военные расходы и численность вооружённых сил России по годам (1993–2025) — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=RU"
+    ]
+  }
+}

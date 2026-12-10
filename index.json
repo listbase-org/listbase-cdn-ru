@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-10T02:32:35.740Z",
-  "total_datasets": 608,
-  "total_records": 230227,
+  "generated": "2026-12-10T02:32:48.453Z",
+  "total_datasets": 609,
+  "total_records": 230260,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "reference",
@@ -6493,6 +6493,33 @@
         "xlsx": {
           "name": "ru-predsedateli-prezidiuma-verkhovnogo-soveta-sssr_RU.xlsx",
           "size": 7662
+        }
+      }
+    },
+    {
+      "id": "ru-voennye-raskhody-i-chislennost-vooruzhyonnykh-sil-po-godam",
+      "name": "Военные расходы и численность вооружённых сил России по годам (1993–2025)",
+      "category": "politics",
+      "record_count": 33,
+      "columns": [
+        "year",
+        "military_exp_pct_gdp",
+        "military_exp_usd",
+        "military_exp_pct_gov_exp",
+        "armed_forces_personnel",
+        "armed_forces_pct_labour"
+      ],
+      "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=RU",
+      "updated": "2026-12",
+      "size": 10779,
+      "files": {
+        "csv": {
+          "name": "ru-voennye-raskhody-i-chislennost-vooruzhyonnykh-sil-po-godam_RU.csv",
+          "size": 1786
+        },
+        "xlsx": {
+          "name": "ru-voennye-raskhody-i-chislennost-vooruzhyonnykh-sil-po-godam_RU.xlsx",
+          "size": 8128
         }
       }
     },
