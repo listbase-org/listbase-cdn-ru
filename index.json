@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-10T02:32:48.453Z",
-  "total_datasets": 609,
-  "total_records": 230260,
+  "generated": "2026-12-10T02:40:31.839Z",
+  "total_datasets": 610,
+  "total_records": 230308,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -5471,6 +5471,31 @@
         "xlsx": {
           "name": "ru-gubernii-rossiyskoy-imperii_RU.xlsx",
           "size": 13818
+        }
+      }
+    },
+    {
+      "id": "ru-kremli-i-detintsy-gody-postroyki-i-sokhrannost",
+      "name": "Кремли и детинцы: годы постройки и сохранность",
+      "category": "history",
+      "record_count": 48,
+      "columns": [
+        "nazvanie",
+        "gody_postroyki_i_sushchestvovaniya",
+        "sokhrannost",
+        "informatsiya"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Кремль",
+      "updated": "2026-12",
+      "size": 52753,
+      "files": {
+        "csv": {
+          "name": "ru-kremli-i-detintsy-gody-postroyki-i-sokhrannost_RU.csv",
+          "size": 43706
+        },
+        "xlsx": {
+          "name": "ru-kremli-i-detintsy-gody-postroyki-i-sokhrannost_RU.xlsx",
+          "size": 16655
         }
       }
     },
