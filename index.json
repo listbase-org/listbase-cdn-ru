@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-11T02:26:06.991Z",
-  "total_datasets": 612,
-  "total_records": 230330,
+  "generated": "2026-12-11T02:26:19.578Z",
+  "total_datasets": 613,
+  "total_records": 230652,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -5831,6 +5831,30 @@
         "xlsx": {
           "name": "ru-tyurkizmy-v-russkom-yazyke_RU.xlsx",
           "size": 10695
+        }
+      }
+    },
+    {
+      "id": "ru-ustarevshie-nazvaniya-tsvetov-i-ottenkov",
+      "name": "Устаревшие русские названия цветов и оттенков",
+      "category": "language",
+      "record_count": 322,
+      "columns": [
+        "name",
+        "letter",
+        "meaning"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Список_устаревших_названий_цветов_и_оттенков",
+      "updated": "2026-12",
+      "size": 69900,
+      "files": {
+        "csv": {
+          "name": "ru-ustarevshie-nazvaniya-tsvetov-i-ottenkov_RU.csv",
+          "size": 47640
+        },
+        "xlsx": {
+          "name": "ru-ustarevshie-nazvaniya-tsvetov-i-ottenkov_RU.xlsx",
+          "size": 25280
         }
       }
     },
