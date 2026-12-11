@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-11T02:25:54.998Z",
-  "total_datasets": 611,
-  "total_records": 230315,
+  "generated": "2026-12-11T02:26:06.991Z",
+  "total_datasets": 612,
+  "total_records": 230330,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "music",
@@ -6066,6 +6066,33 @@
         "xlsx": {
           "name": "ru-obrashcheniya-v-konstitucionnyy-sud_RU.xlsx",
           "size": 7180
+        }
+      }
+    },
+    {
+      "id": "ru-sootvetstvie-klassnykh-chinov-i-zvaniy",
+      "name": "Соответствие классных чинов государственной гражданской службы, воинских и специальных званий в России",
+      "category": "law",
+      "record_count": 15,
+      "columns": [
+        "no",
+        "civil_service_class_rank",
+        "military_rank",
+        "special_rank",
+        "justice_class_rank",
+        "prosecutor_class_rank"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Классный_чин",
+      "updated": "2026-12",
+      "size": 13374,
+      "files": {
+        "csv": {
+          "name": "ru-sootvetstvie-klassnykh-chinov-i-zvaniy_RU.csv",
+          "size": 7598
+        },
+        "xlsx": {
+          "name": "ru-sootvetstvie-klassnykh-chinov-i-zvaniy_RU.xlsx",
+          "size": 7970
         }
       }
     },
