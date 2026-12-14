@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-11T02:26:19.578Z",
-  "total_datasets": 613,
-  "total_records": 230652,
+  "generated": "2026-12-14T02:38:43.905Z",
+  "total_datasets": 614,
+  "total_records": 230674,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -14714,6 +14714,33 @@
         "xlsx": {
           "name": "ru-chasovye-zony_RU.xlsx",
           "size": 7983
+        }
+      }
+    },
+    {
+      "id": "ru-daty-pravoslavnoy-i-katolicheskoy-paskhi-2012-2033",
+      "name": "Даты православной и католической Пасхи и Песаха (2012–2033)",
+      "category": "time",
+      "record_count": 22,
+      "columns": [
+        "year",
+        "spring_full_moon",
+        "astronomical_easter",
+        "catholic_easter",
+        "orthodox_easter",
+        "passover"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Пасхалия",
+      "updated": "2026-12",
+      "size": 8019,
+      "files": {
+        "csv": {
+          "name": "ru-daty-pravoslavnoy-i-katolicheskoy-paskhi-2012-2033_RU.csv",
+          "size": 2110
+        },
+        "xlsx": {
+          "name": "ru-daty-pravoslavnoy-i-katolicheskoy-paskhi-2012-2033_RU.xlsx",
+          "size": 7562
         }
       }
     },

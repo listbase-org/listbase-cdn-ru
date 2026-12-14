@@ -1,0 +1,232 @@
+{
+  "id": "ru-daty-pravoslavnoy-i-katolicheskoy-paskhi-2012-2033",
+  "name": "Даты православной и католической Пасхи и Песаха (2012–2033)",
+  "title": "Даты православной и католической Пасхи и Песаха (2012–2033)",
+  "description": "Даты весеннего полнолуния, астрономической Пасхи, католической и православной Пасхи, а также иудейского Песаха по годам (по григорианскому календарю). Данные из русской Википедии (статья «Пасхалия»).",
+  "category": "time",
+  "source": "https://ru.wikipedia.org/wiki/Пасхалия",
+  "source_url": "https://ru.wikipedia.org/wiki/Пасхалия",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "spring_full_moon",
+      "label": "Spring Full Moon",
+      "type": "string"
+    },
+    {
+      "key": "astronomical_easter",
+      "label": "Astronomical Easter",
+      "type": "string"
+    },
+    {
+      "key": "catholic_easter",
+      "label": "Catholic Easter",
+      "type": "string"
+    },
+    {
+      "key": "orthodox_easter",
+      "label": "Orthodox Easter",
+      "type": "string"
+    },
+    {
+      "key": "passover",
+      "label": "Passover",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2012,
+      "spring_full_moon": "6 апреля",
+      "astronomical_easter": "8 апреля",
+      "catholic_easter": "8 апреля",
+      "orthodox_easter": "15 апреля",
+      "passover": "7 апреля"
+    },
+    {
+      "year": 2013,
+      "spring_full_moon": "27 марта",
+      "astronomical_easter": "31 марта",
+      "catholic_easter": "31 марта",
+      "orthodox_easter": "5 мая",
+      "passover": "26 марта"
+    },
+    {
+      "year": 2014,
+      "spring_full_moon": "15 апреля",
+      "astronomical_easter": "20 апреля",
+      "catholic_easter": "20 апреля",
+      "orthodox_easter": "20 апреля",
+      "passover": "15 апреля"
+    },
+    {
+      "year": 2015,
+      "spring_full_moon": "4 апреля",
+      "astronomical_easter": "5 апреля",
+      "catholic_easter": "5 апреля",
+      "orthodox_easter": "12 апреля",
+      "passover": "4 апреля"
+    },
+    {
+      "year": 2016,
+      "spring_full_moon": "23 марта",
+      "astronomical_easter": "27 марта",
+      "catholic_easter": "27 марта",
+      "orthodox_easter": "1 мая",
+      "passover": "23 апреля"
+    },
+    {
+      "year": 2017,
+      "spring_full_moon": "11 апреля",
+      "astronomical_easter": "16 апреля",
+      "catholic_easter": "16 апреля",
+      "orthodox_easter": "16 апреля",
+      "passover": "11 апреля"
+    },
+    {
+      "year": 2018,
+      "spring_full_moon": "31 марта",
+      "astronomical_easter": "1 апреля",
+      "catholic_easter": "1 апреля",
+      "orthodox_easter": "8 апреля",
+      "passover": "31 марта"
+    },
+    {
+      "year": 2019,
+      "spring_full_moon": "21 марта",
+      "astronomical_easter": "24 марта",
+      "catholic_easter": "21 апреля",
+      "orthodox_easter": "28 апреля",
+      "passover": "20 апреля"
+    },
+    {
+      "year": 2020,
+      "spring_full_moon": "8 апреля",
+      "astronomical_easter": "12 апреля",
+      "catholic_easter": "12 апреля",
+      "orthodox_easter": "19 апреля",
+      "passover": "9 апреля"
+    },
+    {
+      "year": 2021,
+      "spring_full_moon": "28 марта",
+      "astronomical_easter": "4 апреля",
+      "catholic_easter": "4 апреля",
+      "orthodox_easter": "2 мая",
+      "passover": "28 марта"
+    },
+    {
+      "year": 2022,
+      "spring_full_moon": "16 апреля",
+      "astronomical_easter": "17 апреля",
+      "catholic_easter": "17 апреля",
+      "orthodox_easter": "24 апреля",
+      "passover": "16 апреля"
+    },
+    {
+      "year": 2023,
+      "spring_full_moon": "6 апреля",
+      "astronomical_easter": "9 апреля",
+      "catholic_easter": "9 апреля",
+      "orthodox_easter": "16 апреля",
+      "passover": "6 апреля"
+    },
+    {
+      "year": 2024,
+      "spring_full_moon": "25 марта",
+      "astronomical_easter": "31 марта",
+      "catholic_easter": "31 марта",
+      "orthodox_easter": "5 мая",
+      "passover": "23 апреля"
+    },
+    {
+      "year": 2025,
+      "spring_full_moon": "13 апреля",
+      "astronomical_easter": "20 апреля",
+      "catholic_easter": "20 апреля",
+      "orthodox_easter": "20 апреля",
+      "passover": "13 апреля"
+    },
+    {
+      "year": 2026,
+      "spring_full_moon": "2 апреля",
+      "astronomical_easter": "5 апреля",
+      "catholic_easter": "5 апреля",
+      "orthodox_easter": "12 апреля",
+      "passover": "2 апреля"
+    },
+    {
+      "year": 2027,
+      "spring_full_moon": "22 марта",
+      "astronomical_easter": "28 марта",
+      "catholic_easter": "28 марта",
+      "orthodox_easter": "2 мая",
+      "passover": "22 апреля"
+    },
+    {
+      "year": 2028,
+      "spring_full_moon": "9 апреля",
+      "astronomical_easter": "16 апреля",
+      "catholic_easter": "16 апреля",
+      "orthodox_easter": "16 апреля",
+      "passover": "11 апреля"
+    },
+    {
+      "year": 2029,
+      "spring_full_moon": "30 марта",
+      "astronomical_easter": "1 апреля",
+      "catholic_easter": "1 апреля",
+      "orthodox_easter": "8 апреля",
+      "passover": "31 марта"
+    },
+    {
+      "year": 2030,
+      "spring_full_moon": "18 апреля",
+      "astronomical_easter": "21 апреля",
+      "catholic_easter": "21 апреля",
+      "orthodox_easter": "28 апреля",
+      "passover": "18 апреля"
+    },
+    {
+      "year": 2031,
+      "spring_full_moon": "7 апреля",
+      "astronomical_easter": "13 апреля",
+      "catholic_easter": "13 апреля",
+      "orthodox_easter": "13 апреля",
+      "passover": "8 апреля"
+    },
+    {
+      "year": 2032,
+      "spring_full_moon": "27 марта",
+      "astronomical_easter": "28 марта",
+      "catholic_easter": "28 марта",
+      "orthodox_easter": "2 мая",
+      "passover": "27 марта"
+    },
+    {
+      "year": 2033,
+      "spring_full_moon": "14 апреля",
+      "astronomical_easter": "17 апреля",
+      "catholic_easter": "17 апреля",
+      "orthodox_easter": "24 апреля",
+      "passover": "14 апреля"
+    }
+  ],
+  "meta": {
+    "title": "Даты православной и католической Пасхи и Песаха (2012–2033) - Free Download",
+    "description": "Даты весеннего полнолуния, астрономической Пасхи, католической и православной Пасхи, а также иудейского Песаха по годам (по григорианскому календарю). Данные из русской Википедии (статья «Пасхалия»). Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Даты православной и католической Пасхи и Песаха (2012–2033) | ListBase",
+    "seo_description": "Download Даты православной и католической Пасхи и Песаха (2012–2033) — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Пасхалия"
+    ]
+  }
+}
