@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-14T02:38:56.009Z",
-  "total_datasets": 615,
-  "total_records": 230789,
+  "generated": "2026-12-15T02:19:22.573Z",
+  "total_datasets": 616,
+  "total_records": 230999,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -5653,6 +5653,30 @@
         "xlsx": {
           "name": "ru-spisok-gorodov-dalnih-i-blizhnih_RU.xlsx",
           "size": 21852
+        }
+      }
+    },
+    {
+      "id": "ru-srazheniya-na-territorii-rossii",
+      "name": "Сражения и военные операции на территории современной России",
+      "category": "history",
+      "record_count": 210,
+      "columns": [
+        "year",
+        "name",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/ (P31=Q178561, P17=Q159)",
+      "updated": "2026-12",
+      "size": 27570,
+      "files": {
+        "csv": {
+          "name": "ru-srazheniya-na-territorii-rossii_RU.csv",
+          "size": 12933
+        },
+        "xlsx": {
+          "name": "ru-srazheniya-na-territorii-rossii_RU.xlsx",
+          "size": 14361
         }
       }
     },
