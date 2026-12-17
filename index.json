@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-17T02:18:08.345Z",
-  "total_datasets": 618,
-  "total_records": 231262,
+  "generated": "2026-12-17T02:20:20.574Z",
+  "total_datasets": 619,
+  "total_records": 231296,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -1639,6 +1639,35 @@
         "xlsx": {
           "name": "ru-ryby-krasnoy-knigi-rossii_RU.xlsx",
           "size": 21923
+        }
+      }
+    },
+    {
+      "id": "ru-vybrosy-co2-po-istochnikam-po-godam",
+      "name": "Выбросы CO₂ в России по источникам по годам (1992–2025)",
+      "category": "environment",
+      "record_count": 34,
+      "columns": [
+        "year",
+        "total_mt",
+        "coal_mt",
+        "oil_mt",
+        "gas_mt",
+        "cement_mt",
+        "per_capita_t",
+        "share_of_world_pct"
+      ],
+      "source": "https://github.com/owid/co2-data",
+      "updated": "2026-12",
+      "size": 10315,
+      "files": {
+        "csv": {
+          "name": "ru-vybrosy-co2-po-istochnikam-po-godam_RU.csv",
+          "size": 2353
+        },
+        "xlsx": {
+          "name": "ru-vybrosy-co2-po-istochnikam-po-godam_RU.xlsx",
+          "size": 8610
         }
       }
     },

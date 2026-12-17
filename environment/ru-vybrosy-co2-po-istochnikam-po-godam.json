@@ -1,0 +1,406 @@
+{
+  "id": "ru-vybrosy-co2-po-istochnikam-po-godam",
+  "name": "Выбросы CO₂ в России по источникам по годам (1992–2025)",
+  "title": "Выбросы CO₂ в России по источникам по годам (1992–2025)",
+  "description": "Годовые выбросы углекислого газа (CO₂) в России от сжигания ископаемого топлива и промышленности, млн т: всего, от угля, нефти, газа и производства цемента; выбросы на душу населения (т) и доля в мировых выбросах (%). Данные Our World in Data (Global Carbon Project).",
+  "category": "environment",
+  "source": "https://github.com/owid/co2-data",
+  "source_url": "https://github.com/owid/co2-data",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "total_mt",
+      "label": "Total Mt",
+      "type": "number"
+    },
+    {
+      "key": "coal_mt",
+      "label": "Coal Mt",
+      "type": "number"
+    },
+    {
+      "key": "oil_mt",
+      "label": "Oil Mt",
+      "type": "number"
+    },
+    {
+      "key": "gas_mt",
+      "label": "Gas Mt",
+      "type": "number"
+    },
+    {
+      "key": "cement_mt",
+      "label": "Cement Mt",
+      "type": "number"
+    },
+    {
+      "key": "per_capita_t",
+      "label": "Per Capita T",
+      "type": "number"
+    },
+    {
+      "key": "share_of_world_pct",
+      "label": "Share Of World Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1992,
+      "total_mt": 1967.05,
+      "coal_mt": 524.64,
+      "oil_mt": 584.37,
+      "gas_mt": 771,
+      "cement_mt": 26.72,
+      "per_capita_t": 13.21,
+      "share_of_world_pct": 8.72
+    },
+    {
+      "year": 1993,
+      "total_mt": 1872.89,
+      "coal_mt": 511.98,
+      "oil_mt": 510.44,
+      "gas_mt": 781.09,
+      "cement_mt": 21.99,
+      "per_capita_t": 12.64,
+      "share_of_world_pct": 8.22
+    },
+    {
+      "year": 1994,
+      "total_mt": 1652.11,
+      "coal_mt": 457.18,
+      "oil_mt": 407.19,
+      "gas_mt": 732.68,
+      "cement_mt": 16.48,
+      "per_capita_t": 11.15,
+      "share_of_world_pct": 7.18
+    },
+    {
+      "year": 1995,
+      "total_mt": 1623.82,
+      "coal_mt": 481.86,
+      "oil_mt": 386.81,
+      "gas_mt": 699.08,
+      "cement_mt": 16.65,
+      "per_capita_t": 10.95,
+      "share_of_world_pct": 6.89
+    },
+    {
+      "year": 1996,
+      "total_mt": 1590.86,
+      "coal_mt": 479.72,
+      "oil_mt": 361.07,
+      "gas_mt": 700.02,
+      "cement_mt": 12.72,
+      "per_capita_t": 10.74,
+      "share_of_world_pct": 6.55
+    },
+    {
+      "year": 1997,
+      "total_mt": 1485.65,
+      "coal_mt": 414.23,
+      "oil_mt": 352.26,
+      "gas_mt": 669.39,
+      "cement_mt": 12.27,
+      "per_capita_t": 10.05,
+      "share_of_world_pct": 6.08
+    },
+    {
+      "year": 1998,
+      "total_mt": 1469.19,
+      "coal_mt": 402.82,
+      "oil_mt": 345.21,
+      "gas_mt": 673.73,
+      "cement_mt": 11.92,
+      "per_capita_t": 9.95,
+      "share_of_world_pct": 6.03
+    },
+    {
+      "year": 1999,
+      "total_mt": 1497.61,
+      "coal_mt": 409.1,
+      "oil_mt": 350.03,
+      "gas_mt": 686.96,
+      "cement_mt": 13.17,
+      "per_capita_t": 10.17,
+      "share_of_world_pct": 6.03
+    },
+    {
+      "year": 2000,
+      "total_mt": 1484.86,
+      "coal_mt": 430.87,
+      "oil_mt": 317.46,
+      "gas_mt": 681.81,
+      "cement_mt": 15.11,
+      "per_capita_t": 10.12,
+      "share_of_world_pct": 5.82
+    },
+    {
+      "year": 2001,
+      "total_mt": 1521.17,
+      "coal_mt": 448.92,
+      "oil_mt": 323.55,
+      "gas_mt": 693.34,
+      "cement_mt": 15.86,
+      "per_capita_t": 10.41,
+      "share_of_world_pct": 5.92
+    },
+    {
+      "year": 2002,
+      "total_mt": 1511.23,
+      "coal_mt": 426.6,
+      "oil_mt": 314.89,
+      "gas_mt": 702.8,
+      "cement_mt": 17.12,
+      "per_capita_t": 10.36,
+      "share_of_world_pct": 5.76
+    },
+    {
+      "year": 2003,
+      "total_mt": 1542.28,
+      "coal_mt": 429.19,
+      "oil_mt": 308.89,
+      "gas_mt": 735.43,
+      "cement_mt": 18.67,
+      "per_capita_t": 10.58,
+      "share_of_world_pct": 5.58
+    },
+    {
+      "year": 2004,
+      "total_mt": 1547.83,
+      "coal_mt": 417.82,
+      "oil_mt": 309.33,
+      "gas_mt": 743.99,
+      "cement_mt": 20.92,
+      "per_capita_t": 10.66,
+      "share_of_world_pct": 5.41
+    },
+    {
+      "year": 2005,
+      "total_mt": 1566.38,
+      "coal_mt": 418.99,
+      "oil_mt": 320.24,
+      "gas_mt": 746.87,
+      "cement_mt": 22.26,
+      "per_capita_t": 10.83,
+      "share_of_world_pct": 5.29
+    },
+    {
+      "year": 2006,
+      "total_mt": 1625.41,
+      "coal_mt": 438.21,
+      "oil_mt": 335.25,
+      "gas_mt": 767.41,
+      "cement_mt": 24.54,
+      "per_capita_t": 11.28,
+      "share_of_world_pct": 5.32
+    },
+    {
+      "year": 2007,
+      "total_mt": 1626.82,
+      "coal_mt": 423.82,
+      "oil_mt": 326.18,
+      "gas_mt": 780.05,
+      "cement_mt": 27.64,
+      "per_capita_t": 11.31,
+      "share_of_world_pct": 5.16
+    },
+    {
+      "year": 2008,
+      "total_mt": 1654.73,
+      "coal_mt": 451.72,
+      "oil_mt": 343.64,
+      "gas_mt": 780.79,
+      "cement_mt": 23.63,
+      "per_capita_t": 11.51,
+      "share_of_world_pct": 5.16
+    },
+    {
+      "year": 2009,
+      "total_mt": 1547.47,
+      "coal_mt": 419.26,
+      "oil_mt": 322.55,
+      "gas_mt": 733.65,
+      "cement_mt": 19.75,
+      "per_capita_t": 10.76,
+      "share_of_world_pct": 4.91
+    },
+    {
+      "year": 2010,
+      "total_mt": 1634.1,
+      "coal_mt": 418.48,
+      "oil_mt": 333.18,
+      "gas_mt": 795.33,
+      "cement_mt": 22.72,
+      "per_capita_t": 11.35,
+      "share_of_world_pct": 4.9
+    },
+    {
+      "year": 2011,
+      "total_mt": 1686.77,
+      "coal_mt": 429.53,
+      "oil_mt": 345.05,
+      "gas_mt": 818.41,
+      "cement_mt": 25.13,
+      "per_capita_t": 11.71,
+      "share_of_world_pct": 4.89
+    },
+    {
+      "year": 2012,
+      "total_mt": 1701.99,
+      "coal_mt": 444.63,
+      "oil_mt": 352.41,
+      "gas_mt": 807.79,
+      "cement_mt": 26.33,
+      "per_capita_t": 11.8,
+      "share_of_world_pct": 4.87
+    },
+    {
+      "year": 2013,
+      "total_mt": 1639.42,
+      "coal_mt": 407.28,
+      "oil_mt": 354.86,
+      "gas_mt": 782.83,
+      "cement_mt": 27.28,
+      "per_capita_t": 11.34,
+      "share_of_world_pct": 4.65
+    },
+    {
+      "year": 2014,
+      "total_mt": 1639.27,
+      "coal_mt": 396.57,
+      "oil_mt": 383.69,
+      "gas_mt": 775.39,
+      "cement_mt": 26.45,
+      "per_capita_t": 11.31,
+      "share_of_world_pct": 4.61
+    },
+    {
+      "year": 2015,
+      "total_mt": 1637.84,
+      "coal_mt": 417.03,
+      "oil_mt": 406.4,
+      "gas_mt": 739.35,
+      "cement_mt": 23.17,
+      "per_capita_t": 11.27,
+      "share_of_world_pct": 4.62
+    },
+    {
+      "year": 2016,
+      "total_mt": 1631.73,
+      "coal_mt": 404.82,
+      "oil_mt": 400.5,
+      "gas_mt": 752,
+      "cement_mt": 20.43,
+      "per_capita_t": 11.19,
+      "share_of_world_pct": 4.6
+    },
+    {
+      "year": 2017,
+      "total_mt": 1663.24,
+      "coal_mt": 388.16,
+      "oil_mt": 414.62,
+      "gas_mt": 779.62,
+      "cement_mt": 20.51,
+      "per_capita_t": 11.38,
+      "share_of_world_pct": 4.61
+    },
+    {
+      "year": 2018,
+      "total_mt": 1710.71,
+      "coal_mt": 399.64,
+      "oil_mt": 392.62,
+      "gas_mt": 828.76,
+      "cement_mt": 20.09,
+      "per_capita_t": 11.68,
+      "share_of_world_pct": 4.64
+    },
+    {
+      "year": 2019,
+      "total_mt": 1705.45,
+      "coal_mt": 395.75,
+      "oil_mt": 400.01,
+      "gas_mt": 807.01,
+      "cement_mt": 20.31,
+      "per_capita_t": 11.64,
+      "share_of_world_pct": 4.6
+    },
+    {
+      "year": 2020,
+      "total_mt": 1633.31,
+      "coal_mt": 368.08,
+      "oil_mt": 381.97,
+      "gas_mt": 784.23,
+      "cement_mt": 20.58,
+      "per_capita_t": 11.16,
+      "share_of_world_pct": 4.65
+    },
+    {
+      "year": 2021,
+      "total_mt": 1676.02,
+      "coal_mt": 375.48,
+      "oil_mt": 375.4,
+      "gas_mt": 822.67,
+      "cement_mt": 22.16,
+      "per_capita_t": 11.49,
+      "share_of_world_pct": 4.54
+    },
+    {
+      "year": 2022,
+      "total_mt": 1676.35,
+      "coal_mt": 369.57,
+      "oil_mt": 391.4,
+      "gas_mt": 811.13,
+      "cement_mt": 22.6,
+      "per_capita_t": 11.51,
+      "share_of_world_pct": 4.47
+    },
+    {
+      "year": 2023,
+      "total_mt": 1734.41,
+      "coal_mt": 382.39,
+      "oil_mt": 427.2,
+      "gas_mt": 815.13,
+      "cement_mt": 24.32,
+      "per_capita_t": 11.93,
+      "share_of_world_pct": 4.55
+    },
+    {
+      "year": 2024,
+      "total_mt": 1788.47,
+      "coal_mt": 380.47,
+      "oil_mt": 469.69,
+      "gas_mt": 821.08,
+      "cement_mt": 26.47,
+      "per_capita_t": 12.35,
+      "share_of_world_pct": 4.63
+    },
+    {
+      "year": 2025,
+      "total_mt": 1766.67,
+      "coal_mt": 361.08,
+      "oil_mt": 469.05,
+      "gas_mt": 821.87,
+      "cement_mt": 23.91,
+      "per_capita_t": 12.27,
+      "share_of_world_pct": 4.53
+    }
+  ],
+  "meta": {
+    "title": "Выбросы CO₂ в России по источникам по годам (1992–2025) - Free Download",
+    "description": "Годовые выбросы углекислого газа (CO₂) в России от сжигания ископаемого топлива и промышленности, млн т: всего, от угля, нефти, газа и производства цемента; выбросы на душу населения (т) и доля в мировых выбросах (%). Данные Our World in Data (Global Carbon Project). Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Выбросы CO₂ в России по источникам по годам (1992–2025) | ListBase",
+    "seo_description": "Download Выбросы CO₂ в России по источникам по годам (1992–2025) — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://github.com/owid/co2-data"
+    ]
+  }
+}
