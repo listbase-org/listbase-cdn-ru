@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-16T02:26:55.455Z",
-  "total_datasets": 617,
-  "total_records": 231236,
+  "generated": "2026-12-17T02:18:08.345Z",
+  "total_datasets": 618,
+  "total_records": 231262,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -1549,6 +1549,39 @@
         "xlsx": {
           "name": "ru-gidroelektrostantsii_RU.xlsx",
           "size": 18230
+        }
+      }
+    },
+    {
+      "id": "ru-proizvodstvo-elektroenergii-po-istochnikam-po-godam",
+      "name": "Производство электроэнергии в России по источникам по годам (2000–2025)",
+      "category": "environment",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "total_generation_twh",
+        "coal_twh",
+        "gas_twh",
+        "oil_twh",
+        "nuclear_twh",
+        "hydro_twh",
+        "wind_twh",
+        "solar_twh",
+        "biofuel_twh",
+        "renewables_share_pct",
+        "per_capita_kwh"
+      ],
+      "source": "https://github.com/owid/energy-data",
+      "updated": "2026-12",
+      "size": 12419,
+      "files": {
+        "csv": {
+          "name": "ru-proizvodstvo-elektroenergii-po-istochnikam-po-godam_RU.csv",
+          "size": 2672
+        },
+        "xlsx": {
+          "name": "ru-proizvodstvo-elektroenergii-po-istochnikam-po-godam_RU.xlsx",
+          "size": 8833
         }
       }
     },
