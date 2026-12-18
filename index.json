@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-18T02:17:52.855Z",
-  "total_datasets": 620,
-  "total_records": 231342,
+  "generated": "2026-12-18T02:18:04.588Z",
+  "total_datasets": 621,
+  "total_records": 231375,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "environment",
@@ -1216,6 +1216,33 @@
         "xlsx": {
           "name": "ru-lidery-sovetskogo-kinoprokata_RU.xlsx",
           "size": 9352
+        }
+      }
+    },
+    {
+      "id": "ru-mmkf-pobediteli",
+      "name": "Победители Московского международного кинофестиваля (Золотой Святой Георгий)",
+      "category": "entertainment",
+      "record_count": 33,
+      "columns": [
+        "year",
+        "edition",
+        "film",
+        "original_title",
+        "director",
+        "country"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10103,
+      "files": {
+        "csv": {
+          "name": "ru-mmkf-pobediteli_RU.csv",
+          "size": 3786
+        },
+        "xlsx": {
+          "name": "ru-mmkf-pobediteli_RU.xlsx",
+          "size": 9379
         }
       }
     },

@@ -1,0 +1,320 @@
+{
+  "id": "ru-mmkf-pobediteli",
+  "name": "Победители Московского международного кинофестиваля (Золотой Святой Георгий)",
+  "title": "Победители Московского международного кинофестиваля (Золотой Святой Георгий)",
+  "description": "Список фильмов-обладателей главного приза «Золотой Святой Георгий» Московского международного кинофестиваля с указанием режиссёра и страны.",
+  "category": "entertainment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "string"
+    },
+    {
+      "key": "film",
+      "label": "Film",
+      "type": "string"
+    },
+    {
+      "key": "original_title",
+      "label": "Original Title",
+      "type": "string"
+    },
+    {
+      "key": "director",
+      "label": "Director",
+      "type": "string"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2026,
+      "edition": "XLVIII",
+      "film": "Страсть",
+      "original_title": "Desire",
+      "director": "Фазил Разак",
+      "country": "Индия"
+    },
+    {
+      "year": 2025,
+      "edition": "XLVII",
+      "film": "Элизиум",
+      "original_title": "The Elysian Field",
+      "director": "Прадип Курба",
+      "country": "Индия"
+    },
+    {
+      "year": 2024,
+      "edition": "XLVI",
+      "film": "Стыд",
+      "original_title": "Vergüenza",
+      "director": "Мигель Сальгадо",
+      "country": "Мексика"
+    },
+    {
+      "year": 2023,
+      "edition": "XLV",
+      "film": "Три брата",
+      "original_title": "Tres hermanos",
+      "director": "Франсиско Хоакин Папарелья",
+      "country": "Чили"
+    },
+    {
+      "year": 2022,
+      "edition": "XLIV",
+      "film": "Без предварительной договорённости",
+      "original_title": "بدون قرار قبلی",
+      "director": "Бехруз Шоайби",
+      "country": "Иран"
+    },
+    {
+      "year": 2021,
+      "edition": "XLIII",
+      "film": "#засранка",
+      "original_title": "#dogpoopgirl",
+      "director": "Андрей Хуцуляк",
+      "country": "Румыния"
+    },
+    {
+      "year": 2020,
+      "edition": "XLII",
+      "film": "Блокадный дневник",
+      "original_title": "",
+      "director": "Андрей Зайцев",
+      "country": "Россия"
+    },
+    {
+      "year": 2019,
+      "edition": "XLI",
+      "film": "Тренинг личностного роста",
+      "original_title": "",
+      "director": "Фархат Шарипов",
+      "country": "Казахстан"
+    },
+    {
+      "year": 2018,
+      "edition": "XL",
+      "film": "Царь-птица",
+      "original_title": "Тойон кыыл",
+      "director": "Эдуард Новиков",
+      "country": "Россия"
+    },
+    {
+      "year": 2017,
+      "edition": "XXXIX",
+      "film": "Хохлатый ибис",
+      "original_title": "Yuan shang",
+      "director": "Лян Цяо",
+      "country": "Китай"
+    },
+    {
+      "year": 2016,
+      "edition": "XXXVIII",
+      "film": "Дочь",
+      "original_title": "دختر",
+      "director": "Реза Миркарими",
+      "country": "Иран"
+    },
+    {
+      "year": 2015,
+      "edition": "XXXVII",
+      "film": "Лузеры",
+      "original_title": "Каръци",
+      "director": "Ивайло Христов",
+      "country": "Болгария"
+    },
+    {
+      "year": 2014,
+      "edition": "XXXVI",
+      "film": "Мой мужчина",
+      "original_title": "私の男",
+      "director": "Кадзуёси Кумакири",
+      "country": "Япония"
+    },
+    {
+      "year": 2013,
+      "edition": "XXXV",
+      "film": "Частица",
+      "original_title": "Zerre",
+      "director": "Эрдем Тепегёз",
+      "country": "Турция"
+    },
+    {
+      "year": 2012,
+      "edition": "XXXIV",
+      "film": "Отбросы",
+      "original_title": "Junkhearts",
+      "director": "Тиндж Кришнан",
+      "country": "Великобритания"
+    },
+    {
+      "year": 2011,
+      "edition": "XXXIII",
+      "film": "Волны",
+      "original_title": "Las Olas",
+      "director": "Альберто Мораис",
+      "country": "Испания"
+    },
+    {
+      "year": 2010,
+      "edition": "XXXII",
+      "film": "Брат",
+      "original_title": "Hermano",
+      "director": "Марсель Раскин",
+      "country": "Венесуэла"
+    },
+    {
+      "year": 2009,
+      "edition": "XXXI",
+      "film": "Петя по дороге в Царствие Небесное",
+      "original_title": "Петя по дороге в Царствие Небесное",
+      "director": "Николай Досталь",
+      "country": "Россия"
+    },
+    {
+      "year": 2008,
+      "edition": "XXX",
+      "film": "Проще простого",
+      "original_title": "Be hamin sadegi",
+      "director": "Реза Миркарими",
+      "country": "Иран"
+    },
+    {
+      "year": 2007,
+      "edition": "XXIX",
+      "film": "Путешествие с домашними животными",
+      "original_title": "Путешествие с домашними животными",
+      "director": "Вера Сторожева",
+      "country": "Россия"
+    },
+    {
+      "year": 2006,
+      "edition": "XXVIII",
+      "film": "О Саре",
+      "original_title": "Om Sara",
+      "director": "Отман Карим",
+      "country": "Швеция"
+    },
+    {
+      "year": 2005,
+      "edition": "XXVII",
+      "film": "Космос как предчувствие",
+      "original_title": "Космос как предчувствие",
+      "director": "Алексей Учитель",
+      "country": "Россия"
+    },
+    {
+      "year": 2004,
+      "edition": "XXVI",
+      "film": "Свои",
+      "original_title": "Свои",
+      "director": "Дмитрий Месхиев",
+      "country": "Россия"
+    },
+    {
+      "year": 2003,
+      "edition": "XXV",
+      "film": "Божественный огонь",
+      "original_title": "La luz prodigiosa",
+      "director": "Мигель Эрмосо",
+      "country": "Италия Испания"
+    },
+    {
+      "year": 2002,
+      "edition": "XXIV",
+      "film": "Воскресение",
+      "original_title": "Resurrezione",
+      "director": "Паоло и Витторио Тавиани",
+      "country": "Италия Франция"
+    },
+    {
+      "year": 2001,
+      "edition": "XXIII",
+      "film": "Фанатик",
+      "original_title": "The Believer",
+      "director": "Генри Бин",
+      "country": "США"
+    },
+    {
+      "year": 2000,
+      "edition": "XXII",
+      "film": "Жизнь как смертельная болезнь, передающаяся половым путём",
+      "original_title": "Życie jako śmiertelna choroba przenoszona drogą płciową",
+      "director": "Кшиштоф Занусси",
+      "country": "Польша Франция"
+    },
+    {
+      "year": 1999,
+      "edition": "XXI",
+      "film": "Жажда жизни",
+      "original_title": "Ikitai",
+      "director": "Канэто Синдо",
+      "country": "Япония"
+    },
+    {
+      "year": 1997,
+      "edition": "XX",
+      "film": "Комната Марвина",
+      "original_title": "Marvin’s room",
+      "director": "Джерри Зэкс",
+      "country": "США"
+    },
+    {
+      "year": 1995,
+      "edition": "XIX",
+      "film": "не присуждён",
+      "original_title": "",
+      "director": "",
+      "country": ""
+    },
+    {
+      "year": 1993,
+      "edition": "XVIII",
+      "film": "Я — Иван, ты — Абрам",
+      "original_title": "Moi Ivan, toi Abraham",
+      "director": "Иоланда Зоберман",
+      "country": "Франция Беларусь"
+    },
+    {
+      "year": 1991,
+      "edition": "XVII",
+      "film": "Пегий пёс, бегущий краем моря",
+      "original_title": "Пегий пес, бегущий краем моря",
+      "director": "Карен Геворкян",
+      "country": "СССР Германия"
+    },
+    {
+      "year": 1989,
+      "edition": "XVI",
+      "film": "Похитители мыла",
+      "original_title": "Ladri di saponette",
+      "director": "Маурицио Никетти",
+      "country": "Италия"
+    }
+  ],
+  "meta": {
+    "title": "Победители Московского международного кинофестиваля (Золотой Святой Георгий) - Free Download",
+    "description": "Список фильмов-обладателей главного приза «Золотой Святой Георгий» Московского международного кинофестиваля с указанием режиссёра и страны. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Победители Московского международного кинофестиваля (Золотой Святой Георгий) | ListBase",
+    "seo_description": "Download Победители Московского международного кинофестиваля (Золотой Святой Георгий) — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
