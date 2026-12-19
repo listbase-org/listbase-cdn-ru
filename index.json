@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-18T02:18:04.588Z",
-  "total_datasets": 621,
-  "total_records": 231375,
+  "generated": "2026-12-19T02:18:36.001Z",
+  "total_datasets": 622,
+  "total_records": 231571,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "transport",
@@ -15204,6 +15204,32 @@
         "xlsx": {
           "name": "ru-muzei-moskvy_RU.xlsx",
           "size": 37344
+        }
+      }
+    },
+    {
+      "id": "ru-muzei-sankt-peterburga",
+      "name": "Музеи Санкт-Петербурга",
+      "category": "tourism",
+      "record_count": 196,
+      "columns": [
+        "group",
+        "name",
+        "address",
+        "opened",
+        "description"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 103299,
+      "files": {
+        "csv": {
+          "name": "ru-muzei-sankt-peterburga_RU.csv",
+          "size": 81957
+        },
+        "xlsx": {
+          "name": "ru-muzei-sankt-peterburga_RU.xlsx",
+          "size": 29129
         }
       }
     },
