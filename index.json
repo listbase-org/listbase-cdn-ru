@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-19T02:18:36.001Z",
-  "total_datasets": 622,
-  "total_records": 231571,
+  "generated": "2026-12-19T02:18:45.432Z",
+  "total_datasets": 623,
+  "total_records": 231642,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 8
+      "dataset_count": 9
     }
   ],
   "datasets": [
@@ -18993,6 +18993,39 @@
         "xlsx": {
           "name": "ru-razmery-obuvi-gost_RU.xlsx",
           "size": 8119
+        }
+      }
+    },
+    {
+      "id": "ru-razmery-odezhdy-sootvetstvie",
+      "name": "Размеры одежды: соответствие российских и зарубежных размеров",
+      "category": "units",
+      "record_count": 71,
+      "columns": [
+        "garment",
+        "russia",
+        "germany",
+        "france_italy",
+        "uk",
+        "usa",
+        "europe",
+        "mexico",
+        "italy",
+        "czechia_slovakia",
+        "france",
+        "belarus"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 24465,
+      "files": {
+        "csv": {
+          "name": "ru-razmery-odezhdy-sootvetstvie_RU.csv",
+          "size": 5655
+        },
+        "xlsx": {
+          "name": "ru-razmery-odezhdy-sootvetstvie_RU.xlsx",
+          "size": 10283
         }
       }
     },
