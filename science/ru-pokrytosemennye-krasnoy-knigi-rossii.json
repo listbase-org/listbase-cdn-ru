@@ -1,0 +1,4846 @@
+{
+  "id": "ru-pokrytosemennye-krasnoy-knigi-rossii",
+  "name": "Покрытосеменные растения Красной книги России",
+  "title": "Покрытосеменные растения Красной книги России",
+  "description": "Покрытосеменные растения, занесённые в Красную книгу России: семейство, русское и латинское название, статус редкости, статус по шкале МСОП и приоритет охраны.",
+  "category": "science",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 478,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "family",
+      "label": "Family",
+      "type": "string"
+    },
+    {
+      "key": "russian_name",
+      "label": "Russian Name",
+      "type": "string"
+    },
+    {
+      "key": "latin_name",
+      "label": "Latin Name",
+      "type": "string"
+    },
+    {
+      "key": "rarity_status",
+      "label": "Rarity Status",
+      "type": "number"
+    },
+    {
+      "key": "rarity_status_2008",
+      "label": "Rarity Status 2008",
+      "type": "string"
+    },
+    {
+      "key": "iucn_status",
+      "label": "Iucn Status",
+      "type": "string"
+    },
+    {
+      "key": "conservation_priority",
+      "label": "Conservation Priority",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": 1,
+      "family": "Семейство Alangiaceae — Алангиевые",
+      "russian_name": "Алангиум платанолистный",
+      "latin_name": "Alangium platanifolium",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 2,
+      "family": "Семейство Alismataceae — Частуховые",
+      "russian_name": "Частуха Валенберга",
+      "latin_name": "Alisma wahlenbergii",
+      "rarity_status": "2",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2b(iii, iv, v)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 3,
+      "family": "Семейство Alismataceae — Частуховые",
+      "russian_name": "Кальдезия белозоролистная",
+      "latin_name": "Caldesia parnassifolia",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 4,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Лук красивенький",
+      "latin_name": "Allium bellulum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 5,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Лук Декандоля",
+      "latin_name": "Allium candolleanum",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР B2ab(ii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 6,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Лук черкесский",
+      "latin_name": "Allium circassicum",
+      "rarity_status": "2",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 7,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Лук крупный",
+      "latin_name": "Allium grande",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 8,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Лук нериноцветный",
+      "latin_name": "Allium neriniflorum [ Caloscordum neriniflorum ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 9,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Лук низкий",
+      "latin_name": "Allium pumilum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 10,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Лук регелевский",
+      "latin_name": "Allium regelianum",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 11,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Лук трёхфутовый [Нектароскордум трёхфутовый]",
+      "latin_name": "Allium tripedale [ Nectaroscordum tripedale ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(iii, iv)",
+      "conservation_priority": "I"
+    },
+    {
+      "number": 12,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Подснежник альпийский [Подснежник кавказский]",
+      "latin_name": "Galanthus alpinus [ Galanthus caucasicus ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У В1аb(ii, iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 13,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Подснежник узколистный",
+      "latin_name": "Galanthus angustifolius",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 14,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Подснежник Борткевича",
+      "latin_name": "Galanthus bortkewitschianus",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 15,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Подснежник лагодехский",
+      "latin_name": "Galanthus lagodechianus [ Galanthus cabardensis ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к C2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 16,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Подснежник широколистный",
+      "latin_name": "Galanthus platyphyllus [ Galanthus panjutinii ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "И B1ab(i, iii)+2аb(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 17,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Подснежник складчатый",
+      "latin_name": "Galanthus plicatus",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 18,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Подснежник ризенский",
+      "latin_name": "Galanthus rizehensis",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B2b(i, ii, iii, iv)c(iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 19,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Подснежник Воронова",
+      "latin_name": "Galanthus woronowii",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 20,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Белоцветник летний",
+      "latin_name": "Leucojum aestivum",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У В1аb(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 21,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Панкраций морской",
+      "latin_name": "Pancratium maritimum",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР A2a(i, ii), D",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 22,
+      "family": "Семейство Amaryllidaceae — Амариллисовые",
+      "russian_name": "Штернбергия безвременникоцветковая",
+      "latin_name": "Sternbergia colchiciflora",
+      "rarity_status": "2",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 23,
+      "family": "Семейство Anacardiaceae — Сумаховые",
+      "russian_name": "Фисташка атлантическая [Фисташка туполистная]",
+      "latin_name": "Pistacia atlantica [ Pistacia mutica ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 24,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Сныть широколистная",
+      "latin_name": "Aegopodium latifolium",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 25,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Арафё ароматное",
+      "latin_name": "Arafoe aromatica [ Ligusticum arafoe ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A3bcd, B2ab(i, ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 26,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Володушка Мартьянова",
+      "latin_name": "Bupleurum martjanovii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 27,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Володушка Ришави",
+      "latin_name": "Bupleurum rischawii",
+      "rarity_status": "1",
+      "rarity_status_2008": "3",
+      "iucn_status": "КР В2ab(v)c(iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 28,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Цервария снытевидная [Оленник снытевидный]",
+      "latin_name": "Cervaria aegopodioides",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У В2аb(iii), D2",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 29,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Гирчовник Смита",
+      "latin_name": "Conioselinum smithii [ Conioselinum jeholense , Ligusticum jeholense ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 30,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Критмум морской",
+      "latin_name": "Crithmum maritimum",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 31,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Пушистоспайник длиннолистный",
+      "latin_name": "Eriosynaphe longifolia",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И A3сd, C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 32,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Синеголовник морской",
+      "latin_name": "Eryngium maritimum",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У В2аb(iii), C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 33,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Галосциаструм чернотилингиевый",
+      "latin_name": "Halosciastrum melanotilingia",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B1ab(i, ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 34,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Ферула известняковая",
+      "latin_name": "Ferula calcarea",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР B1ab(iii)+2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 35,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Ферула черноморская",
+      "latin_name": "Ferula euxina",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У А4с, В2аc(i)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 36,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Гладыш Стевена",
+      "latin_name": "Laserpitium stevenii",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "И B2ab(ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 37,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Магадания ольская",
+      "latin_name": "Magadania olaensis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У В2аc(i), C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 38,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Манденовия Комарова",
+      "latin_name": "Mandenovia komarovii",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B1ab(ii), C2a(i)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 39,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Прангос трёхраздельный",
+      "latin_name": "Prangos trifida",
+      "rarity_status": "2",
+      "rarity_status_2008": "0",
+      "iucn_status": "И С2a(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 40,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Скалолюбка Таширо",
+      "latin_name": "Rupiphila tachiroei",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 41,
+      "family": "Семейство Apiaceae ( Umbelliferae ) — Зонтичные",
+      "russian_name": "Тамамшаночка красноватая",
+      "latin_name": "Tamamschjanella rubella",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 42,
+      "family": "Семейство Aquifoliaceae — Падубовые",
+      "russian_name": "Падуб гирканский",
+      "latin_name": "Ilex hyrcana",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР B2ab(ii, iii), C1",
+      "conservation_priority": "I"
+    },
+    {
+      "number": 43,
+      "family": "Семейство Aquifoliaceae — Падубовые",
+      "russian_name": "Падуб Сугероку",
+      "latin_name": "Ilex sugerokii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 44,
+      "family": "Семейство Araliaceae — Аралиевые",
+      "russian_name": "Аралия сердцевидная",
+      "latin_name": "Aralia cordata",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "БУ близок к А4с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 45,
+      "family": "Семейство Araliaceae — Аралиевые",
+      "russian_name": "Плющ Пастухова",
+      "latin_name": "Hedera pastuchovii",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 46,
+      "family": "Семейство Araliaceae — Аралиевые",
+      "russian_name": "Калопанакс семилопастный , Диморфант",
+      "latin_name": "Kalopanax septemlobus",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A3c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 47,
+      "family": "Семейство Araliaceae — Аралиевые",
+      "russian_name": "Заманиха высокая",
+      "latin_name": "Oplopanax elatus [ Echinopanax elatus ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(i)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 48,
+      "family": "Семейство Araliaceae — Аралиевые",
+      "russian_name": "Женьшень настоящий",
+      "latin_name": "Panax ginseng",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР A4c",
+      "conservation_priority": "I"
+    },
+    {
+      "number": 49,
+      "family": "Семейство Araceae — Ароидные",
+      "russian_name": "Связноплодник Егорова",
+      "latin_name": "Symplocarpus egorovii",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР В1ab(i)+2ab(ii), C2a(i)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 50,
+      "family": "Семейство Aristolochiaceae — Кирказоновые",
+      "russian_name": "Кирказон маньчжурский",
+      "latin_name": "Aristolochia manshuriensis",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР A4c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 51,
+      "family": "Семейство Asparagaceae — Спаржевые",
+      "russian_name": "Спаржа коротколистная",
+      "latin_name": "Asparagus brachyphyllus",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2аb(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 52,
+      "family": "Семейство Asparagaceae — Спаржевые",
+      "russian_name": "Барнардия японская [Пролеска пролесковидная]",
+      "latin_name": "Barnardia japonica [ Scilla scilloides ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "0",
+      "iucn_status": "КР C2a(ii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 53,
+      "family": "Семейство Asparagaceae — Спаржевые",
+      "russian_name": "Бельвалия великолепная [Бельвалия сарматская]",
+      "latin_name": "Bellevalia speciosa [ Bellevalia sarmatica ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У А4с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 54,
+      "family": "Семейство Asparagaceae — Спаржевые",
+      "russian_name": "Леопольдия тонкоцветковая",
+      "latin_name": "Leopoldia tenuiflora [ Muscari tenuiflorum ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B2ab(iii, v)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 55,
+      "family": "Семейство Asparagaceae — Спаржевые",
+      "russian_name": "Мускари голубой [Ложномускари голубой]",
+      "latin_name": "Muscari coeruleum [ Pseudomuscari coeruleum ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У A3cd",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 56,
+      "family": "Семейство Asparagaceae — Спаржевые",
+      "russian_name": "Мускари длинноцветковый",
+      "latin_name": "Muscari dolichanthum",
+      "rarity_status": "1",
+      "rarity_status_2008": "2",
+      "iucn_status": "КР B2ab(iii, iv))",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 57,
+      "family": "Семейство Asparagaceae — Спаржевые",
+      "russian_name": "Иглица колхидская",
+      "latin_name": "Ruscus colchicus",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2b(ii, iii, iv)с(iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 58,
+      "family": "Семейство Asphodelaceae — Асфоделиновые",
+      "russian_name": "Асфоделина крымская",
+      "latin_name": "Asphodeline taurica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к A4c",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 59,
+      "family": "Семейство Asphodelaceae — Асфоделиновые",
+      "russian_name": "Асфоделина тонкая",
+      "latin_name": "Asphodeline tenuior",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У C2а(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 60,
+      "family": "Семейство Asphodelaceae — Асфоделиновые",
+      "russian_name": "Эремурус замечательный",
+      "latin_name": "Eremurus spectabilis",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 61,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Пупавка Корнух-Троцкого",
+      "latin_name": "Anthemis trotzkiana",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A4c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 62,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Арника альпийская",
+      "latin_name": "Arnica alpina [ Arnica fennoscandica ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И C2a(i)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 63,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Полынь беловойлочная",
+      "latin_name": "Artemisia hololeuca",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У В2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 64,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Полынь сенявинская",
+      "latin_name": "Artemisia senjavinensis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 65,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Брахантемум Баранова",
+      "latin_name": "Brachanthemum baranovii",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР A2с",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 66,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Канкриния Красноборова",
+      "latin_name": "Cancrinia krasnoborovii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 67,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Мелколепестник сложный",
+      "latin_name": "Erigeron compositus",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 68,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Наголоватка меловая",
+      "latin_name": "Jurinea cretacea",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 69,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Наголоватка мугоджарская",
+      "latin_name": "Jurinea mugodsharica",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B1ab(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 70,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Кемуляриелла абхазская",
+      "latin_name": "Kemulariella abchasica",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР D",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 71,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Ножкосемянник косматообёртковый",
+      "latin_name": "Podospermum lachnostegium",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 72,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Соссюрея скребницелистная [Горькуша скребницелистная]",
+      "latin_name": "Saussureа ceterachifolia [ Saussurea runcinata auct. ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D1",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 73,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Соссюрея Красноборова [Горькуша Красноборова]",
+      "latin_name": "Saussurea krasnoborovii [ Saussurea dorogostaiskii auct. ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 74,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Соссюрея Ядринцева [Горькуша Ядринцева]",
+      "latin_name": "Saussurea jadrincevii",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B1ab(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 75,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Соссюрея советская [Горькуша советская]",
+      "latin_name": "Saussurea sovietica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 76,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Серпуха донская",
+      "latin_name": "Serratula tanaitica [ Klasea radiata subsp. tanaitica ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР A3c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 77,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Большеголовник сафлоровидный [Маралий корень сафлоровидный]",
+      "latin_name": "Stemmacantha carthamoides [ Rhaponticum carthamoides , Fornicium carthamoides ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к A4c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 78,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Пижма Акинфиева",
+      "latin_name": "Tanacetum akinfiewii",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР С2a(iii)",
+      "conservation_priority": "I"
+    },
+    {
+      "number": 79,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Одуванчик белоязычковый",
+      "latin_name": "Taraxacum leucoglossum",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B1ac(iv)+2ac(ii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 80,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Одуванчик линейнолистный",
+      "latin_name": "Taraxacum lineare",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР A1c+2a",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 81,
+      "family": "Семейство Asteraceae — Сложноцветные",
+      "russian_name": "Тридактилина Кирилова",
+      "latin_name": "Tridactylina kirilowii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 82,
+      "family": "Семейство Berberidaceae — Барбарисовые",
+      "russian_name": "Горянка колхидская",
+      "latin_name": "Epimedium colchicum [ Epimedium pinnatum subsp. colchicum ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2ab(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 83,
+      "family": "Семейство Berberidaceae — Барбарисовые",
+      "russian_name": "Горянка корейская",
+      "latin_name": "Epimedium koreanum",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 84,
+      "family": "Семейство Berberidaceae — Барбарисовые",
+      "russian_name": "Горянка крупночашечковая",
+      "latin_name": "Epimedium macrosepalum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 85,
+      "family": "Семейство Berberidaceae — Барбарисовые",
+      "russian_name": "Подофилл Грея [Двулистник Грея]",
+      "latin_name": "Podophyllum grayi [ Diphylleia grayi ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B1ab(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 86,
+      "family": "Семейство Betulaceae — Березовые",
+      "russian_name": "Берёза Максимовича",
+      "latin_name": "Betula maximowicziana",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(ii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 87,
+      "family": "Семейство Betulaceae — Березовые",
+      "russian_name": "Берёза Шмидта",
+      "latin_name": "Betula schmidtii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 88,
+      "family": "Семейство Betulaceae — Березовые",
+      "russian_name": "Лещина древовидная",
+      "latin_name": "Corylus colurna",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ab(ii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 89,
+      "family": "Семейство Betulaceae — Березовые",
+      "russian_name": "Хмелеграб обыкновенный",
+      "latin_name": "Ostrya carpinifolia",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2аb(iii, iv, v)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 90,
+      "family": "Семейство Boraginaceae — Бурачниковые",
+      "russian_name": "Незабудочник уральский",
+      "latin_name": "Eritrichium uralense",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 91,
+      "family": "Семейство Boraginaceae — Бурачниковые",
+      "russian_name": "Мертензия мелкопильчатая",
+      "latin_name": "Mertensia serrulata",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 92,
+      "family": "Семейство Boraginaceae — Бурачниковые",
+      "russian_name": "Оносма губерлинская",
+      "latin_name": "Onosma guberlinensis",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "И С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 93,
+      "family": "Семейство Boraginaceae — Бурачниковые",
+      "russian_name": "Оносма многолистная",
+      "latin_name": "Onosma polyphylla",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 94,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Бородиния крупнолистная",
+      "latin_name": "Borodinia macrophylla [ Borodinia tilingii ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 95,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Сердечник пурпуровый",
+      "latin_name": "Cardamine purpurea",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 96,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Сердечник клинолистный",
+      "latin_name": "Cardamine sphenophylla",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 97,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Ложечница датская",
+      "latin_name": "Cochlearia danica",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У D1+2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 98,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Катран сердцелистный",
+      "latin_name": "Crambe cordifolia",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B1ab(i)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 99,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Катран коктебельский",
+      "latin_name": "Crambe koktebelica [ Crambe mitridatis ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 100,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Катран Стевена",
+      "latin_name": "Crambe steveniana",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к A2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 101,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Зубянка сибирская",
+      "latin_name": "Dentaria sibirica [ Dentaria glandulosa subsp. sibirica ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 102,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Двойчатка Оше",
+      "latin_name": "Didymophysa aucheri",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 103,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Рогачка меловая",
+      "latin_name": "Erucastrum cretaceum [ Brassica elongata subsp. pinnatifida , Brassica cretacea , Guenthera cretacea ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 104,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Евтрема сердцелистная",
+      "latin_name": "Eutrema cordifolium",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У С2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 105,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Галицкия лопатчатая",
+      "latin_name": "Galitzkya spathulata",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У С2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 106,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Клоповник Мейера",
+      "latin_name": "Lepidium meyeri",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 107,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Долгоног крылосемянный",
+      "latin_name": "Macropodium pterospermum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 108,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Левкой душистый",
+      "latin_name": "Matthiola fragrans",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к А3с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 109,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Мегадения Бардунова",
+      "latin_name": "Megadenia bardunovii [ Megadenia pygmaea p. p. ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "3",
+      "iucn_status": "КР B2аb(ii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 110,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Мегадения пещерная",
+      "latin_name": "Megadenia speluncarum [ Megadenia pygmaea p. p. ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 111,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Лжепузырник пальчатый",
+      "latin_name": "Pseudovesicaria digitata",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 112,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Редовския двоякоперистая",
+      "latin_name": "Redowskia sophiifolia [ Smelowskia sophiifolia ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 113,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Смеловския неожиданная",
+      "latin_name": "Smelowskia inopinata",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 114,
+      "family": "Семейство Brassicaceae ( Cruciferae ) — Крестоцветные",
+      "russian_name": "Стевения Сергиевской",
+      "latin_name": "Stevenia sergievskajae [ Alyssum sergievskajae ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 115,
+      "family": "Семейство Buxaceae — Самшитовые",
+      "russian_name": "Самшит колхидский",
+      "latin_name": "Buxus colchica",
+      "rarity_status": "1",
+      "rarity_status_2008": "2",
+      "iucn_status": "КР A2abce, B1ab(i, ii, iii, iv)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 116,
+      "family": "Семейство Cabombaceae — Кабомбовые",
+      "russian_name": "Бразения Шребера",
+      "latin_name": "Brasenia schreberi",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР A2ce",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 117,
+      "family": "Семейство Campanulaceae — Колокольчиковые",
+      "russian_name": "Бубенчик якутский",
+      "latin_name": "Adenophora jacutica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 118,
+      "family": "Семейство Campanulaceae — Колокольчиковые",
+      "russian_name": "Колокольчик ардонский",
+      "latin_name": "Campanula ardonensis",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И A1c+2c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 119,
+      "family": "Семейство Campanulaceae — Колокольчиковые",
+      "russian_name": "Колокольчик Отрана",
+      "latin_name": "Campanula autraniana",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(ii, iii)+2ab(ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 120,
+      "family": "Семейство Campanulaceae — Колокольчиковые",
+      "russian_name": "Колокольчик безенгийский",
+      "latin_name": "Campanula besenginica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 121,
+      "family": "Семейство Campanulaceae — Колокольчиковые",
+      "russian_name": "Колокольчик доломитовый",
+      "latin_name": "Campanula dolomitica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к C2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 122,
+      "family": "Семейство Campanulaceae — Колокольчиковые",
+      "russian_name": "Колокольчик дзышринский",
+      "latin_name": "Campanula dzyschrica",
+      "rarity_status": "2",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B2ab(i, ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 123,
+      "family": "Семейство Campanulaceae — Колокольчиковые",
+      "russian_name": "Колокольчик Комарова",
+      "latin_name": "Campanula komarovii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 124,
+      "family": "Семейство Campanulaceae — Колокольчиковые",
+      "russian_name": "Колокольчик холодолюбивый",
+      "latin_name": "Campanula kryophila",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 125,
+      "family": "Семейство Campanulaceae — Колокольчиковые",
+      "russian_name": "Колокольчик осетинский",
+      "latin_name": "Campanula ossetica",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У В2ab(ii))",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 126,
+      "family": "Семейство Campanulaceae — Колокольчиковые",
+      "russian_name": "Колокольчик твердолистный",
+      "latin_name": "Campanula sclerophylla",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР C2a(ii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 127,
+      "family": "Семейство Campanulaceae — Колокольчиковые",
+      "russian_name": "Лобелия Дортманна",
+      "latin_name": "Lobelia dortmanna",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У А3с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 128,
+      "family": "Семейство Campanulaceae — Колокольчиковые",
+      "russian_name": "Мюльбергелла Оверина",
+      "latin_name": "Muehlbergella oweriniana [ Edraianthus owerinianus ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B1ab(ii, iii, v)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 129,
+      "family": "Семейство Caprifoliaceae — Жимолостные",
+      "russian_name": "Головчатка Литвинова",
+      "latin_name": "Cephalaria litvinovii",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 130,
+      "family": "Семейство Caprifoliaceae — Жимолостные",
+      "russian_name": "Ломелозия Ольги [Скабиоза Ольги]",
+      "latin_name": "Lomelosia olgae [ Scabiosa olgae ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B1bc(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 131,
+      "family": "Семейство Caprifoliaceae — Жимолостные",
+      "russian_name": "Жимолость этрусская",
+      "latin_name": "Lonicera etrusca",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 132,
+      "family": "Семейство Caprifoliaceae — Жимолостные",
+      "russian_name": "Жимолость Толмачёва",
+      "latin_name": "Lonicera tolmatchevii",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И С2а(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 133,
+      "family": "Семейство Caprifoliaceae — Жимолостные",
+      "russian_name": "Валериана аянская",
+      "latin_name": "Valeriana ajanensis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 134,
+      "family": "Семейство Caryophyllaceae — Гвоздичные",
+      "russian_name": "Песчанка приземистая",
+      "latin_name": "Arenaria humifusa",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР B1ab(iii)+2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 135,
+      "family": "Семейство Caryophyllaceae — Гвоздичные",
+      "russian_name": "Гвоздика акантолимоновидная",
+      "latin_name": "Dianthus acantholimonoides",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 136,
+      "family": "Семейство Caryophyllaceae — Гвоздичные",
+      "russian_name": "Качим пинежский",
+      "latin_name": "Gypsophila uralensis subsp. pinegensis [ Gypsophila pinegensis ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2а(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 137,
+      "family": "Семейство Caryophyllaceae — Гвоздичные",
+      "russian_name": "Мезостемма Мартьянова [Звездчатка Мартьянова]",
+      "latin_name": "Mesostemma martjanovii [ Stellaria martjanovii ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 138,
+      "family": "Семейство Caryophyllaceae — Гвоздичные",
+      "russian_name": "Смолёвка Акинфиева",
+      "latin_name": "Silene akinfiewii [ Charesia akinfiewii , Elisanthe akinfiewii , Melandrium akinfiewii ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 139,
+      "family": "Семейство Caryophyllaceae — Гвоздичные",
+      "russian_name": "Смолёвка меловая",
+      "latin_name": "Silene cretacea",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A4c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 140,
+      "family": "Семейство Caryophyllaceae — Гвоздичные",
+      "russian_name": "Смолёвка Гельманна",
+      "latin_name": "Silene hellmannii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 141,
+      "family": "Семейство Caryophyllaceae — Гвоздичные",
+      "russian_name": "Смолёвка яйлинская",
+      "latin_name": "Silene jailensis",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР A4c",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 142,
+      "family": "Семейство Caryophyllaceae — Гвоздичные",
+      "russian_name": "Смолёвка скальная",
+      "latin_name": "Silene rupestris [ Atocion rupestre ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 143,
+      "family": "Семейство Celastraceae — Бересклетовые",
+      "russian_name": "Бересклет карликовый",
+      "latin_name": "Euonymus nanus",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 144,
+      "family": "Семейство Chloranthaceae — Хлорантовые",
+      "russian_name": "Хлорант пильчатый",
+      "latin_name": "Chloranthus serratus",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B1aс(v)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 145,
+      "family": "Семейство Cleomaceae — Клеомовые",
+      "russian_name": "Клеоме донецкая",
+      "latin_name": "Cleome donetzica [ Cleome ornitopodioides subsp. donetzica ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 146,
+      "family": "Семейство Colchicaceae — Безвременниковые",
+      "russian_name": "Безвременник яркий",
+      "latin_name": "Colchicum laetum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 147,
+      "family": "Семейство Colchicaceae — Безвременниковые",
+      "russian_name": "Безвременник великолепный",
+      "latin_name": "Colchicum speciosum",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2аb(ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 148,
+      "family": "Семейство Colchicaceae — Безвременниковые",
+      "russian_name": "Безвременник трёхлистный",
+      "latin_name": "Colchicum triphyllum [ Colchicum ancyrense ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У B2аb(ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 149,
+      "family": "Семейство Colchicaceae — Безвременниковые",
+      "russian_name": "Безвременник разноцветный [Брандушка разноцветная]",
+      "latin_name": "Colchicum versicolor [ Colchicum bulbocodium subsp. versicolor , Bulbocodium versicolor ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У А4с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 150,
+      "family": "Семейство Colchicaceae — Безвременниковые",
+      "russian_name": "Безвременник теневой",
+      "latin_name": "Colchicum umbrosum",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У A2c, B2b(ii, iii, iv)c(ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 151,
+      "family": "Семейство Convolvulaceae — Вьюнковые",
+      "russian_name": "Повой сольданелловый",
+      "latin_name": "Calystegia soldanella",
+      "rarity_status": "1",
+      "rarity_status_2008": "3",
+      "iucn_status": "КР A2ac",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 152,
+      "family": "Семейство Convolvulaceae — Вьюнковые",
+      "russian_name": "Вьюнок ежевидный",
+      "latin_name": "Convolvulus erinaceus",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР B2ab(iii, v), D",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 153,
+      "family": "Семейство Cornaceae — Кизиловые",
+      "russian_name": "Кизил спорный [Ботрокариум спорный]",
+      "latin_name": "Cornus controversa [ Bothrocaryum controversum ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D1",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 154,
+      "family": "Семейство Crassulaceae — Толстянковые",
+      "russian_name": "Толстянка водная [Тиллея водная]",
+      "latin_name": "Crassula aquatica [ Tillaea aquatica ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У А3с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 155,
+      "family": "Семейство Crassulaceae — Толстянковые",
+      "russian_name": "Горноколосник странный",
+      "latin_name": "Orostachys paradoxa [ Hylotelephium paradoxum ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 156,
+      "family": "Семейство Crassulaceae — Толстянковые",
+      "russian_name": "Родиола розовая",
+      "latin_name": "Rhodiola rosea [ Rhodiola arctica ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У А3с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 157,
+      "family": "Семейство Crassulaceae — Толстянковые",
+      "russian_name": "Очиток щитковый",
+      "latin_name": "Sedum corymbosum",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И C2a(ii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 158,
+      "family": "Семейство Cyperaceae — Осоковые",
+      "russian_name": "Осока Дэвелла",
+      "latin_name": "Carex davalliana",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР C2a(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 159,
+      "family": "Семейство Cyperaceae — Осоковые",
+      "russian_name": "Осока пурпурновлагалищная",
+      "latin_name": "Carex erythrobasis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к C2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 160,
+      "family": "Семейство Cyperaceae — Осоковые",
+      "russian_name": "Осока разрезная",
+      "latin_name": "Carex incisa",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 161,
+      "family": "Семейство Cyperaceae — Осоковые",
+      "russian_name": "Осока необычная",
+      "latin_name": "Carex insaniae",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 162,
+      "family": "Семейство Cyperaceae — Осоковые",
+      "russian_name": "Осока японская",
+      "latin_name": "Carex japonica",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 163,
+      "family": "Семейство Cyperaceae — Осоковые",
+      "russian_name": "Осока теневая",
+      "latin_name": "Carex umbrosa subsp. umbrosa [ Carex umbrosa ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "3",
+      "iucn_status": "КР D",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 164,
+      "family": "Семейство Cyperaceae — Осоковые",
+      "russian_name": "Меч-трава обыкновенная",
+      "latin_name": "Cladium mariscus [ Cladium martii ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii, iv, v)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 165,
+      "family": "Семейство Cyperaceae — Осоковые",
+      "russian_name": "Фимбристилис охотский",
+      "latin_name": "Fimbristylis ochotensis [ Fimbristylis dichotoma var. ochotensis ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 166,
+      "family": "Семейство Cyperaceae — Осоковые",
+      "russian_name": "Очеретник Фабера",
+      "latin_name": "Rhynchospora faberi [ Rhynchospora fujiiana ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B1ab(iii, iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 167,
+      "family": "Семейство Cyperaceae — Осоковые",
+      "russian_name": "Очеретник бурый",
+      "latin_name": "Rhynchospora fusca",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 168,
+      "family": "Семейство Cyperaceae — Осоковые",
+      "russian_name": "Схенус ржавый",
+      "latin_name": "Schoenus ferrugineus",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У С2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 169,
+      "family": "Семейство Daphniphyllaceae — Волчелистниковые",
+      "russian_name": "Волчелистник низкий",
+      "latin_name": "Daphniphyllum humile",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 170,
+      "family": "Семейство Dioscoreaceae — Диоскорейные",
+      "russian_name": "Диоскорея кавказская",
+      "latin_name": "Dioscorea caucasica",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 171,
+      "family": "Семейство Droseraceae — Росянковые",
+      "russian_name": "Альдрованда пузырчатая",
+      "latin_name": "Aldrovanda vesiculosa",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 172,
+      "family": "Семейство Ebenaceae — Эбеновые",
+      "russian_name": "Хурма обыкновенная",
+      "latin_name": "Diospyros lotus",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 173,
+      "family": "Семейство Ericaceae — Вересковые",
+      "russian_name": "Земляничник мелкоплодный",
+      "latin_name": "Arbutus andrachne",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 174,
+      "family": "Семейство Ericaceae — Вересковые",
+      "russian_name": "Рододендрон Фори",
+      "latin_name": "Rhododendron fauriei [ Rhododendron brachycarpum ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 175,
+      "family": "Семейство Ericaceae — Вересковые",
+      "russian_name": "Рододендрон Шлиппенбаха",
+      "latin_name": "Rhododendron schlippenbachii",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2аb(ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 176,
+      "family": "Семейство Ericaceae — Вересковые",
+      "russian_name": "Рододендрон Чоносуке [Рододендрон Чоноски]",
+      "latin_name": "Rhododendron tschonoskii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 177,
+      "family": "Семейство Eriocaulaceae — Шерстостебельниковые",
+      "russian_name": "Шерстостебельник Комарова",
+      "latin_name": "Eriocaulon komarovii",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 178,
+      "family": "Семейство Euphorbiaceae — Молочайные",
+      "russian_name": "Молочай остистый",
+      "latin_name": "Euphorbia aristata",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 179,
+      "family": "Семейство Euphorbiaceae — Молочайные",
+      "russian_name": "Молочай прибрежный",
+      "latin_name": "Euphorbia paralias",
+      "rarity_status": "2",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 180,
+      "family": "Семейство Euphorbiaceae — Молочайные",
+      "russian_name": "Молочай Потанина",
+      "latin_name": "Euphorbia potaninii",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 181,
+      "family": "Семейство Euphorbiaceae — Молочайные",
+      "russian_name": "Молочай жёсткий",
+      "latin_name": "Euphorbia rigida",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 182,
+      "family": "Семейство Euphorbiaceae — Молочайные",
+      "russian_name": "Молочай жигулёвский",
+      "latin_name": "Euphorbia × zhiguliensis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D1",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 183,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал аксайский",
+      "latin_name": "Astragalus aksaicus",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 184,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал колючковатый [Астраканта колючковая]",
+      "latin_name": "Astragalus arnacantha [ Astracantha arnacantha ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 185,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал клеровский",
+      "latin_name": "Astragalus clerceanus",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У A2c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 186,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал дагестанский",
+      "latin_name": "Astragalus daghestanicus",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР B1ab(iii, v)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 187,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал щельный",
+      "latin_name": "Astragalus fissuralis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(ii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 188,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал Игошиной",
+      "latin_name": "Astragalus igoschinae",
+      "rarity_status": "1",
+      "rarity_status_2008": "3",
+      "iucn_status": "И D",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 189,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал каракугинский",
+      "latin_name": "Astragalus karakugensis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 190,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал кунгурский",
+      "latin_name": "Astragalus kungurensis",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И D",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 191,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал роскошный",
+      "latin_name": "Astragalus luxurians [ Astragalus politovii ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 192,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал ольхонский",
+      "latin_name": "Astragalus olchonensis",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 193,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал пермский",
+      "latin_name": "Astragalus permiensis [ Astragalus helmii var. permiensis ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 194,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал щетинистый",
+      "latin_name": "Astragalus setosulus",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 195,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Астрагал донской",
+      "latin_name": "Astragalus tanaiticus",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "БУ близок к B2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 196,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Майкараган волжский",
+      "latin_name": "Calophaca wolgarica",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 197,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Нут надрезанный [Нут маленький]",
+      "latin_name": "Cicer incisum [ Cicer minutum ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У D2",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 198,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Эремоспартон безлистный",
+      "latin_name": "Eremosparton aphyllum",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 199,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Эверсмания почти-колючая",
+      "latin_name": "Eversmannia subspinosa",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 200,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Дрок распростёртый",
+      "latin_name": "Genista humifusa",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У В1аb(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 201,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Дрок монпелийский",
+      "latin_name": "Genista monspessulana [ Teline monspessulana ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР A1abc",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 202,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Дрок сванетский",
+      "latin_name": "Genista suanica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2а(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 203,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Дрок донской",
+      "latin_name": "Genista tanaitica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 204,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Гюльденштедтия однолистная",
+      "latin_name": "Gueldenstaedtia monophylla",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 205,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Копеечник седоватый",
+      "latin_name": "Hedysarum candidum",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2b(iii)с(iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 206,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Копеечник меловой",
+      "latin_name": "Hedysarum cretaceum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 207,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Копеечник дагестанский",
+      "latin_name": "Hedysarum daghestanicum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 208,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Копеечник минусинский",
+      "latin_name": "Hedysarum minussinense",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 209,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Копеечник Разумовского",
+      "latin_name": "Hedysarum razoumowianum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 210,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Копеечник Шелля",
+      "latin_name": "Hedysarum schellianum",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 211,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Копеечник украинский",
+      "latin_name": "Hedysarum ucrainicum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 212,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Копеечник уссурийский",
+      "latin_name": "Hedysarum ussuriense",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У С2a(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 213,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Копеечник зундукский",
+      "latin_name": "Hedysarum zundukii",
+      "rarity_status": "1",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 214,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Гилодесмум Олдхэма [Десмодиум Олдхэма]",
+      "latin_name": "Hylodesmum oldhamii [ Desmodium oldhamii , Podocarpium oldhamii ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(ii, iii, iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 215,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Чина голубая",
+      "latin_name": "Lathyrus venetus",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 216,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Леспедеца кривокистевая",
+      "latin_name": "Lespedeza cyrtobotrya",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 217,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Леспедеца войлочная",
+      "latin_name": "Lespedeza tomentosa",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B1аb(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 218,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Люцерна решетчатая",
+      "latin_name": "Medicago cancellata",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2ab(iii), С2а(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 219,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Эспарцет Палласа",
+      "latin_name": "Onobrychis pallasii",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "БУ близок к А2с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 220,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник колючий",
+      "latin_name": "Oxytropis acanthacea",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 221,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник приальпийский",
+      "latin_name": "Oxytropis alpestris",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 222,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник сомнительный",
+      "latin_name": "Oxytropis dubia",
+      "rarity_status": "4",
+      "rarity_status_2008": "4",
+      "iucn_status": "НД",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 223,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник железистый",
+      "latin_name": "Oxytropis glandulosa",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 224,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник Ипполита",
+      "latin_name": "Oxytropis hippolyti",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 225,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник заключающий",
+      "latin_name": "Oxytropis includens",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 226,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник войлочный",
+      "latin_name": "Oxytropis lanuginosa",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 227,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник блестящий",
+      "latin_name": "Oxytropis nitens",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2а(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 228,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник белоснежный",
+      "latin_name": "Oxytropis nivea",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 229,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник вздутоплодный",
+      "latin_name": "Oxytropis physocarpa",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 230,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник Свердрупа",
+      "latin_name": "Oxytropis sverdrupii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 231,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник тодомоширский",
+      "latin_name": "Oxytropis todomoshiriensis",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 232,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник пушистопузырчатый",
+      "latin_name": "Oxytropis trichophysa",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "И B1ab(i, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 233,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник трёхлистный",
+      "latin_name": "Oxytropis triphylla",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 234,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Остролодочник чуйский",
+      "latin_name": "Oxytropis tschujae",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 235,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Пуэрария дольчатая",
+      "latin_name": "Pueraria lobata [ Pueraria montana var. lobata ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 236,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Вавиловия прекрасная",
+      "latin_name": "Vavilovia formosa",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 237,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Горошек плотноволосистый",
+      "latin_name": "Vicia hololasia",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(iii, iv, v)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 238,
+      "family": "Семейство Fabaceae ( Leguminosae ) — Бобовые",
+      "russian_name": "Горошек Цыдена",
+      "latin_name": "Vicia tsydenii",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 239,
+      "family": "Семейство Fagaceae — Буковые",
+      "russian_name": "Дуб зубчатый",
+      "latin_name": "Quercus dentata",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к А2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 240,
+      "family": "Семейство Gentianaceae — Горечавковые",
+      "russian_name": "Горечавка лагодехская",
+      "latin_name": "Gentiana lagodechiana",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 241,
+      "family": "Семейство Gentianaceae — Горечавковые",
+      "russian_name": "Горечавка особенная",
+      "latin_name": "Gentiana paradoxa",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "И B1ab(i, ii)+2ab(i, ii), С2a(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 242,
+      "family": "Семейство Gentianaceae — Горечавковые",
+      "russian_name": "Горечавочка Сугавары",
+      "latin_name": "Gentianella sugawarae",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 243,
+      "family": "Семейство Gentianaceae — Горечавковые",
+      "russian_name": "Сверция байкальская",
+      "latin_name": "Swertia baicalensis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 244,
+      "family": "Семейство Gentianaceae — Горечавковые",
+      "russian_name": "Сверция многолетняя",
+      "latin_name": "Swertia perennis",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР А4с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 245,
+      "family": "Семейство Geraniaceae — Гераниевые",
+      "russian_name": "Аистник Стевена",
+      "latin_name": "Erodium stevenii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(i, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 246,
+      "family": "Семейство Geraniaceae — Гераниевые",
+      "russian_name": "Аистник татарский",
+      "latin_name": "Erodium tataricum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 247,
+      "family": "Семейство Geraniaceae — Гераниевые",
+      "russian_name": "Аистник тибетский",
+      "latin_name": "Erodium tibetanum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 248,
+      "family": "Семейство Hydrangeaceae — Гортензиевые",
+      "russian_name": "Дейция гладкая",
+      "latin_name": "Deutzia glabrata",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 249,
+      "family": "Семейство Hydrangeaceae — Гортензиевые",
+      "russian_name": "Гортензия черешчатая",
+      "latin_name": "Hydrangea petiolaris",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 250,
+      "family": "Семейство Hydrangeaceae — Гортензиевые",
+      "russian_name": "Гортензия гортензиевидная [Схизофрагма гортензиевидная]",
+      "latin_name": "Hydrangea hydrangeoides [ Schizophragma hydrangeoides ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "1",
+      "iucn_status": "И С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 251,
+      "family": "Семейство Hydrocharitaceae — Водокрасовые",
+      "russian_name": "Наяда гибкая [Каулиния гибкая]",
+      "latin_name": "Najas flexilis [ Caulinia flexilis ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 252,
+      "family": "Семейство Hydrocharitaceae — Водокрасовые",
+      "russian_name": "Наяда тончайшая [Каулиния тончайшая]",
+      "latin_name": "Najas tenuissima [ Caulinia tenuissima ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР A2c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 253,
+      "family": "Семейство Hypericaceae — Зверобойные",
+      "russian_name": "Зверобой Монбре",
+      "latin_name": "Hypericum montbretii [ Hypericum bithynicum ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У C2a(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 254,
+      "family": "Семейство Hypericaceae — Зверобойные",
+      "russian_name": "Зверобой жимолостелистный",
+      "latin_name": "Hypericum xylosteifolium",
+      "rarity_status": "2",
+      "rarity_status_2008": "—",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 255,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Шафран двуцветковый [Шафран крымский]",
+      "latin_name": "Crocus biflorus s. l. [ Crocus tauricus , Crocus adami , Crocus biflorus subsp. adami ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "4",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 256,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Шафран Палласа",
+      "latin_name": "Crocus pallasii",
+      "rarity_status": "2",
+      "rarity_status_2008": "—",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 257,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Шафран прекрасный",
+      "latin_name": "Crocus speciosus",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "БУ близок к В2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 258,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Шафран долинный",
+      "latin_name": "Crocus vallicola",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(ii, v)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 259,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик остродольный",
+      "latin_name": "Iris acutiloba",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B1b(ii, iii), с(iv)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 260,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик безлистный",
+      "latin_name": "Iris aphylla",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 261,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик кавказский",
+      "latin_name": "Iris caucasica [ Juno caucasica ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "И D",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 262,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик одомашненный [Беламканда китайская]",
+      "latin_name": "Iris domestica [ Belamcanda chinensis ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 263,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик мечевидный",
+      "latin_name": "Iris ensata",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 264,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик Людвига",
+      "latin_name": "Iris ludwigii",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 265,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик ненастоящий",
+      "latin_name": "Iris notha",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У С2а(i)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 266,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик сетчатый [Иридодиктиум сетчатый]",
+      "latin_name": "Iris reticulata [ Iridodictyum reticulatum ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 267,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик кожистый",
+      "latin_name": "Iris scariosa",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 268,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик тигровый",
+      "latin_name": "Iris tigridia",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 269,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик Тимофеева",
+      "latin_name": "Iris timofejewii",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 270,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик вздутый",
+      "latin_name": "Iris ventricosa",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 271,
+      "family": "Семейство Iridaceae — Касатиковые (Ирисовые)",
+      "russian_name": "Касатик Воробьёва",
+      "latin_name": "Iris vorobievii",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 272,
+      "family": "Семейство Juglandaceae — Ореховые",
+      "russian_name": "Лапина ясенелистная [Лапина крылоплодная]",
+      "latin_name": "Pterocarya fraxinifolia [ Pterocarya pterocarpa ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 273,
+      "family": "Семейство Lamiaceae ( Labiatae ) — Губоцветные",
+      "russian_name": "Живучка пирамидальная",
+      "latin_name": "Ajuga pyramidalis",
+      "rarity_status": "1",
+      "rarity_status_2008": "2",
+      "iucn_status": "КР А4с",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 274,
+      "family": "Семейство Lamiaceae ( Labiatae ) — Губоцветные",
+      "russian_name": "Орехокрыльник монгольский",
+      "latin_name": "Caryopteris mongholica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 275,
+      "family": "Семейство Lamiaceae ( Labiatae ) — Губоцветные",
+      "russian_name": "Иссоп меловой",
+      "latin_name": "Hyssopus cretaceus",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 276,
+      "family": "Семейство Lamiaceae ( Labiatae ) — Губоцветные",
+      "russian_name": "Зайцегуб остродольный",
+      "latin_name": "Lagochilus acutilobus",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "И C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 277,
+      "family": "Семейство Lamiaceae ( Labiatae ) — Губоцветные",
+      "russian_name": "Тимьян красивенький",
+      "latin_name": "Thymus pulchellus",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 278,
+      "family": "Семейство Lamiaceae ( Labiatae ) — Губоцветные",
+      "russian_name": "Прутняк священный",
+      "latin_name": "Vitex agnus-castus",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "И A2с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 279,
+      "family": "Семейство Lentibulariaceae — Пузырчатковые",
+      "russian_name": "Пузырчатка голубая",
+      "latin_name": "Utricularia caerulea",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B2ab(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 280,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Кардиокринум сердцевидный",
+      "latin_name": "Cardiocrinum cordatum [ Cardiocrinum glehnii ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 281,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Кандык кавказский",
+      "latin_name": "Erythronium caucasicum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B1b(iii)c(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 282,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Кандык японский",
+      "latin_name": "Erythronium japonicum",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 283,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Рябчик кавказский",
+      "latin_name": "Fritillaria caucasica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 284,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Рябчик дагана",
+      "latin_name": "Fritillaria dagana",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 285,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Рябчик шахматный",
+      "latin_name": "Fritillaria meleagris",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 286,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Рябчик русский",
+      "latin_name": "Fritillaria ruthenica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 287,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Рябчик уссурийский",
+      "latin_name": "Fritillaria ussuriensis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 288,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Лилия мозолелистная",
+      "latin_name": "Lilium callosum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 289,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Лилия кавказская",
+      "latin_name": "Lilium caucasicum [ Lilium martagon subsp. caucasicum ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У В2аb(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 290,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Лилия поникающая",
+      "latin_name": "Lilium cernuum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 291,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Лилия Кессельринга",
+      "latin_name": "Lilium kesselringianum",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 292,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Лилия ланцетолистная",
+      "latin_name": "Lilium lancifolium",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 293,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Лилия ложнотигровая",
+      "latin_name": "Lilium pseudotigrinum [ Lilium leichtlinii var. maximowiczii ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ab(i, ii, iii, iv)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 294,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Тюльпан карликовый [Тюльпан Липского]",
+      "latin_name": "Tulipa humilis [ Tulipa lipskyi , Tulipa caucasica ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "2",
+      "iucn_status": "КР B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 295,
+      "family": "Семейство Liliaceae — Лилейные",
+      "russian_name": "Тюльпан душистый [Тюльпан Шренка]",
+      "latin_name": "Tulipa suaveolens [ Tulipa schrenkii ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 296,
+      "family": "Семейство Magnoliaceae — Магнолиевые",
+      "russian_name": "Магнолия обратнояйцевидная [Магнолия снизу-белая]",
+      "latin_name": "Magnolia obovata [ Magnolia hypoleuca ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 297,
+      "family": "Семейство Malvaceae — Мальвовые",
+      "russian_name": "Липа Максимовича",
+      "latin_name": "Tilia maximowicziana",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B1ab(iii), C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 298,
+      "family": "Семейство Menyanthaceae — Вахтовые",
+      "russian_name": "Болотоцветник корейский",
+      "latin_name": "Nymphoides coreana",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР A2аc",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 299,
+      "family": "Семейство Myricaceae — Восковниковые",
+      "russian_name": "Восковница болотная",
+      "latin_name": "Myrica gale",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 300,
+      "family": "Семейство Nartheciaceae — Нартециевые",
+      "russian_name": "Нартециум Балансы",
+      "latin_name": "Narthecium balansae",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 301,
+      "family": "Семейство Nitrariaceae — Селитрянковые",
+      "russian_name": "Гармала чернушковая",
+      "latin_name": "Peganum nigellastrum",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 302,
+      "family": "Семейство Nelumbonaceae — Лотосовые",
+      "russian_name": "Лотос орехоносный",
+      "latin_name": "Nelumbo nucifera s. l. [ Nelumbo caspica , Nelumbo komarovii ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A4cde",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 303,
+      "family": "Семейство Nymphaeaceae — Кувшинковые",
+      "russian_name": "Эвриала устрашающая",
+      "latin_name": "Euryale ferox",
+      "rarity_status": "2",
+      "rarity_status_2008": "1",
+      "iucn_status": "И A4cе",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 304,
+      "family": "Семейство Nymphaeaceae — Кувшинковые",
+      "russian_name": "Кубышка японская",
+      "latin_name": "Nuphar japonica",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И A2bc",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 305,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Анакамптис холмовой",
+      "latin_name": "Anacamptis collina",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР B1b(iii, iv)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 306,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Анакамптис клопоносный [Ятрышник клопоносный]",
+      "latin_name": "Anacamptis coriophora [ Orchis coriophora ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 307,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Анакамптис рыхлоцветковый [Ятрышник болотный]",
+      "latin_name": "Anacamptis laxiflora s. l. [ Orchis laxiflora , Orchis palustris s. l., Anacamptis palustris ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И Bab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 308,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Анакамптис дремлик [Ятрышник дремлик, Ятрышник раскрашенный]",
+      "latin_name": "Anacamptis morio s. l. [ Orchis morio , Orchis picta ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "1 или 3",
+      "iucn_status": "БУ близок к C2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 309,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Анакамптис ширванский",
+      "latin_name": "Anacamptis papilionacea subsp. schirwanica [ Orchis papilionacea subsp. schirwanica , Orchis schirwanica ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР B2ab(iii, iv)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 310,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Калипсо луковичная",
+      "latin_name": "Calypso bulbosa",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A4bc",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 311,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Пыльцеголовник крупноцветковый",
+      "latin_name": "Cephalanthera damasonium",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к А3с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 312,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Пыльцеголовник дремликовидный",
+      "latin_name": "Cephalanthera epipactoides [ Cephalanthera cucullata auct. , Cephalanthera kurdica auct.]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У D1",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 313,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Пыльцеголовник прямой",
+      "latin_name": "Cephalanthera erecta",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(iii), D",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 314,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Пыльцеголовник длинноприцветниковый",
+      "latin_name": "Cephalanthera longibracteata",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 315,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Пыльцеголовник длиннолистный",
+      "latin_name": "Cephalanthera longifolia",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 316,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Пыльцеголовник красный",
+      "latin_name": "Cephalanthera rubra",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 317,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Кремастра придатковая [Кремастра изменчивая]",
+      "latin_name": "Cremastra appendiculata [ Cremastra variabilis ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к C2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 318,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Венерин башмачок настоящий",
+      "latin_name": "Cypripedium calceolus",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к А4",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 319,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Венерин башмачок крупноцветковый",
+      "latin_name": "Cypripedium macranthos [ Cypripedium macranthon ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к A4cde",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 320,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Венерин башмачок шаньсийский",
+      "latin_name": "Cypripedium shanxiense",
+      "rarity_status": "2",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B2ab(ii, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 321,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Венерин башмачок вздутоцветковый",
+      "latin_name": "Cypripedium × ventricosum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ С2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 322,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Венерин башмачок Ятабе",
+      "latin_name": "Cypripedium yatabeanum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к C2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 323,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Пальчатокоренник иберийский",
+      "latin_name": "Dactylorhiza iberica",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У A2c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 324,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Пальчатокоренник Траунштейнера",
+      "latin_name": "Dactylorhiza traunsteineri s. l. [ Dactylorhiza russowii , Dactylorhiza curvifolia ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 325,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Дактилосталикс раскрытый",
+      "latin_name": "Dactylostalyx ringens",
+      "rarity_status": "1",
+      "rarity_status_2008": "4",
+      "iucn_status": "И C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 326,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Элеорхис японский",
+      "latin_name": "Eleorchis japonica",
+      "rarity_status": "1",
+      "rarity_status_2008": "2",
+      "iucn_status": "И C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 327,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Седлоцветник Шмидта [Седлоцветник сахалинский]",
+      "latin_name": "Ephippianthus schmidtii [ Ephippianthus sachalinensis ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "4",
+      "iucn_status": "У A4c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 328,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Дремлик понтийский",
+      "latin_name": "Epipactis pontica",
+      "rarity_status": "2",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 329,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Надбородник безлистный",
+      "latin_name": "Epipogium aphyllum",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 330,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Гастродия высокая",
+      "latin_name": "Gastrodia elata",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A2c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 331,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Кокушник ароматнейший",
+      "latin_name": "Gymnadenia odoratissima",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 332,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Ремнелепестник козий",
+      "latin_name": "Himantoglossum caprinum [ Himantoglossum affine ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ac(iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 333,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Ремнелепестник Компера",
+      "latin_name": "Himantoglossum comperianum [ Comperia comperiana ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B2ac(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 334,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Ремнелепесник прекрасный",
+      "latin_name": "Himantoglossum formosum",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 335,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Лимодорум недоразвитый",
+      "latin_name": "Limodorum abortivum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 336,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Липарис японский",
+      "latin_name": "Liparis japonica [ Liparis campylostalix ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 337,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Липарис Крамера",
+      "latin_name": "Liparis krameri",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 338,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Липарис Лёзеля",
+      "latin_name": "Liparis loeselii s. l.",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 339,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Липарис Макино",
+      "latin_name": "Liparis makinoana",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 340,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Мирмехис японский",
+      "latin_name": "Myrmechis japonica",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ac(iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 341,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Неотинея трёхзубчатая [Ятрышник трёхзубчатый]",
+      "latin_name": "Neotinea tridentata [ Orchis tridentata ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к В2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 342,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Неотинея обожжённая [Ятрышник обожжённый]",
+      "latin_name": "Neotinea ustulata [ Orchis ustulata ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 343,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Офрис пчелоносная",
+      "latin_name": "Ophrys apifera",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 344,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Офрис насекомоносная",
+      "latin_name": "Ophrys insectifera",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 345,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Офрис сосочковая [Офрис кавказская]",
+      "latin_name": "Ophrys mammosa [ Ophrys caucasica , Ophrys sphegodes subsp. mammosa , Ophrys mammosa subsp. taurica , Ophrys caucasica subsp. cyclocheila ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "1",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 346,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Офрис оводоносная",
+      "latin_name": "Ophrys oestrifera [ Ophrys scolopax subsp. cornuta , Ophrys oestrifera subsp. bremifera , Ophrys oestrifera subsp. abchasica ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 347,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Ятрышник мужской",
+      "latin_name": "Orchis mascula",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к А2с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 348,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Ятрышник шлемоносный",
+      "latin_name": "Orchis militaris s. l. [ Orchis militaris subsp. stevenii , Orchis stevenii ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к A2bc",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 349,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Ятрышник бледный",
+      "latin_name": "Orchis pallens",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(ii, iv, v)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 350,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Ятрышник прованский",
+      "latin_name": "Orchis provincialis",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 351,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Ятрышник мелкоточечный",
+      "latin_name": "Orchis punctulata",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к C2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 352,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Ятрышник пурпурный",
+      "latin_name": "Orchis purpurea s. l.",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 353,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Ятрышник обезьяний",
+      "latin_name": "Orchis simia",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 354,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Ятрышник Шпицеля",
+      "latin_name": "Orchis spitzelii",
+      "rarity_status": "2",
+      "rarity_status_2008": "—",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 355,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Поводник лучевой",
+      "latin_name": "Pecteilis radiata [ Habenaria radiata ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 356,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Любка офрисовидная",
+      "latin_name": "Platanthera ophrydioides",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 357,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Любка уссурийская [Тулотис уссурийский]",
+      "latin_name": "Platanthera ussuriensis [ Tulotisus ussuriensis ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "1",
+      "iucn_status": "БУ близок к С2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 358,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Бородатка японская",
+      "latin_name": "Pogonia japonica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2aс(iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 359,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Понерорхис Киноситы [Амитостигма Киноситы]",
+      "latin_name": "Ponerorchis kinoshitae [ Amitostigma kinoshitae ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 360,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Понерорхис клобучковый [Неоттианте клобучковая]",
+      "latin_name": "Ponerorchis cucullata [ Neottianthe cucullata ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к A4c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 361,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Понерорхис малоцветковый",
+      "latin_name": "Ponerorchis pauciflora [ Ponerorchis chusua ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "2",
+      "iucn_status": "КР B1ab(i, ii, iv, v)+2ab(i, ii, iv, v)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 362,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Псевдорхис беловатый",
+      "latin_name": "Pseudorchis albida",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 363,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Серапиас восточный [Серапиас сошниковый]",
+      "latin_name": "Serapias orientalis [ Serapias vomeracea ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 364,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Скрученник спиральный",
+      "latin_name": "Spiranthes spiralis",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 365,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Стевениелла сатириовидная",
+      "latin_name": "Steveniella satyrioides",
+      "rarity_status": "2",
+      "rarity_status_2008": "1",
+      "iucn_status": "У B2b(iii)с(iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 366,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Траунштейнера шаровидная",
+      "latin_name": "Traunsteinera globosa",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "И B2ab(iv, v)c(iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 367,
+      "family": "Семейство Orchidaceae — Орхидные",
+      "russian_name": "Траунштейнера сферическая",
+      "latin_name": "Traunsteinera sphaerica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 368,
+      "family": "Семейство Orobanchaceae — Заразиховые",
+      "russian_name": "Кастиллея арктическая",
+      "latin_name": "Castilleja arctica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к С2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 369,
+      "family": "Семейство Orobanchaceae — Заразиховые",
+      "russian_name": "Цимбохазма днепровская",
+      "latin_name": "Cymbochasma borysthenica [ Cymbaria borysthenica ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(i, ii, iii, iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 370,
+      "family": "Семейство Orobanchaceae — Заразиховые",
+      "russian_name": "Маннагеттея Гуммеля",
+      "latin_name": "Mannagettaea hummelii",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У D1",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 371,
+      "family": "Семейство Paeoniaceae — Пионовые",
+      "russian_name": "Пион кавказский",
+      "latin_name": "Paeonia caucasica [ Paeonia kavachensis ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A2acd",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 372,
+      "family": "Семейство Paeoniaceae — Пионовые",
+      "russian_name": "Пион крымский",
+      "latin_name": "Paeonia daurica",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 373,
+      "family": "Семейство Paeoniaceae — Пионовые",
+      "russian_name": "Пион степной",
+      "latin_name": "Paeonia hybrida",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 374,
+      "family": "Семейство Paeoniaceae — Пионовые",
+      "russian_name": "Пион молочноцветковый",
+      "latin_name": "Paeonia lactiflora [ Paeonia albiflora ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 375,
+      "family": "Семейство Paeoniaceae — Пионовые",
+      "russian_name": "Пион Млокосевича",
+      "latin_name": "Paeonia mlokosewitschii",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 376,
+      "family": "Семейство Paeoniaceae — Пионовые",
+      "russian_name": "Пион обратнояйцевидный [Пион горный]",
+      "latin_name": "Paeonia obovata [ Paeonia oreogeton ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3 или 2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 377,
+      "family": "Семейство Paeoniaceae — Пионовые",
+      "russian_name": "Пион тонколистный",
+      "latin_name": "Paeonia tenuifolia [ Paeonia bibersteiniana , Paeonia lithophila , Paeonia carthalinica ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "БУ близок к А2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 378,
+      "family": "Семейство Paeoniaceae — Пионовые",
+      "russian_name": "Пион Виттманна",
+      "latin_name": "Paeonia wittmanniana [ Paeonia daurica subsp. wittmanniana ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "1",
+      "iucn_status": "У B1bc(i, iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 379,
+      "family": "Семейство Papaveraceae — Маковые",
+      "russian_name": "Адлумия азиатская",
+      "latin_name": "Adlumia asiatica",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 380,
+      "family": "Семейство Papaveraceae — Маковые",
+      "russian_name": "Хохлатка Бунге",
+      "latin_name": "Corydalis bungeana",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 381,
+      "family": "Семейство Papaveraceae — Маковые",
+      "russian_name": "Хохлатка таркинская",
+      "latin_name": "Corydalis tarkiensis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 382,
+      "family": "Семейство Papaveraceae — Маковые",
+      "russian_name": "Мачок жёлтый",
+      "latin_name": "Glaucium flavum",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 383,
+      "family": "Семейство Papaveraceae — Маковые",
+      "russian_name": "Мак прицветниковый",
+      "latin_name": "Papaver bracteatum",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И A2abc",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 384,
+      "family": "Семейство Papaveraceae — Маковые",
+      "russian_name": "Мак Даля",
+      "latin_name": "Papaver dahlianum subsp. dahlianum [ Papaver lujaurense ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "—",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 385,
+      "family": "Семейство Papaveraceae — Маковые",
+      "russian_name": "Мак лапландский",
+      "latin_name": "Papaver lapponicum subsp. lapponicum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 386,
+      "family": "Семейство Papaveraceae — Маковые",
+      "russian_name": "Мак Лизы",
+      "latin_name": "Papaver lisae [ Oreomecon lisae ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 387,
+      "family": "Семейство Papaveraceae — Маковые",
+      "russian_name": "Мак Уолпола [Мак Уэлпола]",
+      "latin_name": "Papaver walpolei",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 388,
+      "family": "Семейство Phyllanthaceae — Филлантовые",
+      "russian_name": "Лептопус колхидский",
+      "latin_name": "Leptopus colchicus",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 389,
+      "family": "Семейство Plantaginaceae — Подорожниковые",
+      "russian_name": "Наперстянка жилковатая",
+      "latin_name": "Digitalis nervosa",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР B2ab(iii, v), C2a(ii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 390,
+      "family": "Семейство Plantaginaceae — Подорожниковые",
+      "russian_name": "Шаровница точечная",
+      "latin_name": "Globularia punctata",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У А4с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 391,
+      "family": "Семейство Plantaginaceae — Подорожниковые",
+      "russian_name": "Шаровница волосоцветковая",
+      "latin_name": "Globularia trichosantha",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 392,
+      "family": "Семейство Plantaginaceae — Подорожниковые",
+      "russian_name": "Льнянка волжская",
+      "latin_name": "Linaria volgensis",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У D1+2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 393,
+      "family": "Семейство Plantaginaceae — Подорожниковые",
+      "russian_name": "Прибрежница одноцветковая",
+      "latin_name": "Littorella uniflora",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 394,
+      "family": "Семейство Plantaginaceae — Подорожниковые",
+      "russian_name": "Вероника богосская",
+      "latin_name": "Veronica bogosensis",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(ii, iii), C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 395,
+      "family": "Семейство Plantaginaceae — Подорожниковые",
+      "russian_name": "Вероника нителистная",
+      "latin_name": "Veronica filifolia",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 396,
+      "family": "Семейство Plantaginaceae — Подорожниковые",
+      "russian_name": "Вероника понтийская",
+      "latin_name": "Veronica pontica [ Paederotella pontica ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У B2ab(ii, iii, iv), C2а(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 397,
+      "family": "Семейство Plantaginaceae — Подорожниковые",
+      "russian_name": "Вероника саянская",
+      "latin_name": "Veronica sajanensis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 398,
+      "family": "Семейство Plumbaginaceae — Свинчатковые",
+      "russian_name": "Армерия обыкновенная",
+      "latin_name": "Armeria vulgaris [ Armeria elongata , Armeria intermedia ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 399,
+      "family": "Семейство Plumbaginaceae — Свинчатковые",
+      "russian_name": "Углостебельник красивопучковый",
+      "latin_name": "Goniolimon callicomum",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "И С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 400,
+      "family": "Семейство Plumbaginaceae — Свинчатковые",
+      "russian_name": "Кермековидка Оверина",
+      "latin_name": "Limoniopsis owerinii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 401,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Влагалищецветник маленький",
+      "latin_name": "Coleanthus subtilis",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ac(iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 402,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Луговик Турчанинова",
+      "latin_name": "Deschampsia turczaninowii",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 403,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Двутычинница двутычинковая",
+      "latin_name": "Diandrochloa diarrhena",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У A4c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 404,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Двуколосница незамеченная",
+      "latin_name": "Dimeria neglecta",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 405,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Пырей ковылелистный",
+      "latin_name": "Elytrigia stipifolia",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У А4с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 406,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Овсяница баргузинская",
+      "latin_name": "Festuca bargusinensis",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 407,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Овсяница Сомье",
+      "latin_name": "Festuca sommieri",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 408,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Тонконог Караваева",
+      "latin_name": "Koeleria karavajevii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 409,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Ломкоколосник дагестанский",
+      "latin_name": "Psathyrostachys dagestanica",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 410,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Ломкоколосник скальный",
+      "latin_name": "Psathyrostachys rupestris",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "БУ близок к С2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 411,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Рожь Куприянова",
+      "latin_name": "Secale kuprijanovii [ Secale montanum subsp. kuprijanovii ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 412,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Ковыль родственный",
+      "latin_name": "Stipa consanguinea",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 413,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Ковыль опушённолистный",
+      "latin_name": "Stipa dasyphylla",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A4c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 414,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Ковыль красивейший",
+      "latin_name": "Stipa pulcherrima",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к А3с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 415,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Ковыль Сырейщикова",
+      "latin_name": "Stipa syreistschikowii",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 416,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Ковыль Залесского",
+      "latin_name": "Stipa zalesskii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к А3с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 417,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Трёхбородник китайский",
+      "latin_name": "Tripogon chinensis",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 418,
+      "family": "Семейство Poaceae ( Gramineae ) — Злаки (Мятликовые)",
+      "russian_name": "Цингерия Биберштейна",
+      "latin_name": "Zingeria biebersteiniana [ Colpodium biebersteinianum ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У А3с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 419,
+      "family": "Семейство Polygonaceae — Гречишные",
+      "russian_name": "Кёнигия аляскинская [Горец аляскинский]",
+      "latin_name": "Koenigia alaskana [ Polygonum alaskanum , Aconogonоn alaskanum ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D1",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 420,
+      "family": "Семейство Polygonaceae — Гречишные",
+      "russian_name": "Горец амгинский",
+      "latin_name": "Polygonum amgense [ Aconogonоn amgense ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 421,
+      "family": "Семейство Primulaceae — Первоцветные",
+      "russian_name": "Проломник Козо-Полянского",
+      "latin_name": "Androsace koso-poljanskii [ Androsace villosa subsp. koso-poljanskii ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У А4с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 422,
+      "family": "Семейство Primulaceae — Первоцветные",
+      "russian_name": "Цикламен коский [Цикламен кавказский]",
+      "latin_name": "Cyclamen coum s. l. [ Cyclamen coum subsp. caucasicum ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к В2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 423,
+      "family": "Семейство Primulaceae — Первоцветные",
+      "russian_name": "Первоцвет большой [Срединския большая]",
+      "latin_name": "Primula grandis [ Sredinskya grandis ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "3",
+      "iucn_status": "И A4abc, B2ab(i, ii, iii, iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 424,
+      "family": "Семейство Primulaceae — Первоцветные",
+      "russian_name": "Первоцвет Юлии",
+      "latin_name": "Primula juliae",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У B1ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 425,
+      "family": "Семейство Primulaceae — Первоцветные",
+      "russian_name": "Первоцвет перистый",
+      "latin_name": "Primula pinnata",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 426,
+      "family": "Семейство Primulaceae — Первоцветные",
+      "russian_name": "Первоцвет почколистный",
+      "latin_name": "Primula renifolia",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2, С2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 427,
+      "family": "Семейство Primulaceae — Первоцветные",
+      "russian_name": "Первоцвет сахалинский",
+      "latin_name": "Primula sachalinensis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 428,
+      "family": "Семейство Primulaceae — Первоцветные",
+      "russian_name": "Первоцвет чукотский",
+      "latin_name": "Primula tschuktschorum [ Primula beringensis ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к В2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 429,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Борец двухцветковый",
+      "latin_name": "Aconitum biflorum",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 430,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Борец обманчивый",
+      "latin_name": "Aconitum decipiens",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 431,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Борец Флёрова",
+      "latin_name": "Aconitum flerovii",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 432,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Борец саянский",
+      "latin_name": "Aconitum sajanense",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 433,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Борец тангутский",
+      "latin_name": "Aconitum tanguticum",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 434,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Ветреник байкальский [Ветреница байкальская]",
+      "latin_name": "Anemonastrum baicalense [ Anemone baicalensis ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к В2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 435,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Ветреничка нежная [Ветреница нежная]",
+      "latin_name": "Anemonoides blanda [ Anemone blanda ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 436,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Ветреничка уральская",
+      "latin_name": "Anemonoides uralensis [ Anemone uralensis ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "У А2с",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 437,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Живокость пунцовая",
+      "latin_name": "Delphinium puniceum",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И A2ac",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 438,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Прострел цельнолистный [Миякея цельнолистная]",
+      "latin_name": "Pulsatilla integrifolia [ Miyakea integrifolia ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "1",
+      "iucn_status": "У B2ab(iii, iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 439,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Прострел магаданский",
+      "latin_name": "Pulsatilla magadanensis",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У В2аb(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 440,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Прострел луговой",
+      "latin_name": "Pulsatilla pratensis s. l. [ Pulsatilla bohemica , Pulsatilla nigricans , Pulsatilla ucrainica ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A4cd",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 441,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Прострел весенний",
+      "latin_name": "Pulsatilla vernalis",
+      "rarity_status": "1",
+      "rarity_status_2008": "2",
+      "iucn_status": "КР A4c",
+      "conservation_priority": "I"
+    },
+    {
+      "number": 442,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Прострел обыкновенный",
+      "latin_name": "Pulsatilla vulgaris",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР A2abc, B2ab(iii, v)",
+      "conservation_priority": "I"
+    },
+    {
+      "number": 443,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Лютик ледяной [Беквития ледяная]",
+      "latin_name": "Ranunculus glacialis [ Beckwithia glacialis ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A4c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 444,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Лютик Елены",
+      "latin_name": "Ranunculus helenae",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 445,
+      "family": "Семейство Ranunculaceae — Лютиковые",
+      "russian_name": "Лютик саянский",
+      "latin_name": "Ranunculus sajanensis",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 446,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Манжетка альпийская",
+      "latin_name": "Alchemilla alpina",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 447,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Миндаль черешковый",
+      "latin_name": "Amygdalus pedunculata [ Prunus pedunculata ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A2cd, B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 448,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Абрикос маньчжурский",
+      "latin_name": "Armeniaca mandshurica [ Prunus mandshurica ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 449,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Кизильник киноварнокрасный",
+      "latin_name": "Cotoneaster cinnabarinus",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У A4c",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 450,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Боярышник Поярковой",
+      "latin_name": "Crataegus pojarkovae",
+      "rarity_status": "1",
+      "rarity_status_2008": "—",
+      "iucn_status": "КР B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 451,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Экзохорда пильчатолистная",
+      "latin_name": "Exochorda serratifolia",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 452,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Пентактина Шлотгауэр",
+      "latin_name": "Pentactina schlothauerae [ Spiraea schlothgauerae ]",
+      "rarity_status": "2",
+      "rarity_status_2008": "—",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 453,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Лапчатка Эверсманна",
+      "latin_name": "Potentilla eversmanniana",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(iii, iv)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 454,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Лапчатка Толля",
+      "latin_name": "Potentilla tollii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 455,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Лапчатка волжская",
+      "latin_name": "Potentilla volgarica",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B1ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 456,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Принсепия китайская",
+      "latin_name": "Prinsepia sinensis",
+      "rarity_status": "2",
+      "rarity_status_2008": "2",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 457,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Кровохлёбка великолепная",
+      "latin_name": "Sanguisorba magnifica",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 458,
+      "family": "Семейство Rosaceae — Розовые (Розоцветные)",
+      "russian_name": "Рябинокизильник Позднякова",
+      "latin_name": "Sorbocotoneaster ×pozdnjakovii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D1",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 459,
+      "family": "Семейство Salicaceae — Ивовые",
+      "russian_name": "Ива Гордеева",
+      "latin_name": "Salix gordejevii",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 460,
+      "family": "Семейство Sapindaceae — Сапиндовые",
+      "russian_name": "Клён японский",
+      "latin_name": "Acer japonicum",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР C2a(ii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 461,
+      "family": "Семейство Saxifragaceae — Камнеломковые",
+      "russian_name": "Селезёночник Дежнёва",
+      "latin_name": "Chrysosplenium rimosum subsp. dezhnevii [ Chrysosplenium dezhnevii ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 462,
+      "family": "Семейство Saxifragaceae — Камнеломковые",
+      "russian_name": "Камнеломка колончатая",
+      "latin_name": "Saxifraga columnaris",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 463,
+      "family": "Семейство Saxifragaceae — Камнеломковые",
+      "russian_name": "Камнеломка Динника",
+      "latin_name": "Saxifraga dinnikii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 464,
+      "family": "Семейство Saxifragaceae — Камнеломковые",
+      "russian_name": "Камнеломка Коржинского",
+      "latin_name": "Saxifraga korshinskii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У А1bc",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 465,
+      "family": "Семейство Saxifragaceae — Камнеломковые",
+      "russian_name": "Камнеломка молочная",
+      "latin_name": "Saxifraga lactea",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 466,
+      "family": "Семейство Scrophulariaceae — Норичниковые",
+      "russian_name": "Норичник меловой",
+      "latin_name": "Scrophularia cretacea [ Scrophularia sareptana ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к A4",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 467,
+      "family": "Семейство Scrophulariaceae — Норичниковые",
+      "russian_name": "Норичник тонкий",
+      "latin_name": "Scrophularia exilis",
+      "rarity_status": "3",
+      "rarity_status_2008": "—",
+      "iucn_status": "У C2a(i), D2",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 468,
+      "family": "Семейство Solanaceae — Пасленовые",
+      "russian_name": "Красавка белладонна",
+      "latin_name": "Atropa bella-donna [ Atropa caucasica ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "2",
+      "iucn_status": "У A2d, B1bc(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 469,
+      "family": "Семейство Staphyleaceae — Клекачковые",
+      "russian_name": "Клекачка колхидская",
+      "latin_name": "Staphylea colchica",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к B1",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 470,
+      "family": "Семейство Thymelaeaceae — Волчниковые",
+      "russian_name": "Волчник баксанский",
+      "latin_name": "Daphne baksanica",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "КР С2a(i)",
+      "conservation_priority": "I"
+    },
+    {
+      "number": 471,
+      "family": "Семейство Thymelaeaceae — Волчниковые",
+      "russian_name": "Волчник боровой",
+      "latin_name": "Daphne cneorum [ Daphne julia ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 472,
+      "family": "Семейство Thymelaeaceae — Волчниковые",
+      "russian_name": "Волчник Софии [Волчник алтайский]",
+      "latin_name": "Daphne sophia [ Daphne altaica ]",
+      "rarity_status": "1",
+      "rarity_status_2008": "0",
+      "iucn_status": "КР B2ab(iii)",
+      "conservation_priority": "II"
+    },
+    {
+      "number": 473,
+      "family": "Семейство Thymelaeaceae — Волчниковые",
+      "russian_name": "Двучленник алтайский [Стеллеропсис алтайский]",
+      "latin_name": "Diarthron altaicum [ Stelleropsis altaica ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 474,
+      "family": "Семейство Thymelaeaceae — Волчниковые",
+      "russian_name": "Двучленник кавказский [Стеллеропсис кавказский]",
+      "latin_name": "Diarthron caucasicum [ Stelleropsis caucasica ]",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 475,
+      "family": "Семейство Vibunaceae — Калиновые",
+      "russian_name": "Калина Райта",
+      "latin_name": "Viburnum wrightii",
+      "rarity_status": "3",
+      "rarity_status_2008": "3",
+      "iucn_status": "БУ близок к C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 476,
+      "family": "Семейство Violaceae — Фиалковые",
+      "russian_name": "Фиалка надрезанная",
+      "latin_name": "Viola incisa",
+      "rarity_status": "1",
+      "rarity_status_2008": "1",
+      "iucn_status": "И B2ab(iii)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 477,
+      "family": "Семейство Vitaceae — Виноградовые",
+      "russian_name": "Виноградовник японский",
+      "latin_name": "Ampelopsis japonica",
+      "rarity_status": "2",
+      "rarity_status_2008": "1",
+      "iucn_status": "У C2a(i)",
+      "conservation_priority": "III"
+    },
+    {
+      "number": 478,
+      "family": "Семейство Vitaceae — Виноградовые",
+      "russian_name": "Девичий виноград триостренный",
+      "latin_name": "Parthenocissus tricuspidata",
+      "rarity_status": "2",
+      "rarity_status_2008": "1",
+      "iucn_status": "У С2a(i)",
+      "conservation_priority": "III"
+    }
+  ],
+  "meta": {
+    "title": "Покрытосеменные растения Красной книги России - Free Download",
+    "description": "Покрытосеменные растения, занесённые в Красную книгу России: семейство, русское и латинское название, статус редкости, статус по шкале МСОП и приоритет охраны. Contains 478 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Покрытосеменные растения Красной книги России | ListBase",
+    "seo_description": "Download Покрытосеменные растения Красной книги России — 478 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 478 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-19T02:18:45.432Z",
-  "total_datasets": 623,
-  "total_records": 231642,
+  "generated": "2026-12-20T02:19:44.480Z",
+  "total_datasets": 624,
+  "total_records": 232120,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -13961,6 +13961,35 @@
         "xlsx": {
           "name": "ru-nobelevskie-laureaty_RU.xlsx",
           "size": 9281
+        }
+      }
+    },
+    {
+      "id": "ru-pokrytosemennye-krasnoy-knigi-rossii",
+      "name": "Покрытосеменные растения Красной книги России",
+      "category": "science",
+      "record_count": 478,
+      "columns": [
+        "number",
+        "family",
+        "russian_name",
+        "latin_name",
+        "rarity_status",
+        "rarity_status_2008",
+        "iucn_status",
+        "conservation_priority"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 179887,
+      "files": {
+        "csv": {
+          "name": "ru-pokrytosemennye-krasnoy-knigi-rossii_RU.csv",
+          "size": 84340
+        },
+        "xlsx": {
+          "name": "ru-pokrytosemennye-krasnoy-knigi-rossii_RU.xlsx",
+          "size": 38704
         }
       }
     },
