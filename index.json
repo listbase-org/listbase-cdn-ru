@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-20T02:19:44.480Z",
-  "total_datasets": 624,
-  "total_records": 232120,
+  "generated": "2026-12-20T02:19:53.979Z",
+  "total_datasets": 625,
+  "total_records": 232209,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -13910,6 +13910,31 @@
         "xlsx": {
           "name": "ru-ledniki_RU.xlsx",
           "size": 12644
+        }
+      }
+    },
+    {
+      "id": "ru-mlekopitayushchie-krasnoy-knigi-rossii",
+      "name": "Млекопитающие Красной книги России",
+      "category": "science",
+      "record_count": 89,
+      "columns": [
+        "order",
+        "family",
+        "russian_name",
+        "latin_name"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 18762,
+      "files": {
+        "csv": {
+          "name": "ru-mlekopitayushchie-krasnoy-knigi-rossii_RU.csv",
+          "size": 9143
+        },
+        "xlsx": {
+          "name": "ru-mlekopitayushchie-krasnoy-knigi-rossii_RU.xlsx",
+          "size": 10377
         }
       }
     },

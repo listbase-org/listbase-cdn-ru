@@ -1,0 +1,580 @@
+{
+  "id": "ru-mlekopitayushchie-krasnoy-knigi-rossii",
+  "name": "Млекопитающие Красной книги России",
+  "title": "Млекопитающие Красной книги России",
+  "description": "Млекопитающие, занесённые в Красную книгу России, по отрядам и семействам, с русским и латинским названием.",
+  "category": "science",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 89,
+  "columns": [
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "string"
+    },
+    {
+      "key": "family",
+      "label": "Family",
+      "type": "string"
+    },
+    {
+      "key": "russian_name",
+      "label": "Russian Name",
+      "type": "string"
+    },
+    {
+      "key": "latin_name",
+      "label": "Latin Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "order": "Насекомоядные",
+      "family": "",
+      "russian_name": "Русская выхухоль",
+      "latin_name": "Desmana moschata"
+    },
+    {
+      "order": "Насекомоядные",
+      "family": "",
+      "russian_name": "Кавказская выхухоль",
+      "latin_name": ""
+    },
+    {
+      "order": "Насекомоядные",
+      "family": "",
+      "russian_name": "Малая бурозубка",
+      "latin_name": "Sorex minutus"
+    },
+    {
+      "order": "Насекомоядные",
+      "family": "",
+      "russian_name": "Гигантская бурозубка",
+      "latin_name": ""
+    },
+    {
+      "order": "Насекомоядные",
+      "family": "",
+      "russian_name": "Уссурийская бурозубка",
+      "latin_name": ""
+    },
+    {
+      "order": "Насекомоядные",
+      "family": "",
+      "russian_name": "Тяньшаньская бурозубка",
+      "latin_name": ""
+    },
+    {
+      "order": "Насекомоядные",
+      "family": "",
+      "russian_name": "Малая белозубка",
+      "latin_name": ""
+    },
+    {
+      "order": "Рукокрылые",
+      "family": "",
+      "russian_name": "Подковонос Мегели",
+      "latin_name": "Rhinolophus mehelyi"
+    },
+    {
+      "order": "Рукокрылые",
+      "family": "",
+      "russian_name": "Южный подковонос",
+      "latin_name": "Rhinolophus euryale"
+    },
+    {
+      "order": "Рукокрылые",
+      "family": "",
+      "russian_name": "Малый подковонос",
+      "latin_name": "Rhinolophus hipposideros"
+    },
+    {
+      "order": "Рукокрылые",
+      "family": "",
+      "russian_name": "Большой подковонос",
+      "latin_name": "Rhinolophus ferrumequinum"
+    },
+    {
+      "order": "Рукокрылые",
+      "family": "",
+      "russian_name": "Обыкновенный длиннокрыл",
+      "latin_name": "Miniopterus schreibersi"
+    },
+    {
+      "order": "Рукокрылые",
+      "family": "",
+      "russian_name": "Восточный длиннокрыл",
+      "latin_name": "Miniopterus fuliginosus"
+    },
+    {
+      "order": "Рукокрылые",
+      "family": "",
+      "russian_name": "Остроухая ночница",
+      "latin_name": "Myotis blythi"
+    },
+    {
+      "order": "Рукокрылые",
+      "family": "",
+      "russian_name": "Трехцветная ночница",
+      "latin_name": "Myotis emarginatus"
+    },
+    {
+      "order": "Рукокрылые",
+      "family": "",
+      "russian_name": "Европейская широкоушка",
+      "latin_name": "Barbastella barbastellus"
+    },
+    {
+      "order": "Грызуны",
+      "family": "",
+      "russian_name": "Тарбаган",
+      "latin_name": "Marmota sibirica"
+    },
+    {
+      "order": "Грызуны",
+      "family": "",
+      "russian_name": "Черношапочный сурок, прибайкальский подвид",
+      "latin_name": "Marmota camtschatica"
+    },
+    {
+      "order": "Грызуны",
+      "family": "",
+      "russian_name": "Черношапочный сурок, камчатский подвид",
+      "latin_name": "Marmota camtschatica"
+    },
+    {
+      "order": "Грызуны",
+      "family": "",
+      "russian_name": "Речной бобр, западносибирский подвид",
+      "latin_name": "Castor fiber"
+    },
+    {
+      "order": "Грызуны",
+      "family": "",
+      "russian_name": "Речной бобр, тувинский подвид",
+      "latin_name": "Castor fiber"
+    },
+    {
+      "order": "Грызуны",
+      "family": "",
+      "russian_name": "Ханкайский цокор",
+      "latin_name": "Myospalax epsilanus"
+    },
+    {
+      "order": "Грызуны",
+      "family": "",
+      "russian_name": "Слепыш гигантский",
+      "latin_name": "Spalax giganteus"
+    },
+    {
+      "order": "Грызуны",
+      "family": "",
+      "russian_name": "Обыкновенный хомяк",
+      "latin_name": "Cricetus cricetus"
+    },
+    {
+      "order": "Грызуны",
+      "family": "",
+      "russian_name": "Крапчатый суслик",
+      "latin_name": "Spermophilus suslicus"
+    },
+    {
+      "order": "Грызуны",
+      "family": "",
+      "russian_name": "Индийский дикобраз",
+      "latin_name": "Hystrix indica"
+    },
+    {
+      "order": "Хищные",
+      "family": "Псовые",
+      "russian_name": "Медновский песец",
+      "latin_name": "Alopex lagopus"
+    },
+    {
+      "order": "Хищные",
+      "family": "Псовые",
+      "russian_name": "Берингийский песец",
+      "latin_name": "Alopex lagopus"
+    },
+    {
+      "order": "Хищные",
+      "family": "Псовые",
+      "russian_name": "Красный волк",
+      "latin_name": "Cuon alpinus"
+    },
+    {
+      "order": "Хищные",
+      "family": "Медвежьи",
+      "russian_name": "Белый медведь",
+      "latin_name": "Ursus maritimus"
+    },
+    {
+      "order": "Хищные",
+      "family": "Куньи",
+      "russian_name": "Кавказская европейская норка",
+      "latin_name": "Mustela lutreola turovi"
+    },
+    {
+      "order": "Хищные",
+      "family": "Куньи",
+      "russian_name": "Перевязка",
+      "latin_name": "Vormela peregusna"
+    },
+    {
+      "order": "Хищные",
+      "family": "Куньи",
+      "russian_name": "Кавказская выдра",
+      "latin_name": "Lutra lutra"
+    },
+    {
+      "order": "Хищные",
+      "family": "Куньи",
+      "russian_name": "Калан",
+      "latin_name": "Enhydra lutris"
+    },
+    {
+      "order": "Хищные",
+      "family": "Кошачьи",
+      "russian_name": "Кавказская лесная кошка",
+      "latin_name": "Felis silvestris caucasica"
+    },
+    {
+      "order": "Хищные",
+      "family": "Кошачьи",
+      "russian_name": "Кавказский камышовый кот",
+      "latin_name": "Felis chaus"
+    },
+    {
+      "order": "Хищные",
+      "family": "Кошачьи",
+      "russian_name": "Манул",
+      "latin_name": "Otocolobus manul"
+    },
+    {
+      "order": "Хищные",
+      "family": "Кошачьи",
+      "russian_name": "Амурский тигр",
+      "latin_name": "Panthera tigris altaica"
+    },
+    {
+      "order": "Хищные",
+      "family": "Кошачьи",
+      "russian_name": "Дальневосточный леопард",
+      "latin_name": "Panthera pardus orientalis"
+    },
+    {
+      "order": "Хищные",
+      "family": "Кошачьи",
+      "russian_name": "Переднеазиатский леопард",
+      "latin_name": "Panthera pardus ciscaucasica"
+    },
+    {
+      "order": "Хищные",
+      "family": "Кошачьи",
+      "russian_name": "Снежный барс",
+      "latin_name": "Panthera uncia"
+    },
+    {
+      "order": "Хищные",
+      "family": "Гиеновые",
+      "russian_name": "Полосатая гиена",
+      "latin_name": "Hyaena hyaena"
+    },
+    {
+      "order": "Хищные",
+      "family": "Ластоногие",
+      "russian_name": "Сивуч",
+      "latin_name": "Eumetopias jubatus"
+    },
+    {
+      "order": "Хищные",
+      "family": "Ластоногие",
+      "russian_name": "Морж, атлантический подвид",
+      "latin_name": "Odobenus rosmarus"
+    },
+    {
+      "order": "Хищные",
+      "family": "Ластоногие",
+      "russian_name": "Морж, лаптевский подвид",
+      "latin_name": "Odobenus rosmarus"
+    },
+    {
+      "order": "Хищные",
+      "family": "Ластоногие",
+      "russian_name": "Обыкновенный тюлень, европейский подвид",
+      "latin_name": "Phoca vitulina"
+    },
+    {
+      "order": "Хищные",
+      "family": "Ластоногие",
+      "russian_name": "Обыкновенный тюлень, курильский подвид",
+      "latin_name": ""
+    },
+    {
+      "order": "Хищные",
+      "family": "Ластоногие",
+      "russian_name": "Кольчатая нерпа, балтийский подвид",
+      "latin_name": "Phoca hispida"
+    },
+    {
+      "order": "Хищные",
+      "family": "Ластоногие",
+      "russian_name": "Кольчатая нерпа, ладожский подвид",
+      "latin_name": "Phoca hispida"
+    },
+    {
+      "order": "Хищные",
+      "family": "Ластоногие",
+      "russian_name": "Каспийский тюлень",
+      "latin_name": "Phoca caspica"
+    },
+    {
+      "order": "Хищные",
+      "family": "Ластоногие",
+      "russian_name": "Серый тюлень, балтийский подвид",
+      "latin_name": "Halichoerus grypus"
+    },
+    {
+      "order": "Хищные",
+      "family": "Ластоногие",
+      "russian_name": "Тюлень-монах",
+      "latin_name": "Monachus monachus"
+    },
+    {
+      "order": "Непарнокопытные",
+      "family": "",
+      "russian_name": "Лошадь Пржевальского",
+      "latin_name": "Equus przewalskii"
+    },
+    {
+      "order": "Непарнокопытные",
+      "family": "",
+      "russian_name": "Кулан",
+      "latin_name": "Equus hemionus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Сахалинская кабарга",
+      "latin_name": "Moschus moschiferus sachalinensis"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Северный олень, европейский подвид",
+      "latin_name": "Rangifer tarandus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Северный олень, сибирский лесной подвид",
+      "latin_name": "Rangifer tarandus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Северный олень, охотский подвид",
+      "latin_name": "Rangifer tarandus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Северный олень, новоземельский подвид",
+      "latin_name": "Rangifer tarandus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Зубр",
+      "latin_name": "Bison bonasus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Дзерен",
+      "latin_name": "Procapra gutturosa"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Сайгак",
+      "latin_name": "Saiga tatarica"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Амурский горал",
+      "latin_name": "Nemorhaedus caudatus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Безоаровый козёл",
+      "latin_name": "Capra aegagrus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Сибирский горный козёл",
+      "latin_name": "Capra sibirica"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Алтайский горный баран",
+      "latin_name": "Ovis ammon"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Снежный баран, путоранский подвид",
+      "latin_name": "Ovis nivicola"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Снежный баран, кодарский подвид",
+      "latin_name": "Ovis nivicola"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Жвачные",
+      "russian_name": "Снежный баран, якутский подвид",
+      "latin_name": "Ovis nivicola"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Атлантический белобокий дельфин",
+      "latin_name": "Lagenorhynchus acutus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Беломордый дельфин",
+      "latin_name": "Lagenorhynchus albirostris"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Черноморская афалина",
+      "latin_name": "Tursiops truncatus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Серый дельфин",
+      "latin_name": "Grampus griseus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Морская свинья, балтийский подвид",
+      "latin_name": "Phocoena phocoena"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Морская свинья, черноморский подвид",
+      "latin_name": "Phocoena phocoena"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Морская свинья, северо-тихоокеанский подвид",
+      "latin_name": "Phocoena phocoena"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Малая косатка",
+      "latin_name": "Pseudorca crassidens"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "[[Косатка",
+      "latin_name": "Orcinus orca"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Нарвал",
+      "latin_name": "Monodon monoceros"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Высоколобый бутылконос",
+      "latin_name": "Hyperoodon ampullatus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Клюворыл",
+      "latin_name": "Ziphius cavirostris"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Командорский ремнезуб",
+      "latin_name": "Mesoplodon stejnegeri"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Серый кит",
+      "latin_name": "Eschrichtius gibbosus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Гренландский кит",
+      "latin_name": "Balaena mysticetus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Японский гладкий кит",
+      "latin_name": "Eubalaena japonica"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Горбач",
+      "latin_name": "Megaptera novaeangliae"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Северный синий кит",
+      "latin_name": "Balaenoptera musculus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Северный финвал",
+      "latin_name": "Balaenoptera physalus"
+    },
+    {
+      "order": "Китопарнокопытные",
+      "family": "Китообразные",
+      "russian_name": "Сейвал",
+      "latin_name": "Balaenoptera borealis"
+    }
+  ],
+  "meta": {
+    "title": "Млекопитающие Красной книги России - Free Download",
+    "description": "Млекопитающие, занесённые в Красную книгу России, по отрядам и семействам, с русским и латинским названием. Contains 89 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Млекопитающие Красной книги России | ListBase",
+    "seo_description": "Download Млекопитающие Красной книги России — 89 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 89 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
