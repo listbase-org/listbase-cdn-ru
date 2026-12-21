@@ -1,0 +1,700 @@
+{
+  "id": "ru-lekarstvennye-rasteniya-kovalevoy",
+  "name": "Лекарственные растения из книги Н. Г. Ковалёвой «Лечение растениями»",
+  "title": "Лекарственные растения из книги Н. Г. Ковалёвой «Лечение растениями»",
+  "description": "Список лекарственных растений из книги Н. Г. Ковалёвой «Лечение растениями»: названия в книге и современные русские и научные названия.",
+  "category": "health",
+  "source": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D1%80%D0%B0%D1%81%D1%82%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8_%28%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%9A%D0%BE%D0%B2%D0%B0%D0%BB%D1%91%D0%B2%D0%BE%D0%B9%29",
+  "source_url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D1%80%D0%B0%D1%81%D1%82%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8_%28%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%9A%D0%BE%D0%B2%D0%B0%D0%BB%D1%91%D0%B2%D0%BE%D0%B9%29",
+  "updated": "2026-12",
+  "record_count": 109,
+  "columns": [
+    {
+      "key": "name_in_book",
+      "label": "Name In Book",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name_in_book",
+      "label": "Scientific Name In Book",
+      "type": "string"
+    },
+    {
+      "key": "modern_russian_name",
+      "label": "Modern Russian Name",
+      "type": "string"
+    },
+    {
+      "key": "modern_scientific_name",
+      "label": "Modern Scientific Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name_in_book": "Аир",
+      "scientific_name_in_book": "Acorus calamus L.",
+      "modern_russian_name": "Аир обыкновенный",
+      "modern_scientific_name": "Acorus calamus L."
+    },
+    {
+      "name_in_book": "Алоэ древовидное",
+      "scientific_name_in_book": "Aloe arborescens Mill.",
+      "modern_russian_name": "Алоэ древовидное",
+      "modern_scientific_name": "Aloe arborescens Mill."
+    },
+    {
+      "name_in_book": "Алтей лекарственный",
+      "scientific_name_in_book": "Althaea officinalis L.",
+      "modern_russian_name": "Алтей лекарственный",
+      "modern_scientific_name": "Althaea officinalis L."
+    },
+    {
+      "name_in_book": "Анис обыкновенный",
+      "scientific_name_in_book": "Anisum vulgare Gaertn.",
+      "modern_russian_name": "Бедренец анисовый",
+      "modern_scientific_name": "Pimpinella anisum L."
+    },
+    {
+      "name_in_book": "Арбуз",
+      "scientific_name_in_book": "Cucurbita citrullus L.",
+      "modern_russian_name": "Арбуз обыкновенный",
+      "modern_scientific_name": "Citrullus lanatus ( Thunb. ) Matsumura & Nakai"
+    },
+    {
+      "name_in_book": "Базилик мятолистный (камфорный)",
+      "scientific_name_in_book": "Ocimum menthifolium Hochst.",
+      "modern_russian_name": "Базилик мятолистный",
+      "modern_scientific_name": "Ocimum menthifolium Hochst."
+    },
+    {
+      "name_in_book": "Барбарис обыкновенный",
+      "scientific_name_in_book": "Berberis vulgaris L.",
+      "modern_russian_name": "Барбарис обыкновенный",
+      "modern_scientific_name": "Berberis vulgaris L."
+    },
+    {
+      "name_in_book": "Берёза белая",
+      "scientific_name_in_book": "Betula alba L.",
+      "modern_russian_name": "Берёза пушистая",
+      "modern_scientific_name": "Betula pubescens Ehrh."
+    },
+    {
+      "name_in_book": "Бессмертник песчаный",
+      "scientific_name_in_book": "Helichrysum arenarium ( L. ) Moench",
+      "modern_russian_name": "Бессмертник песчаный",
+      "modern_scientific_name": "Helichrysum arenarium ( L. ) Moench"
+    },
+    {
+      "name_in_book": "Боярышник кровяно-красный",
+      "scientific_name_in_book": "Crataegus sanguinea Pall.",
+      "modern_russian_name": "Боярышник кроваво-красный",
+      "modern_scientific_name": "Crataegus sanguinea Pall."
+    },
+    {
+      "name_in_book": "Брусника",
+      "scientific_name_in_book": "Vaccinium vitis-idaea L.",
+      "modern_russian_name": "Брусника",
+      "modern_scientific_name": "Vaccinium vitis-idaea L."
+    },
+    {
+      "name_in_book": "Будра плющевидная",
+      "scientific_name_in_book": "Glechoma hederacea L.",
+      "modern_russian_name": "Будра плющевидная",
+      "modern_scientific_name": "Glechoma hederacea L."
+    },
+    {
+      "name_in_book": "Буквица лекарственная",
+      "scientific_name_in_book": "Betonica officinalis L.",
+      "modern_russian_name": "Буквица лекарственная",
+      "modern_scientific_name": "Betonica officinalis L."
+    },
+    {
+      "name_in_book": "Валериана лекарственная",
+      "scientific_name_in_book": "Valeriana officinalis L.",
+      "modern_russian_name": "Валериана лекарственная",
+      "modern_scientific_name": "Valeriana officinalis L."
+    },
+    {
+      "name_in_book": "Вероника лекарственная",
+      "scientific_name_in_book": "Veronica officinalis L.",
+      "modern_russian_name": "Вероника лекарственная",
+      "modern_scientific_name": "Veronica officinalis L."
+    },
+    {
+      "name_in_book": "Виноград культурный",
+      "scientific_name_in_book": "Vitis vinifera L.",
+      "modern_russian_name": "Виноград культурный",
+      "modern_scientific_name": "Vitis vinifera L."
+    },
+    {
+      "name_in_book": "Горец почечуйный",
+      "scientific_name_in_book": "Polygonum persicaria L.",
+      "modern_russian_name": "Горец почечуйный ( Персикария пятнистая )",
+      "modern_scientific_name": "Persicaria maculosa Gray"
+    },
+    {
+      "name_in_book": "Девясил высокий",
+      "scientific_name_in_book": "Inula helenium L.",
+      "modern_russian_name": "Девясил высокий",
+      "modern_scientific_name": "Inula helenium L."
+    },
+    {
+      "name_in_book": "Донник лекарственный",
+      "scientific_name_in_book": "Melilotus officinalis ( L. ) Desr.",
+      "modern_russian_name": "Донник лекарственный",
+      "modern_scientific_name": "Melilotus officinalis ( L. ) Lam."
+    },
+    {
+      "name_in_book": "Дуб обыкновенный",
+      "scientific_name_in_book": "Quercus robur L.",
+      "modern_russian_name": "Дуб черешчатый",
+      "modern_scientific_name": "Quercus robur L."
+    },
+    {
+      "name_in_book": "Дурнишник обыкновенный",
+      "scientific_name_in_book": "Xanthium strumarium L.",
+      "modern_russian_name": "Дурнишник обыкновенный",
+      "modern_scientific_name": "Xanthium strumarium L."
+    },
+    {
+      "name_in_book": "Душица обыкновенная",
+      "scientific_name_in_book": "Origanum vulgare L.",
+      "modern_russian_name": "Душица обыкновенная",
+      "modern_scientific_name": "Origanum vulgare L."
+    },
+    {
+      "name_in_book": "Ежевика",
+      "scientific_name_in_book": "Rubus fruticosus L.",
+      "modern_russian_name": "Ежевика",
+      "modern_scientific_name": "Rubus fruticosus L."
+    },
+    {
+      "name_in_book": "Женьшень обыкновенный",
+      "scientific_name_in_book": "Panax ginseng C.A.Mey.",
+      "modern_russian_name": "Женьшень обыкновенный",
+      "modern_scientific_name": "Panax ginseng C.A.Mey."
+    },
+    {
+      "name_in_book": "Живучка мохнатая",
+      "scientific_name_in_book": "Ajuga genevensis L.",
+      "modern_russian_name": "Живучка мохнатая",
+      "modern_scientific_name": "Ajuga genevensis L."
+    },
+    {
+      "name_in_book": "Жостер слабительный",
+      "scientific_name_in_book": "Rhamnus cathartica L.",
+      "modern_russian_name": "Жостер слабительный",
+      "modern_scientific_name": "Rhamnus cathartica L."
+    },
+    {
+      "name_in_book": "Зверобой продырявленный",
+      "scientific_name_in_book": "Hypericum perforatum L.",
+      "modern_russian_name": "Зверобой продырявленный",
+      "modern_scientific_name": "Hypericum perforatum L."
+    },
+    {
+      "name_in_book": "Земляника лесная",
+      "scientific_name_in_book": "Fragaria vesca L.",
+      "modern_russian_name": "Земляника лесная",
+      "modern_scientific_name": "Fragaria vesca L."
+    },
+    {
+      "name_in_book": "Золототысячник зонтичный",
+      "scientific_name_in_book": "Centaurium umbellatum Gilib.",
+      "modern_russian_name": "Золототысячник обыкновенный",
+      "modern_scientific_name": "Centaurium erythraea Rafn"
+    },
+    {
+      "name_in_book": "Зоря лекарственная",
+      "scientific_name_in_book": "Levisticum officinalis L.",
+      "modern_russian_name": "Любисток лекарственный",
+      "modern_scientific_name": "Levisticum officinale W.D.J.Koch"
+    },
+    {
+      "name_in_book": "Иссоп лекарственный",
+      "scientific_name_in_book": "Hyssopus officinalis L.",
+      "modern_russian_name": "Иссоп лекарственный",
+      "modern_scientific_name": "Hyssopus officinalis L."
+    },
+    {
+      "name_in_book": "Календула лекарственная",
+      "scientific_name_in_book": "Calendula officinalis L.",
+      "modern_russian_name": "Календула лекарственная",
+      "modern_scientific_name": "Calendula officinalis L."
+    },
+    {
+      "name_in_book": "Калина обыкновенная",
+      "scientific_name_in_book": "Viburnum opulus L.",
+      "modern_russian_name": "Калина обыкновенная",
+      "modern_scientific_name": "Viburnum opulus L."
+    },
+    {
+      "name_in_book": "Кассия остролистная",
+      "scientific_name_in_book": "Cassia acutifolia Del.",
+      "modern_russian_name": "Сенна александрийская",
+      "modern_scientific_name": "Senna alexandrina Mill."
+    },
+    {
+      "name_in_book": "Кирказон ломоносовидный",
+      "scientific_name_in_book": "Aristolochia clematitis L.",
+      "modern_russian_name": "Кирказон ломоносовидный",
+      "modern_scientific_name": "Aristolochia clematitis L."
+    },
+    {
+      "name_in_book": "Клевер луговой",
+      "scientific_name_in_book": "Trifolium pratense L.",
+      "modern_russian_name": "Клевер луговой",
+      "modern_scientific_name": "Trifolium pratense L."
+    },
+    {
+      "name_in_book": "Клюква четырёхлепестная",
+      "scientific_name_in_book": "Oxycoccus quadripetalus Gilib.",
+      "modern_russian_name": "Клюква обыкновенная",
+      "modern_scientific_name": "Vaccinium oxycoccos L."
+    },
+    {
+      "name_in_book": "Кориандр посевной",
+      "scientific_name_in_book": "Coriandrum sativum L.",
+      "modern_russian_name": "Кориандр посевной",
+      "modern_scientific_name": "Coriandrum sativum L."
+    },
+    {
+      "name_in_book": "Коровяк скипетровидный",
+      "scientific_name_in_book": "Verbascum thapsiforme Schr.",
+      "modern_russian_name": "Коровяк высокий",
+      "modern_scientific_name": "Verbascum densiflorum Bertol."
+    },
+    {
+      "name_in_book": "Костяника каменистая",
+      "scientific_name_in_book": "Rubus saxatilis L.",
+      "modern_russian_name": "Костяника каменистая",
+      "modern_scientific_name": "Rubus saxatilis L."
+    },
+    {
+      "name_in_book": "Крапива двудомная",
+      "scientific_name_in_book": "Urtica dioica L.",
+      "modern_russian_name": "Крапива двудомная",
+      "modern_scientific_name": "Urtica dioica L."
+    },
+    {
+      "name_in_book": "Кровохлебка лекарственная",
+      "scientific_name_in_book": "Sanguisorba officinalis L.",
+      "modern_russian_name": "Кровохлёбка лекарственная",
+      "modern_scientific_name": "Sanguisorba officinalis L."
+    },
+    {
+      "name_in_book": "Крушина ольховидная",
+      "scientific_name_in_book": "Frangula alnus Mill.",
+      "modern_russian_name": "Крушина ломкая",
+      "modern_scientific_name": "Frangula alnus Mill."
+    },
+    {
+      "name_in_book": "Кукуруза обыкновенная",
+      "scientific_name_in_book": "Zea mays L.",
+      "modern_russian_name": "Кукуруза обыкновенная",
+      "modern_scientific_name": "Zea mays L."
+    },
+    {
+      "name_in_book": "Лаванда колосовая",
+      "scientific_name_in_book": "Lavandula spica L.",
+      "modern_russian_name": "Лаванда узколистная",
+      "modern_scientific_name": "Lavandula angustifolia Mill."
+    },
+    {
+      "name_in_book": "Ламинария сахаристая (морская капуста)",
+      "scientific_name_in_book": "Laminaria saccharina ( L. ) Lamour",
+      "modern_russian_name": "Ламинария сахаристая (морская капуста)",
+      "modern_scientific_name": "Laminaria saccharina ( L. ) J.V.Lamour."
+    },
+    {
+      "name_in_book": "Ландыш майский",
+      "scientific_name_in_book": "Convallaria majalis L.",
+      "modern_russian_name": "Ландыш майский",
+      "modern_scientific_name": "Convallaria majalis L."
+    },
+    {
+      "name_in_book": "Лапчатка прямостоячая",
+      "scientific_name_in_book": "Potentilla tormentilla Neck.",
+      "modern_russian_name": "Лапчатка прямостоячая",
+      "modern_scientific_name": "Potentilla erecta ( L. ) Raeusch."
+    },
+    {
+      "name_in_book": "Лен посевной",
+      "scientific_name_in_book": "Linum usitatissimum L.",
+      "modern_russian_name": "Лён обыкновенный",
+      "modern_scientific_name": "Linum usitatissimum L."
+    },
+    {
+      "name_in_book": "Лимон",
+      "scientific_name_in_book": "Citrus limon Burm.",
+      "modern_russian_name": "Лимон",
+      "modern_scientific_name": "Citrus ×limon ( L. ) Burm.f."
+    },
+    {
+      "name_in_book": "Липа сердцевидная",
+      "scientific_name_in_book": "Tilia cordata Mill.",
+      "modern_russian_name": "Липа сердцевидная",
+      "modern_scientific_name": "Tilia cordata Mill."
+    },
+    {
+      "name_in_book": "Лопух большой",
+      "scientific_name_in_book": "Arctium lappa L.",
+      "modern_russian_name": "Лопух большой",
+      "modern_scientific_name": "Arctium lappa L."
+    },
+    {
+      "name_in_book": "Лук репчатый",
+      "scientific_name_in_book": "Allium cepa L.",
+      "modern_russian_name": "Лук репчатый",
+      "modern_scientific_name": "Allium cepa L."
+    },
+    {
+      "name_in_book": "Лук-чеснок",
+      "scientific_name_in_book": "Allium sativum L.",
+      "modern_russian_name": "Чеснок",
+      "modern_scientific_name": "Allium sativum L."
+    },
+    {
+      "name_in_book": "Малина обыкновенная",
+      "scientific_name_in_book": "Rubus idaeus L.",
+      "modern_russian_name": "Малина обыкновенная",
+      "modern_scientific_name": "Rubus idaeus L."
+    },
+    {
+      "name_in_book": "Мать-и-мачеха обыкновенная",
+      "scientific_name_in_book": "Tussilago farfara L.",
+      "modern_russian_name": "Мать-и-мачеха обыкновенная",
+      "modern_scientific_name": "Tussilago farfara L."
+    },
+    {
+      "name_in_book": "Медуница лекарственная",
+      "scientific_name_in_book": "Pulmonaria officinalis L.",
+      "modern_russian_name": "Медуница лекарственная",
+      "modern_scientific_name": "Pulmonaria officinalis L."
+    },
+    {
+      "name_in_book": "Мелисса лекарственная",
+      "scientific_name_in_book": "Melissa officinalis L.",
+      "modern_russian_name": "Мелисса лекарственная",
+      "modern_scientific_name": "Melissa officinalis L."
+    },
+    {
+      "name_in_book": "Можжевельник обыкновенный",
+      "scientific_name_in_book": "Juniperus communis L.",
+      "modern_russian_name": "Можжевельник обыкновенный",
+      "modern_scientific_name": "Juniperus communis L."
+    },
+    {
+      "name_in_book": "Мордовник обыкновенный",
+      "scientific_name_in_book": "Echinops ritro L.",
+      "modern_russian_name": "Мордовник обыкновенный",
+      "modern_scientific_name": "Echinops ritro L."
+    },
+    {
+      "name_in_book": "Мята перечная",
+      "scientific_name_in_book": "Mentha piperita L.",
+      "modern_russian_name": "Мята перечная",
+      "modern_scientific_name": "Mentha ×piperita L."
+    },
+    {
+      "name_in_book": "Одуванчик лекарственный",
+      "scientific_name_in_book": "Taraxacum officinale Web.",
+      "modern_russian_name": "Одуванчик лекарственный",
+      "modern_scientific_name": "Taraxacum officinale F.H.Wigg."
+    },
+    {
+      "name_in_book": "Осока песчаная",
+      "scientific_name_in_book": "Carex arenaria L.",
+      "modern_russian_name": "Осока песчаная",
+      "modern_scientific_name": "Carex arenaria L."
+    },
+    {
+      "name_in_book": "Пармелия",
+      "scientific_name_in_book": "Parmelia vagans Nyl.",
+      "modern_russian_name": "Пармелия блуждающая",
+      "modern_scientific_name": "Parmelia vagans Nyl."
+    },
+    {
+      "name_in_book": "Паслен черный",
+      "scientific_name_in_book": "Solanum nigrum L.",
+      "modern_russian_name": "Паслён чёрный",
+      "modern_scientific_name": "Solanum nigrum L."
+    },
+    {
+      "name_in_book": "Пастушья сумка обыкновенная",
+      "scientific_name_in_book": "Capsella bursa-pastoris ( L. ) Medik.",
+      "modern_russian_name": "Пастушья сумка обыкновенная",
+      "modern_scientific_name": "Capsella bursa-pastoris ( L. ) Medik."
+    },
+    {
+      "name_in_book": "Пижма обыкновенная",
+      "scientific_name_in_book": "Tanacetum vulgare L.",
+      "modern_russian_name": "Пижма обыкновенная",
+      "modern_scientific_name": "Tanacetum vulgare L."
+    },
+    {
+      "name_in_book": "Подорожник большой",
+      "scientific_name_in_book": "Plantago major L.",
+      "modern_russian_name": "Подорожник большой",
+      "modern_scientific_name": "Plantago major L."
+    },
+    {
+      "name_in_book": "Подсолнечник однолетний",
+      "scientific_name_in_book": "Helianthus annuus L. s. l.",
+      "modern_russian_name": "Подсолнечник однолетний",
+      "modern_scientific_name": "Helianthus annuus L."
+    },
+    {
+      "name_in_book": "Полынь горькая",
+      "scientific_name_in_book": "Artemisia absinthium L.",
+      "modern_russian_name": "Полынь горькая",
+      "modern_scientific_name": "Artemisia absinthium L."
+    },
+    {
+      "name_in_book": "Полынь обыкновенная (чернобыльник)",
+      "scientific_name_in_book": "Artemisia vulgaris L.",
+      "modern_russian_name": "Полынь обыкновенная",
+      "modern_scientific_name": "Artemisia vulgaris L."
+    },
+    {
+      "name_in_book": "Полынь полевая",
+      "scientific_name_in_book": "Artemisia campestris L.",
+      "modern_russian_name": "Полынь полевая",
+      "modern_scientific_name": "Artemisia campestris L."
+    },
+    {
+      "name_in_book": "Пустырник пятилопастный",
+      "scientific_name_in_book": "Leonurus quinquelobatus Gilib.",
+      "modern_russian_name": "Пустырник пятилопастный",
+      "modern_scientific_name": "Leonurus quinquelobatus Gilib."
+    },
+    {
+      "name_in_book": "Ревень тангутский",
+      "scientific_name_in_book": "Rheum tanguticum L.",
+      "modern_russian_name": "Ревень пальчатый",
+      "modern_scientific_name": "Rheum palmatum L."
+    },
+    {
+      "name_in_book": "Репяшок обыкновенный",
+      "scientific_name_in_book": "Agrimonia eupatoria L.",
+      "modern_russian_name": "Репешок обыкновенный",
+      "modern_scientific_name": "Agrimonia eupatoria L."
+    },
+    {
+      "name_in_book": "Роза крымская",
+      "scientific_name_in_book": "Rosa gallica L.",
+      "modern_russian_name": "Роза французская",
+      "modern_scientific_name": "Rosa gallica L."
+    },
+    {
+      "name_in_book": "Ромашка аптечная",
+      "scientific_name_in_book": "Matricaria chamomilla L.",
+      "modern_russian_name": "Ромашка аптечная",
+      "modern_scientific_name": "Matricaria chamomilla L."
+    },
+    {
+      "name_in_book": "Рута душистая",
+      "scientific_name_in_book": "Ruta graveolens L.",
+      "modern_russian_name": "Рута душистая",
+      "modern_scientific_name": "Ruta graveolens L."
+    },
+    {
+      "name_in_book": "Рябина обыкновенная",
+      "scientific_name_in_book": "Sorbus aucuparia L.",
+      "modern_russian_name": "Рябина обыкновенная",
+      "modern_scientific_name": "Sorbus aucuparia L."
+    },
+    {
+      "name_in_book": "Рябина черноплодная",
+      "scientific_name_in_book": "Aronia melanocarpa ( Michx. ) Elliott",
+      "modern_russian_name": "Рябина черноплодная",
+      "modern_scientific_name": "Aronia melanocarpa ( Michx. ) Elliott"
+    },
+    {
+      "name_in_book": "Синеголовник плосколистный",
+      "scientific_name_in_book": "Eryngium planum L.",
+      "modern_russian_name": "Синеголовник плосколистный",
+      "modern_scientific_name": "Eryngium planum L."
+    },
+    {
+      "name_in_book": "Сирень обыкновенная",
+      "scientific_name_in_book": "Syringa vulgaris L.",
+      "modern_russian_name": "Сирень обыкновенная",
+      "modern_scientific_name": "Syringa vulgaris L."
+    },
+    {
+      "name_in_book": "Смородина чёрная",
+      "scientific_name_in_book": "Ribes nigrum L.",
+      "modern_russian_name": "Смородина чёрная",
+      "modern_scientific_name": "Ribes nigrum L."
+    },
+    {
+      "name_in_book": "Солодка голая",
+      "scientific_name_in_book": "Glycyrrhiza glabra L.",
+      "modern_russian_name": "Солодка голая",
+      "modern_scientific_name": "Glycyrrhiza glabra L."
+    },
+    {
+      "name_in_book": "Сосна обыкновенная",
+      "scientific_name_in_book": "Pinus sylvestris L.",
+      "modern_russian_name": "Сосна обыкновенная",
+      "modern_scientific_name": "Pinus sylvestris L."
+    },
+    {
+      "name_in_book": "Спаржа лекарственная",
+      "scientific_name_in_book": "Asparagus officinalis L.",
+      "modern_russian_name": "Спаржа лекарственная",
+      "modern_scientific_name": "Asparagus officinalis L."
+    },
+    {
+      "name_in_book": "Сушеница топяная",
+      "scientific_name_in_book": "Gnaphalium uliginosum L.",
+      "modern_russian_name": "Сушеница топяная",
+      "modern_scientific_name": "Gnaphalium uliginosum L."
+    },
+    {
+      "name_in_book": "Сушеница лесная",
+      "scientific_name_in_book": "Gnaphalium sylvaticum L.",
+      "modern_russian_name": "Сушеница лесная",
+      "modern_scientific_name": "Gnaphalium sylvaticum L."
+    },
+    {
+      "name_in_book": "Татарник колючий",
+      "scientific_name_in_book": "Onopordum acanthium L.",
+      "modern_russian_name": "Татарник колючий",
+      "modern_scientific_name": "Onopordum acanthium L."
+    },
+    {
+      "name_in_book": "Тмин обыкновенный",
+      "scientific_name_in_book": "Carum carvi L.",
+      "modern_russian_name": "Тмин обыкновенный",
+      "modern_scientific_name": "Carum carvi L."
+    },
+    {
+      "name_in_book": "Толокнянка обыкновенная",
+      "scientific_name_in_book": "Arctostaphylos uva-ursi ( L. ) Spreng.",
+      "modern_russian_name": "Толокнянка обыкновенная",
+      "modern_scientific_name": "Arctostaphylos uva-ursi ( L. ) Spreng."
+    },
+    {
+      "name_in_book": "Тыква обыкновенная",
+      "scientific_name_in_book": "Cucurbita pepo L.",
+      "modern_russian_name": "Тыква обыкновенная",
+      "modern_scientific_name": "Cucurbita pepo L."
+    },
+    {
+      "name_in_book": "Тысячелистник обыкновенный",
+      "scientific_name_in_book": "Achillea millefolium L.",
+      "modern_russian_name": "Тысячелистник обыкновенный",
+      "modern_scientific_name": "Achillea millefolium L."
+    },
+    {
+      "name_in_book": "Укроп огородный",
+      "scientific_name_in_book": "Anethum graveolens L.",
+      "modern_russian_name": "Укроп огородный",
+      "modern_scientific_name": "Anethum graveolens L."
+    },
+    {
+      "name_in_book": "Хвощ полевой",
+      "scientific_name_in_book": "Equisetum arvense L.",
+      "modern_russian_name": "Хвощ полевой",
+      "modern_scientific_name": "Equisetum arvense L."
+    },
+    {
+      "name_in_book": "Хмель обыкновенный",
+      "scientific_name_in_book": "Humulus lupulus L.",
+      "modern_russian_name": "Хмель обыкновенный",
+      "modern_scientific_name": "Humulus lupulus L."
+    },
+    {
+      "name_in_book": "Хрен обыкновенный",
+      "scientific_name_in_book": "Armoracia rusticana ( Lam. ) Gaertn , Mej. et Scherb.",
+      "modern_russian_name": "Хрен обыкновенный",
+      "modern_scientific_name": "Armoracia rusticana ( Lam. ) G.Gaertn. , B.Mey. & Scherb."
+    },
+    {
+      "name_in_book": "Цикорий обыкновенный",
+      "scientific_name_in_book": "Cichorium intybus L.",
+      "modern_russian_name": "Цикорий обыкновенный",
+      "modern_scientific_name": "Cichorium intybus L."
+    },
+    {
+      "name_in_book": "Чабрец",
+      "scientific_name_in_book": "Thymus serpyllum L.",
+      "modern_russian_name": "Тимьян ползучий (чабрец обыкновенный)",
+      "modern_scientific_name": "Thymus serpyllum L."
+    },
+    {
+      "name_in_book": "Череда трехраздельная",
+      "scientific_name_in_book": "Bidens tripartita L.",
+      "modern_russian_name": "Череда трёхраздельная",
+      "modern_scientific_name": "Bidens tripartita L."
+    },
+    {
+      "name_in_book": "Черемуха обыкновенная",
+      "scientific_name_in_book": "Padus racemosa ( Lam. ) Gilib.",
+      "modern_russian_name": "Черёмуха обыкновенная",
+      "modern_scientific_name": "Prunus padus L."
+    },
+    {
+      "name_in_book": "Черника обыкновенная",
+      "scientific_name_in_book": "Vaccinium myrtillus L.",
+      "modern_russian_name": "Черника обыкновенная",
+      "modern_scientific_name": "Vaccinium myrtillus L."
+    },
+    {
+      "name_in_book": "Чистотел большой",
+      "scientific_name_in_book": "Chelidonium majus L.",
+      "modern_russian_name": "Чистотел большой",
+      "modern_scientific_name": "Chelidonium majus L."
+    },
+    {
+      "name_in_book": "Шалфей лекарственный",
+      "scientific_name_in_book": "Salvia officinalis L.",
+      "modern_russian_name": "Шалфей лекарственный",
+      "modern_scientific_name": "Salvia officinalis L."
+    },
+    {
+      "name_in_book": "Шиповник коричный",
+      "scientific_name_in_book": "Rosa cinnamomea L.",
+      "modern_russian_name": "Шиповник майский",
+      "modern_scientific_name": "Rosa majalis Herrm."
+    },
+    {
+      "name_in_book": "Щавель конский",
+      "scientific_name_in_book": "Rumex confertus Willd.",
+      "modern_russian_name": "Щавель конский",
+      "modern_scientific_name": "Rumex confertus Willd."
+    },
+    {
+      "name_in_book": "Эвкалипт шариковый",
+      "scientific_name_in_book": "Eucalyptus globulus Labill.",
+      "modern_russian_name": "Эвкалипт шаровидный",
+      "modern_scientific_name": "Eucalyptus globulus Labill."
+    },
+    {
+      "name_in_book": "Эфедра двуколосковая",
+      "scientific_name_in_book": "Ephedra distachya L.",
+      "modern_russian_name": "Хвойник двуколосковый",
+      "modern_scientific_name": "Ephedra distachya L."
+    },
+    {
+      "name_in_book": "Ятрышник пятнистый",
+      "scientific_name_in_book": "Orchis maculata L.",
+      "modern_russian_name": "Пальчатокоренник пятнистый",
+      "modern_scientific_name": "Dactylorhiza maculata ( L. ) Soó"
+    }
+  ],
+  "meta": {
+    "title": "Лекарственные растения из книги Н. Г. Ковалёвой «Лечение растениями» - Free Download",
+    "description": "Список лекарственных растений из книги Н. Г. Ковалёвой «Лечение растениями»: названия в книге и современные русские и научные названия. Contains 109 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Лекарственные растения из книги Н. Г. Ковалёвой «Лечение растениями» | ListBase",
+    "seo_description": "Download Лекарственные растения из книги Н. Г. Ковалёвой «Лечение растениями» — 109 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 109 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D1%80%D0%B0%D1%81%D1%82%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8_%28%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%9A%D0%BE%D0%B2%D0%B0%D0%BB%D1%91%D0%B2%D0%BE%D0%B9%29"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-21T02:23:20.995Z",
-  "total_datasets": 627,
-  "total_records": 232616,
+  "generated": "2026-12-21T02:23:31.951Z",
+  "total_datasets": 628,
+  "total_records": 232725,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -5371,6 +5371,31 @@
         "xlsx": {
           "name": "ru-bolnitsy_RU.xlsx",
           "size": 27308
+        }
+      }
+    },
+    {
+      "id": "ru-lekarstvennye-rasteniya-kovalevoy",
+      "name": "Лекарственные растения из книги Н. Г. Ковалёвой «Лечение растениями»",
+      "category": "health",
+      "record_count": 109,
+      "columns": [
+        "name_in_book",
+        "scientific_name_in_book",
+        "modern_russian_name",
+        "modern_scientific_name"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D1%80%D0%B0%D1%81%D1%82%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8_%28%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%9A%D0%BE%D0%B2%D0%B0%D0%BB%D1%91%D0%B2%D0%BE%D0%B9%29",
+      "updated": "2026-12",
+      "size": 31273,
+      "files": {
+        "csv": {
+          "name": "ru-lekarstvennye-rasteniya-kovalevoy_RU.csv",
+          "size": 14071
+        },
+        "xlsx": {
+          "name": "ru-lekarstvennye-rasteniya-kovalevoy_RU.xlsx",
+          "size": 12171
         }
       }
     },
