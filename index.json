@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-21T02:23:08.652Z",
-  "total_datasets": 626,
-  "total_records": 232334,
+  "generated": "2026-12-21T02:23:20.995Z",
+  "total_datasets": 627,
+  "total_records": 232616,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -5943,6 +5943,31 @@
         "xlsx": {
           "name": "ru-kirillica-nazvaniya-bukv_RU.xlsx",
           "size": 9342
+        }
+      }
+    },
+    {
+      "id": "ru-narodnye-russkie-skazki-afanaseva",
+      "name": "Народные русские сказки из сборника А. Н. Афанасьева",
+      "category": "language",
+      "record_count": 282,
+      "columns": [
+        "title",
+        "numbers_afanasyev_at",
+        "notes",
+        "book"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8_%28%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA_%D0%90%D1%84%D0%B0%D0%BD%D0%B0%D1%81%D1%8C%D0%B5%D0%B2%D0%B0%29",
+      "updated": "2026-12",
+      "size": 65121,
+      "files": {
+        "csv": {
+          "name": "ru-narodnye-russkie-skazki-afanaseva_RU.csv",
+          "size": 37003
+        },
+        "xlsx": {
+          "name": "ru-narodnye-russkie-skazki-afanaseva_RU.xlsx",
+          "size": 20132
         }
       }
     },
