@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-20T02:19:53.979Z",
-  "total_datasets": 625,
-  "total_records": 232209,
+  "generated": "2026-12-21T02:23:08.652Z",
+  "total_datasets": 626,
+  "total_records": 232334,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -1164,6 +1164,33 @@
         "xlsx": {
           "name": "ru-voennye-vuzy-rossii_RU.xlsx",
           "size": 10042
+        }
+      }
+    },
+    {
+      "id": "ru-vysshie-uchebnye-zavedeniya-rossiyskoy-imperii",
+      "name": "Высшие учебные заведения Российской империи",
+      "category": "education",
+      "record_count": 125,
+      "columns": [
+        "institution",
+        "years",
+        "form",
+        "authority",
+        "group",
+        "type"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D0%B8",
+      "updated": "2026-12",
+      "size": 71217,
+      "files": {
+        "csv": {
+          "name": "ru-vysshie-uchebnye-zavedeniya-rossiyskoy-imperii_RU.csv",
+          "size": 53943
+        },
+        "xlsx": {
+          "name": "ru-vysshie-uchebnye-zavedeniya-rossiyskoy-imperii_RU.xlsx",
+          "size": 14063
         }
       }
     },
