@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-22T02:27:10.593Z",
-  "total_datasets": 629,
-  "total_records": 232791,
+  "generated": "2026-12-22T02:27:13.880Z",
+  "total_datasets": 630,
+  "total_records": 232886,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -15410,6 +15410,33 @@
         "xlsx": {
           "name": "ru-muzei-zapovedniki_RU.xlsx",
           "size": 12232
+        }
+      }
+    },
+    {
+      "id": "ru-muzeinye-korabli-i-podvodnye-lodki",
+      "name": "Музейные корабли, катера и подводные лодки в России",
+      "category": "tourism",
+      "record_count": 95,
+      "columns": [
+        "section",
+        "name",
+        "city",
+        "type",
+        "year",
+        "description"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 53299,
+      "files": {
+        "csv": {
+          "name": "ru-muzeinye-korabli-i-podvodnye-lodki_RU.csv",
+          "size": 40699
+        },
+        "xlsx": {
+          "name": "ru-muzeinye-korabli-i-podvodnye-lodki_RU.xlsx",
+          "size": 18492
         }
       }
     },
