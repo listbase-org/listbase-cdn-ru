@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-22T02:27:13.880Z",
-  "total_datasets": 630,
-  "total_records": 232886,
+  "generated": "2026-12-23T02:25:05.712Z",
+  "total_datasets": 631,
+  "total_records": 233839,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -6329,6 +6329,32 @@
         "xlsx": {
           "name": "ru-obrashcheniya-v-konstitucionnyy-sud_RU.xlsx",
           "size": 7180
+        }
+      }
+    },
+    {
+      "id": "ru-penitentsiarnye-uchrezhdeniya",
+      "name": "Пенитенциарные учреждения России",
+      "category": "law",
+      "record_count": 953,
+      "columns": [
+        "uchrezhdenie",
+        "tip",
+        "mestoraspolozhenie",
+        "region",
+        "primechaniya"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Список_пенитенциарных_учреждений_России",
+      "updated": "2026-12",
+      "size": 484426,
+      "files": {
+        "csv": {
+          "name": "ru-penitentsiarnye-uchrezhdeniya_RU.csv",
+          "size": 369707
+        },
+        "xlsx": {
+          "name": "ru-penitentsiarnye-uchrezhdeniya_RU.xlsx",
+          "size": 78985
         }
       }
     },
