@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-23T02:25:05.712Z",
-  "total_datasets": 631,
-  "total_records": 233839,
+  "generated": "2026-12-23T02:25:15.287Z",
+  "total_datasets": 632,
+  "total_records": 233952,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -6408,6 +6408,31 @@
         "xlsx": {
           "name": "ru-sudi-konstitucionnogo-suda_RU.xlsx",
           "size": 7645
+        }
+      }
+    },
+    {
+      "id": "ru-voennye-sudy",
+      "name": "Военные суды России",
+      "category": "law",
+      "record_count": 113,
+      "columns": [
+        "sud",
+        "mesto",
+        "uroven",
+        "okrug"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Список_военных_судов_России",
+      "updated": "2026-12",
+      "size": 31918,
+      "files": {
+        "csv": {
+          "name": "ru-voennye-sudy_RU.csv",
+          "size": 21622
+        },
+        "xlsx": {
+          "name": "ru-voennye-sudy_RU.xlsx",
+          "size": 10898
         }
       }
     },
