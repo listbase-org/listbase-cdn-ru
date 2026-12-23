@@ -1,12 +1,12 @@
 {
   "lang": "ru",
-  "generated": "2026-12-23T02:25:24.265Z",
-  "total_datasets": 633,
-  "total_records": 234010,
+  "generated": "2026-12-23T02:25:32.574Z",
+  "total_datasets": 634,
+  "total_records": 234033,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -149,6 +149,28 @@
         "xlsx": {
           "name": "ru-populyarnye-sorta-kartofelya_RU.xlsx",
           "size": 7579
+        }
+      }
+    },
+    {
+      "id": "ru-porody-loshadey",
+      "name": "Породы лошадей России",
+      "category": "agriculture",
+      "record_count": 23,
+      "columns": [
+        "poroda"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Категория:Породы_лошадей_России",
+      "updated": "2026-12",
+      "size": 3042,
+      "files": {
+        "csv": {
+          "name": "ru-porody-loshadey_RU.csv",
+          "size": 843
+        },
+        "xlsx": {
+          "name": "ru-porody-loshadey_RU.xlsx",
+          "size": 7110
         }
       }
     },

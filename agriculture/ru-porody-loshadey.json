@@ -1,0 +1,100 @@
+{
+  "id": "ru-porody-loshadey",
+  "name": "Породы лошадей России",
+  "title": "Породы лошадей России",
+  "description": "Породы лошадей, выведенные в России, по категории «Породы лошадей России» в русской Википедии.",
+  "category": "agriculture",
+  "source": "https://ru.wikipedia.org/wiki/Категория:Породы_лошадей_России",
+  "source_url": "https://ru.wikipedia.org/wiki/Категория:Породы_лошадей_России",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "poroda",
+      "label": "Poroda",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "poroda": "Алтайская лошадь"
+    },
+    {
+      "poroda": "Башкирская лошадь"
+    },
+    {
+      "poroda": "Битюг (порода лошадей)"
+    },
+    {
+      "poroda": "Будённовская лошадь"
+    },
+    {
+      "poroda": "Владимирский тяжеловоз"
+    },
+    {
+      "poroda": "Вятская лошадь"
+    },
+    {
+      "poroda": "Донская лошадь"
+    },
+    {
+      "poroda": "Кабардинская лошадь"
+    },
+    {
+      "poroda": "Калмыцкая лошадь"
+    },
+    {
+      "poroda": "Карачаевская лошадь"
+    },
+    {
+      "poroda": "Кузнецкая лошадь"
+    },
+    {
+      "poroda": "Нарымская лошадь"
+    },
+    {
+      "poroda": "Новоалтайская лошадь"
+    },
+    {
+      "poroda": "Орловский рысак"
+    },
+    {
+      "poroda": "Приобская лошадь"
+    },
+    {
+      "poroda": "Русская верховая лошадь"
+    },
+    {
+      "poroda": "Русский рысак"
+    },
+    {
+      "poroda": "Русский тяжеловоз"
+    },
+    {
+      "poroda": "Советский тяжеловоз"
+    },
+    {
+      "poroda": "Тавдинская лошадь"
+    },
+    {
+      "poroda": "Татарская лошадь"
+    },
+    {
+      "poroda": "Терская лошадь"
+    },
+    {
+      "poroda": "Якутская лошадь"
+    }
+  ],
+  "meta": {
+    "title": "Породы лошадей России - Free Download",
+    "description": "Породы лошадей, выведенные в России, по категории «Породы лошадей России» в русской Википедии. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Породы лошадей России | ListBase",
+    "seo_description": "Download Породы лошадей России — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Категория:Породы_лошадей_России"
+    ]
+  }
+}
