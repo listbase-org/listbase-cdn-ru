@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-23T02:25:15.287Z",
-  "total_datasets": 632,
-  "total_records": 233952,
+  "generated": "2026-12-23T02:25:24.265Z",
+  "total_datasets": 633,
+  "total_records": 234010,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -6518,6 +6518,28 @@
         "xlsx": {
           "name": "ru-konservatorii_RU.xlsx",
           "size": 7639
+        }
+      }
+    },
+    {
+      "id": "ru-muzykalnye-festivali",
+      "name": "Музыкальные фестивали России",
+      "category": "music",
+      "record_count": 58,
+      "columns": [
+        "festival"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Категория:Музыкальные_фестивали_России",
+      "updated": "2026-12",
+      "size": 5411,
+      "files": {
+        "csv": {
+          "name": "ru-muzykalnye-festivali_RU.csv",
+          "size": 1912
+        },
+        "xlsx": {
+          "name": "ru-muzykalnye-festivali_RU.xlsx",
+          "size": 8001
         }
       }
     },

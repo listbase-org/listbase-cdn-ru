@@ -1,0 +1,205 @@
+{
+  "id": "ru-muzykalnye-festivali",
+  "name": "Музыкальные фестивали России",
+  "title": "Музыкальные фестивали России",
+  "description": "Музыкальные фестивали, проводимые в России, по категории «Музыкальные фестивали России» в русской Википедии.",
+  "category": "music",
+  "source": "https://ru.wikipedia.org/wiki/Категория:Музыкальные_фестивали_России",
+  "source_url": "https://ru.wikipedia.org/wiki/Категория:Музыкальные_фестивали_России",
+  "updated": "2026-12",
+  "record_count": 58,
+  "columns": [
+    {
+      "key": "festival",
+      "label": "Festival",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "festival": "Байкал-Шаман"
+    },
+    {
+      "festival": "Баранка.ру"
+    },
+    {
+      "festival": "Баржа Live"
+    },
+    {
+      "festival": "Бархатное подполье"
+    },
+    {
+      "festival": "Большая сцена (музыкальный фестиваль)"
+    },
+    {
+      "festival": "Василей (фестиваль)"
+    },
+    {
+      "festival": "Виръял шевлисем"
+    },
+    {
+      "festival": "Второй канал авторской песни"
+    },
+    {
+      "festival": "Голос кочевников"
+    },
+    {
+      "festival": "Голубые озёра (фестиваль)"
+    },
+    {
+      "festival": "Гринландия (фестиваль)"
+    },
+    {
+      "festival": "Грушинский фестиваль"
+    },
+    {
+      "festival": "Дачный фестиваль имени Шаляпина"
+    },
+    {
+      "festival": "Джаз в саду Эрмитаж"
+    },
+    {
+      "festival": "Джаз на Байкале"
+    },
+    {
+      "festival": "Дикая мята"
+    },
+    {
+      "festival": "Дискотека 80-х"
+    },
+    {
+      "festival": "Звёзды Дорожного радио"
+    },
+    {
+      "festival": "Знаменка (фестиваль)"
+    },
+    {
+      "festival": "Золотой граммофон"
+    },
+    {
+      "festival": "Красная гвоздика (фестиваль)"
+    },
+    {
+      "festival": "Легенды «Ретро FM»"
+    },
+    {
+      "festival": "Малый Грушинский фестиваль"
+    },
+    {
+      "festival": "Мамакабо"
+    },
+    {
+      "festival": "Международный фестиваль искусств имени Сахарова"
+    },
+    {
+      "festival": "Метафест"
+    },
+    {
+      "festival": "Мир гитары"
+    },
+    {
+      "festival": "Мир Сибири"
+    },
+    {
+      "festival": "Морской узел (фестиваль)"
+    },
+    {
+      "festival": "Мотоярославец"
+    },
+    {
+      "festival": "Музэнерго"
+    },
+    {
+      "festival": "Ночь Ёхора"
+    },
+    {
+      "festival": "Обнинская нота"
+    },
+    {
+      "festival": "Оскольская лира"
+    },
+    {
+      "festival": "Песня года"
+    },
+    {
+      "festival": "Пиратская станция"
+    },
+    {
+      "festival": "Поющие дворы"
+    },
+    {
+      "festival": "Приморские струны"
+    },
+    {
+      "festival": "Пустые холмы"
+    },
+    {
+      "festival": "Родники России"
+    },
+    {
+      "festival": "Созвездие-Йолдызлык"
+    },
+    {
+      "festival": "Тайбола (фестиваль)"
+    },
+    {
+      "festival": "Топос (фестиваль)"
+    },
+    {
+      "festival": "Тремоло (фестиваль)"
+    },
+    {
+      "festival": "Устуу-Хурээ (фестиваль)"
+    },
+    {
+      "festival": "Учитесь плавать"
+    },
+    {
+      "festival": "Ыбица"
+    },
+    {
+      "festival": "Янтарный пляж"
+    },
+    {
+      "festival": "Adidas Streetball Challenge"
+    },
+    {
+      "festival": "Baikal-live"
+    },
+    {
+      "festival": "Britronica"
+    },
+    {
+      "festival": "Crescendo (фестиваль)"
+    },
+    {
+      "festival": "Kubana"
+    },
+    {
+      "festival": "Rock-Line"
+    },
+    {
+      "festival": "Russian Woodstock (фестиваль)"
+    },
+    {
+      "festival": "Suzdalblues"
+    },
+    {
+      "festival": "VK Fest"
+    },
+    {
+      "festival": "WOMAD"
+    }
+  ],
+  "meta": {
+    "title": "Музыкальные фестивали России - Free Download",
+    "description": "Музыкальные фестивали, проводимые в России, по категории «Музыкальные фестивали России» в русской Википедии. Contains 58 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Музыкальные фестивали России | ListBase",
+    "seo_description": "Download Музыкальные фестивали России — 58 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 58 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Категория:Музыкальные_фестивали_России"
+    ]
+  }
+}
