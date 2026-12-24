@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-23T02:25:32.574Z",
-  "total_datasets": 634,
-  "total_records": 234033,
+  "generated": "2026-12-24T02:14:17.647Z",
+  "total_datasets": 635,
+  "total_records": 234060,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -2296,6 +2296,30 @@
         "xlsx": {
           "name": "ru-rossiyskie-syry_RU.xlsx",
           "size": 8461
+        }
+      }
+    },
+    {
+      "id": "ru-russkie-supy",
+      "name": "Русские супы",
+      "category": "food",
+      "record_count": 27,
+      "columns": [
+        "nazvanie",
+        "utochnenie",
+        "statya_wikipedia"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Категория:Русские_супы",
+      "updated": "2026-12",
+      "size": 5066,
+      "files": {
+        "csv": {
+          "name": "ru-russkie-supy_RU.csv",
+          "size": 1253
+        },
+        "xlsx": {
+          "name": "ru-russkie-supy_RU.xlsx",
+          "size": 7447
         }
       }
     },

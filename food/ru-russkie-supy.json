@@ -1,0 +1,176 @@
+{
+  "id": "ru-russkie-supy",
+  "name": "Русские супы",
+  "title": "Русские супы",
+  "description": "Список супов русской кухни по статьям категории «Русские супы» русской Википедии: название блюда и уточнение из названия статьи.",
+  "category": "food",
+  "source": "https://ru.wikipedia.org/wiki/Категория:Русские_супы",
+  "source_url": "https://ru.wikipedia.org/wiki/Категория:Русские_супы",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "nazvanie",
+      "label": "Nazvanie",
+      "type": "string"
+    },
+    {
+      "key": "utochnenie",
+      "label": "Utochnenie",
+      "type": "string"
+    },
+    {
+      "key": "statya_wikipedia",
+      "label": "Statya Wikipedia",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nazvanie": "Борщ",
+      "utochnenie": "",
+      "statya_wikipedia": "Борщ"
+    },
+    {
+      "nazvanie": "Борщок",
+      "utochnenie": "",
+      "statya_wikipedia": "Борщок"
+    },
+    {
+      "nazvanie": "Ботвинья",
+      "utochnenie": "",
+      "statya_wikipedia": "Ботвинья"
+    },
+    {
+      "nazvanie": "Груздянка",
+      "utochnenie": "",
+      "statya_wikipedia": "Груздянка"
+    },
+    {
+      "nazvanie": "Затируха",
+      "utochnenie": "",
+      "statya_wikipedia": "Затируха"
+    },
+    {
+      "nazvanie": "Зелёные щи",
+      "utochnenie": "",
+      "statya_wikipedia": "Зелёные щи"
+    },
+    {
+      "nazvanie": "Калья",
+      "utochnenie": "суп",
+      "statya_wikipedia": "Калья (суп)"
+    },
+    {
+      "nazvanie": "Консервированная солянка",
+      "utochnenie": "",
+      "statya_wikipedia": "Консервированная солянка"
+    },
+    {
+      "nazvanie": "Консоме",
+      "utochnenie": "",
+      "statya_wikipedia": "Консоме"
+    },
+    {
+      "nazvanie": "Крапивный суп",
+      "utochnenie": "",
+      "statya_wikipedia": "Крапивный суп"
+    },
+    {
+      "nazvanie": "Кулеш",
+      "utochnenie": "",
+      "statya_wikipedia": "Кулеш"
+    },
+    {
+      "nazvanie": "Ленивые щи",
+      "utochnenie": "",
+      "statya_wikipedia": "Ленивые щи"
+    },
+    {
+      "nazvanie": "Окрошка",
+      "utochnenie": "",
+      "statya_wikipedia": "Окрошка"
+    },
+    {
+      "nazvanie": "Похлёбка",
+      "utochnenie": "",
+      "statya_wikipedia": "Похлёбка"
+    },
+    {
+      "nazvanie": "Рассольник",
+      "utochnenie": "",
+      "statya_wikipedia": "Рассольник"
+    },
+    {
+      "nazvanie": "Свекольник",
+      "utochnenie": "",
+      "statya_wikipedia": "Свекольник"
+    },
+    {
+      "nazvanie": "Солянка",
+      "utochnenie": "суп",
+      "statya_wikipedia": "Солянка (суп)"
+    },
+    {
+      "nazvanie": "Стерляжья уха",
+      "utochnenie": "",
+      "statya_wikipedia": "Стерляжья уха"
+    },
+    {
+      "nazvanie": "Суточные щи",
+      "utochnenie": "",
+      "statya_wikipedia": "Суточные щи"
+    },
+    {
+      "nazvanie": "Тюря",
+      "utochnenie": "",
+      "statya_wikipedia": "Тюря"
+    },
+    {
+      "nazvanie": "Уха",
+      "utochnenie": "",
+      "statya_wikipedia": "Уха"
+    },
+    {
+      "nazvanie": "Холодник",
+      "utochnenie": "",
+      "statya_wikipedia": "Холодник"
+    },
+    {
+      "nazvanie": "Холодный борщ",
+      "utochnenie": "",
+      "statya_wikipedia": "Холодный борщ"
+    },
+    {
+      "nazvanie": "Щавелевый суп",
+      "utochnenie": "",
+      "statya_wikipedia": "Щавелевый суп"
+    },
+    {
+      "nazvanie": "Щи",
+      "utochnenie": "",
+      "statya_wikipedia": "Щи"
+    },
+    {
+      "nazvanie": "Щучина",
+      "utochnenie": "",
+      "statya_wikipedia": "Щучина"
+    },
+    {
+      "nazvanie": "Юрма",
+      "utochnenie": "кулинария",
+      "statya_wikipedia": "Юрма (кулинария)"
+    }
+  ],
+  "meta": {
+    "title": "Русские супы - Free Download",
+    "description": "Список супов русской кухни по статьям категории «Русские супы» русской Википедии: название блюда и уточнение из названия статьи. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Русские супы | ListBase",
+    "seo_description": "Download Русские супы — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Категория:Русские_супы"
+    ]
+  }
+}
