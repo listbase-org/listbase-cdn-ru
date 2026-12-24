@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-24T02:14:17.647Z",
-  "total_datasets": 635,
-  "total_records": 234060,
+  "generated": "2026-12-24T02:14:27.239Z",
+  "total_datasets": 636,
+  "total_records": 234072,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -14561,6 +14561,31 @@
         "xlsx": {
           "name": "ru-uroven-ubiystv-po-subektam_RU.xlsx",
           "size": 18239
+        }
+      }
+    },
+    {
+      "id": "ru-voyskovye-kazachi-obshchestva",
+      "name": "Войсковые казачьи общества России",
+      "category": "society",
+      "record_count": 12,
+      "columns": [
+        "naimenovanie",
+        "ataman",
+        "adres_shtaba",
+        "ukaz_ustav"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Список_войсковых_казачьих_обществ",
+      "updated": "2026-12",
+      "size": 7322,
+      "files": {
+        "csv": {
+          "name": "ru-voyskovye-kazachi-obshchestva_RU.csv",
+          "size": 4036
+        },
+        "xlsx": {
+          "name": "ru-voyskovye-kazachi-obshchestva_RU.xlsx",
+          "size": 8131
         }
       }
     },
