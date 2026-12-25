@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-24T02:14:35.691Z",
-  "total_datasets": 637,
-  "total_records": 234089,
+  "generated": "2026-12-25T02:29:04.292Z",
+  "total_datasets": 638,
+  "total_records": 234105,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -5964,6 +5964,29 @@
         "xlsx": {
           "name": "ru-chislo-vladeyushchikh-russkim-yazykom_RU.xlsx",
           "size": 7131
+        }
+      }
+    },
+    {
+      "id": "ru-dialekty-russkogo-yazyka",
+      "name": "Диалекты русского языка: группы говоров",
+      "category": "language",
+      "record_count": 16,
+      "columns": [
+        "dialect_group",
+        "dialect_unit"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Диалекты_русского_языка",
+      "updated": "2026-12",
+      "size": 3768,
+      "files": {
+        "csv": {
+          "name": "ru-dialekty-russkogo-yazyka_RU.csv",
+          "size": 1052
+        },
+        "xlsx": {
+          "name": "ru-dialekty-russkogo-yazyka_RU.xlsx",
+          "size": 7118
         }
       }
     },

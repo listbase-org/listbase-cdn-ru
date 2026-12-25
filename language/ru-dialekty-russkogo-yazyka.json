@@ -1,0 +1,100 @@
+{
+  "id": "ru-dialekty-russkogo-yazyka",
+  "name": "Диалекты русского языка: группы говоров",
+  "title": "Диалекты русского языка: группы говоров",
+  "description": "Группы говоров русского языка по наречиям и среднерусским говорам согласно классификации диалектов.",
+  "category": "language",
+  "source": "https://ru.wikipedia.org/wiki/Диалекты_русского_языка",
+  "source_url": "https://ru.wikipedia.org/wiki/Диалекты_русского_языка",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "dialect_group",
+      "label": "Dialect Group",
+      "type": "string"
+    },
+    {
+      "key": "dialect_unit",
+      "label": "Dialect Unit",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "dialect_group": "ладого-тихвинская",
+      "dialect_unit": "северное наречие"
+    },
+    {
+      "dialect_group": "вологодская",
+      "dialect_unit": "северное наречие"
+    },
+    {
+      "dialect_group": "костромская",
+      "dialect_unit": "северное наречие"
+    },
+    {
+      "dialect_group": "онежская",
+      "dialect_unit": "северное наречие"
+    },
+    {
+      "dialect_group": "лачская",
+      "dialect_unit": "северное наречие"
+    },
+    {
+      "dialect_group": "белозерско-бежецкая",
+      "dialect_unit": "северное наречие"
+    },
+    {
+      "dialect_group": "гдовская",
+      "dialect_unit": "среднерусские говоры"
+    },
+    {
+      "dialect_group": "новгородская",
+      "dialect_unit": "среднерусские говоры"
+    },
+    {
+      "dialect_group": "псковская",
+      "dialect_unit": "среднерусские говоры"
+    },
+    {
+      "dialect_group": "селигеро-торжковская",
+      "dialect_unit": "среднерусские говоры"
+    },
+    {
+      "dialect_group": "владимирско-поволжская",
+      "dialect_unit": "среднерусские говоры"
+    },
+    {
+      "dialect_group": "западная",
+      "dialect_unit": "южное наречие"
+    },
+    {
+      "dialect_group": "верхне-днепровская",
+      "dialect_unit": "южное наречие"
+    },
+    {
+      "dialect_group": "верхне-деснинская",
+      "dialect_unit": "южное наречие"
+    },
+    {
+      "dialect_group": "курско-орловская",
+      "dialect_unit": "южное наречие"
+    },
+    {
+      "dialect_group": "рязанская",
+      "dialect_unit": "южное наречие"
+    }
+  ],
+  "meta": {
+    "title": "Диалекты русского языка: группы говоров - Free Download",
+    "description": "Группы говоров русского языка по наречиям и среднерусским говорам согласно классификации диалектов. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Диалекты русского языка: группы говоров | ListBase",
+    "seo_description": "Download Диалекты русского языка: группы говоров — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Диалекты_русского_языка"
+    ]
+  }
+}
