@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-25T02:29:14.258Z",
-  "total_datasets": 639,
-  "total_records": 234113,
+  "generated": "2026-12-25T02:29:23.048Z",
+  "total_datasets": 640,
+  "total_records": 234141,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -6768,6 +6768,32 @@
         "xlsx": {
           "name": "ru-singly-nomer-odin-tophit_RU.xlsx",
           "size": 19465
+        }
+      }
+    },
+    {
+      "id": "ru-vokalno-instrumentalnye-ansambli",
+      "name": "Вокально-инструментальные ансамбли СССР",
+      "category": "music",
+      "record_count": 28,
+      "columns": [
+        "ensemble",
+        "period",
+        "leader",
+        "place_founded",
+        "related_performers"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Вокально-инструментальный_ансамбль",
+      "updated": "2026-12",
+      "size": 14107,
+      "files": {
+        "csv": {
+          "name": "ru-vokalno-instrumentalnye-ansambli_RU.csv",
+          "size": 8609
+        },
+        "xlsx": {
+          "name": "ru-vokalno-instrumentalnye-ansambli_RU.xlsx",
+          "size": 10119
         }
       }
     },
