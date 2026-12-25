@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-25T02:29:04.292Z",
-  "total_datasets": 638,
-  "total_records": 234105,
+  "generated": "2026-12-25T02:29:14.258Z",
+  "total_datasets": 639,
+  "total_records": 234113,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -2296,6 +2296,29 @@
         "xlsx": {
           "name": "ru-rossiyskie-syry_RU.xlsx",
           "size": 8461
+        }
+      }
+    },
+    {
+      "id": "ru-russkie-pirogi",
+      "name": "Русские пироги: виды",
+      "category": "food",
+      "record_count": 8,
+      "columns": [
+        "pie",
+        "description"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Русские_пироги",
+      "updated": "2026-12",
+      "size": 3476,
+      "files": {
+        "csv": {
+          "name": "ru-russkie-pirogi_RU.csv",
+          "size": 1774
+        },
+        "xlsx": {
+          "name": "ru-russkie-pirogi_RU.xlsx",
+          "size": 7500
         }
       }
     },
