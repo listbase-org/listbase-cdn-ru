@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-26T02:43:32.181Z",
-  "total_datasets": 642,
-  "total_records": 234226,
+  "generated": "2026-12-26T02:43:41.256Z",
+  "total_datasets": 643,
+  "total_records": 234593,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -15512,6 +15512,31 @@
         "xlsx": {
           "name": "ru-raznitsa-yulianskogo-i-grigorianskogo-kalendarey_RU.xlsx",
           "size": 6979
+        }
+      }
+    },
+    {
+      "id": "ru-russkiy-mesyatseslov-narodnye-dni",
+      "name": "Русский месяцеслов: народные дни и праздники по датам",
+      "category": "time",
+      "record_count": 367,
+      "columns": [
+        "mesyats",
+        "data",
+        "nazvanie_dnya",
+        "opisanie"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 176130,
+      "files": {
+        "csv": {
+          "name": "ru-russkiy-mesyatseslov-narodnye-dni_RU.csv",
+          "size": 141822
+        },
+        "xlsx": {
+          "name": "ru-russkiy-mesyatseslov-narodnye-dni_RU.xlsx",
+          "size": 56708
         }
       }
     },
