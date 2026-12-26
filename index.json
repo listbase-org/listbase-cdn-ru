@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-26T02:42:09.066Z",
-  "total_datasets": 641,
-  "total_records": 234196,
+  "generated": "2026-12-26T02:43:32.181Z",
+  "total_datasets": 642,
+  "total_records": 234226,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -1929,6 +1929,30 @@
         "xlsx": {
           "name": "ru-klyuchevaya-stavka-banka-rossii_RU.xlsx",
           "size": 8694
+        }
+      }
+    },
+    {
+      "id": "ru-krupneyshie-banki-rossii-po-aktivam",
+      "name": "Крупнейшие банки России по активам",
+      "category": "finance",
+      "record_count": 30,
+      "columns": [
+        "rank",
+        "bank",
+        "assets_trillion_rub"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4992,
+      "files": {
+        "csv": {
+          "name": "ru-krupneyshie-banki-rossii-po-aktivam_RU.csv",
+          "size": 1227
+        },
+        "xlsx": {
+          "name": "ru-krupneyshie-banki-rossii-po-aktivam_RU.xlsx",
+          "size": 7690
         }
       }
     },

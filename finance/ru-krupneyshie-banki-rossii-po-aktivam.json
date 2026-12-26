@@ -1,0 +1,191 @@
+{
+  "id": "ru-krupneyshie-banki-rossii-po-aktivam",
+  "name": "Крупнейшие банки России по активам",
+  "title": "Крупнейшие банки России по активам",
+  "description": "Крупнейшие банки России, ранжированные по величине активов (трлн руб.), по данным статьи «Банковская система России» в русской Википедии.",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "bank",
+      "label": "Bank",
+      "type": "string"
+    },
+    {
+      "key": "assets_trillion_rub",
+      "label": "Assets Trillion Rub",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "bank": "Сбербанк России",
+      "assets_trillion_rub": 66.139794
+    },
+    {
+      "rank": 2,
+      "bank": "ВТБ",
+      "assets_trillion_rub": 36.458641
+    },
+    {
+      "rank": 3,
+      "bank": "Газпромбанк",
+      "assets_trillion_rub": 17.646778
+    },
+    {
+      "rank": 4,
+      "bank": "Альфа-банк",
+      "assets_trillion_rub": 14.343005
+    },
+    {
+      "rank": 5,
+      "bank": "ПСБ",
+      "assets_trillion_rub": 9.987947
+    },
+    {
+      "rank": 6,
+      "bank": "Т-Банк",
+      "assets_trillion_rub": 5.669878
+    },
+    {
+      "rank": 7,
+      "bank": "РСХБ",
+      "assets_trillion_rub": 5.502392
+    },
+    {
+      "rank": 8,
+      "bank": "Московский кредитный банк",
+      "assets_trillion_rub": 4.913468
+    },
+    {
+      "rank": 9,
+      "bank": "Банк «Дом.РФ»",
+      "assets_trillion_rub": 4.890245
+    },
+    {
+      "rank": 10,
+      "bank": "Совкомбанк",
+      "assets_trillion_rub": 4.341266
+    },
+    {
+      "rank": 11,
+      "bank": "Райффайзенбанк",
+      "assets_trillion_rub": 2.072383
+    },
+    {
+      "rank": 12,
+      "bank": "БМ-Банк",
+      "assets_trillion_rub": 1.858693
+    },
+    {
+      "rank": 13,
+      "bank": "Новикомбанк",
+      "assets_trillion_rub": 1.523225
+    },
+    {
+      "rank": 14,
+      "bank": "Банк «Россия»",
+      "assets_trillion_rub": 1.359496
+    },
+    {
+      "rank": 15,
+      "bank": "Банк «Санкт-Петербург»",
+      "assets_trillion_rub": 1.355816
+    },
+    {
+      "rank": 16,
+      "bank": "Ак Барс Банк",
+      "assets_trillion_rub": 1.236178
+    },
+    {
+      "rank": 17,
+      "bank": "РенКап Банк",
+      "assets_trillion_rub": 1.22772
+    },
+    {
+      "rank": 18,
+      "bank": "Ozon Банк",
+      "assets_trillion_rub": 0.890925
+    },
+    {
+      "rank": 19,
+      "bank": "ОТП Банк",
+      "assets_trillion_rub": 0.879431
+    },
+    {
+      "rank": 20,
+      "bank": "Уралсиб",
+      "assets_trillion_rub": 0.826493
+    },
+    {
+      "rank": 21,
+      "bank": "Национальный резервный банк",
+      "assets_trillion_rub": 0.724012
+    },
+    {
+      "rank": 22,
+      "bank": "МТС Банк",
+      "assets_trillion_rub": 0.700765
+    },
+    {
+      "rank": 23,
+      "bank": "Юникредит банк",
+      "assets_trillion_rub": 0.653221
+    },
+    {
+      "rank": 24,
+      "bank": "Дж.П. Морган Банк",
+      "assets_trillion_rub": 0.462126
+    },
+    {
+      "rank": 25,
+      "bank": "ТКБ Банк",
+      "assets_trillion_rub": 0.420873
+    },
+    {
+      "rank": 26,
+      "bank": "Яндекс Банк",
+      "assets_trillion_rub": 0.38151
+    },
+    {
+      "rank": 27,
+      "bank": "Точка",
+      "assets_trillion_rub": 0.349033
+    },
+    {
+      "rank": 28,
+      "bank": "Экспобанк",
+      "assets_trillion_rub": 0.346447
+    },
+    {
+      "rank": 29,
+      "bank": "АТБ",
+      "assets_trillion_rub": 0.340811
+    },
+    {
+      "rank": 30,
+      "bank": "ЦентроКредит",
+      "assets_trillion_rub": 0.315983
+    }
+  ],
+  "meta": {
+    "title": "Крупнейшие банки России по активам - Free Download",
+    "description": "Крупнейшие банки России, ранжированные по величине активов (трлн руб.), по данным статьи «Банковская система России» в русской Википедии. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Крупнейшие банки России по активам | ListBase",
+    "seo_description": "Download Крупнейшие банки России по активам — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
