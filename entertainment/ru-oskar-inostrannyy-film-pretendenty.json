@@ -1,0 +1,238 @@
+{
+  "id": "ru-oskar-inostrannyy-film-pretendenty",
+  "name": "Претенденты на премию «Оскар» за лучший фильм на иностранном языке от России",
+  "title": "Претенденты на премию «Оскар» за лучший фильм на иностранном языке от России",
+  "description": "Список фильмов, выдвинутых от России на премию «Оскар» за лучший фильм на иностранном языке, с режиссёром и результатом.",
+  "category": "entertainment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "year_and_ceremony",
+      "label": "Year And Ceremony",
+      "type": "string"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "director",
+      "label": "Director",
+      "type": "string"
+    },
+    {
+      "key": "result",
+      "label": "Result",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year_and_ceremony": "2023 96-я",
+      "title": "Не был выбран ни один фильм",
+      "director": "",
+      "result": ""
+    },
+    {
+      "year_and_ceremony": "2022 95-я",
+      "title": "Не был выбран ни один фильм",
+      "director": "",
+      "result": ""
+    },
+    {
+      "year_and_ceremony": "2021 94-я",
+      "title": "«Разжимая кулаки»",
+      "director": "Кира Коваленко",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2020 93-я",
+      "title": "«Дорогие товарищи!»",
+      "director": "Андрей Кончаловский",
+      "result": "Февральский шорт-лист"
+    },
+    {
+      "year_and_ceremony": "2019 92-я",
+      "title": "«Дылда»",
+      "director": "Кантемир Балагов",
+      "result": "Декабрьский шорт-лист"
+    },
+    {
+      "year_and_ceremony": "2018 91-я",
+      "title": "«Собибор»",
+      "director": "Константин Хабенский",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2017 90-я",
+      "title": "«Нелюбовь»",
+      "director": "Андрей Звягинцев",
+      "result": "Номинирован"
+    },
+    {
+      "year_and_ceremony": "2016 89-я",
+      "title": "«Рай»",
+      "director": "Андрей Кончаловский",
+      "result": "Декабрьский шорт-лист"
+    },
+    {
+      "year_and_ceremony": "2015 88-я",
+      "title": "«Солнечный удар»",
+      "director": "Никита Михалков",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2014 87-я",
+      "title": "«Левиафан»",
+      "director": "Андрей Звягинцев",
+      "result": "Номинирован"
+    },
+    {
+      "year_and_ceremony": "2013 86-я",
+      "title": "«Сталинград»",
+      "director": "Фёдор Бондарчук",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2012 85-я",
+      "title": "«Белый тигр»",
+      "director": "Карен Шахназаров",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2011 84-я",
+      "title": "«Утомлённые солнцем 2: Цитадель»",
+      "director": "Никита Михалков",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2010 83-я",
+      "title": "«Край»",
+      "director": "Алексей Учитель",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2009 82-я",
+      "title": "«Палата № 6»",
+      "director": "Александр Горновский и Карен Шахназаров",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2008 81-я",
+      "title": "«Русалка»",
+      "director": "Анна Меликян",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2007 80-я",
+      "title": "«12»",
+      "director": "Никита Михалков",
+      "result": "Номинирован"
+    },
+    {
+      "year_and_ceremony": "2006 79-я",
+      "title": "«9 рота»",
+      "director": "Фёдор Бондарчук",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2005 78-я",
+      "title": "«Итальянец»",
+      "director": "Андрей Кравчук",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2004 77-я",
+      "title": "«Ночной Дозор»",
+      "director": "Тимур Бекмамбетов",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2003 76-я",
+      "title": "«Возвращение»",
+      "director": "Андрей Звягинцев",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2002 75-я",
+      "title": "«Дом дураков»",
+      "director": "Андрей Кончаловский",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2001 74-я",
+      "title": "«Романовы. Венценосная семья»",
+      "director": "Глеб Панфилов",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "2000 73-я",
+      "title": "«Дневник его жены»",
+      "director": "Алексей Учитель",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "1999 72-я",
+      "title": "«Молох»",
+      "director": "Александр Сокуров",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "1998 71-я",
+      "title": "«Сибирский цирюльник»",
+      "director": "Никита Михалков",
+      "result": "Дисквалифицирован"
+    },
+    {
+      "year_and_ceremony": "1997 70-я",
+      "title": "«Вор»",
+      "director": "Павел Чухрай",
+      "result": "Номинирован"
+    },
+    {
+      "year_and_ceremony": "1996 69-я",
+      "title": "«Кавказский пленник»",
+      "director": "Сергей Бодров",
+      "result": "Номинирован"
+    },
+    {
+      "year_and_ceremony": "1995 68-я",
+      "title": "«Мусульманин»",
+      "director": "Владимир Хотиненко",
+      "result": "Не номинирован"
+    },
+    {
+      "year_and_ceremony": "1994 67-я",
+      "title": "«Утомлённые солнцем»",
+      "director": "Никита Михалков",
+      "result": "Получил «Оскар»"
+    },
+    {
+      "year_and_ceremony": "1993 66-я",
+      "title": "Не был выбран ни один фильм",
+      "director": "",
+      "result": ""
+    },
+    {
+      "year_and_ceremony": "1992 65-я",
+      "title": "«Урга — территория любви»",
+      "director": "Никита Михалков",
+      "result": "Номинирован"
+    }
+  ],
+  "meta": {
+    "title": "Претенденты на премию «Оскар» за лучший фильм на иностранном языке от России - Free Download",
+    "description": "Список фильмов, выдвинутых от России на премию «Оскар» за лучший фильм на иностранном языке, с режиссёром и результатом. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Претенденты на премию «Оскар» за лучший фильм на иностранном языке от России | ListBase",
+    "seo_description": "Download Претенденты на премию «Оскар» за лучший фильм на иностранном языке от России — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

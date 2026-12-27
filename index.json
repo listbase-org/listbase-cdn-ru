@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-27T02:26:27.676Z",
-  "total_datasets": 645,
-  "total_records": 234652,
+  "generated": "2026-12-27T02:26:36.411Z",
+  "total_datasets": 646,
+  "total_records": 234684,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -1373,6 +1373,31 @@
         "xlsx": {
           "name": "ru-obshchedostupnye-telekanaly-multipleksov_RU.xlsx",
           "size": 9327
+        }
+      }
+    },
+    {
+      "id": "ru-oskar-inostrannyy-film-pretendenty",
+      "name": "Претенденты на премию «Оскар» за лучший фильм на иностранном языке от России",
+      "category": "entertainment",
+      "record_count": 32,
+      "columns": [
+        "year_and_ceremony",
+        "title",
+        "director",
+        "result"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8463,
+      "files": {
+        "csv": {
+          "name": "ru-oskar-inostrannyy-film-pretendenty_RU.csv",
+          "size": 3388
+        },
+        "xlsx": {
+          "name": "ru-oskar-inostrannyy-film-pretendenty_RU.xlsx",
+          "size": 8393
         }
       }
     },
