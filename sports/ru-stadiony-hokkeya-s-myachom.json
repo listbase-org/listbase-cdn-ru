@@ -1,0 +1,248 @@
+{
+  "id": "ru-stadiony-hokkeya-s-myachom",
+  "name": "Стадионы России для хоккея с мячом",
+  "title": "Стадионы России для хоккея с мячом",
+  "description": "Список крытых и открытых стадионов России для хоккея с мячом с городом, вместимостью, командой и годом постройки.",
+  "category": "sports",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "capacity",
+      "label": "Capacity",
+      "type": "number"
+    },
+    {
+      "key": "team",
+      "label": "Team",
+      "type": "string"
+    },
+    {
+      "key": "built",
+      "label": "Built",
+      "type": "number"
+    },
+    {
+      "key": "venue_type",
+      "label": "Venue Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Арена «Ерофей»",
+      "city": "Хабаровск",
+      "capacity": "10000",
+      "team": "СКА-Нефтяник",
+      "built": "2013",
+      "venue_type": "Крытые"
+    },
+    {
+      "name": "ЛД «Крылатское»",
+      "city": "Москва",
+      "capacity": "7200",
+      "team": "Динамо",
+      "built": "2004",
+      "venue_type": "Крытые"
+    },
+    {
+      "name": "ЛД «Байкал»",
+      "city": "Иркутск",
+      "capacity": "6059",
+      "team": "Байкал-Энергия",
+      "built": "2020",
+      "venue_type": "Крытые"
+    },
+    {
+      "name": "ЛД «Кузбасс»",
+      "city": "Кемерово",
+      "capacity": "6000",
+      "team": "Кузбасс",
+      "built": "2021",
+      "venue_type": "Крытые"
+    },
+    {
+      "name": "Волга-Спорт-Арена",
+      "city": "Ульяновск",
+      "capacity": "5000",
+      "team": "Волга",
+      "built": "2014",
+      "venue_type": "Крытые"
+    },
+    {
+      "name": "Енисей",
+      "city": "Красноярск",
+      "capacity": "5000",
+      "team": "Енисей",
+      "built": "2018",
+      "venue_type": "Крытые"
+    },
+    {
+      "name": "Химик",
+      "city": "Кемерово",
+      "capacity": "34000",
+      "team": "",
+      "built": "1948",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Саяны",
+      "city": "Абакан",
+      "capacity": "21000",
+      "team": "Саяны",
+      "built": "1924",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Труд",
+      "city": "Нижний Новгород",
+      "capacity": "20079",
+      "team": "Старт",
+      "built": "1936",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Труд",
+      "city": "Иркутск",
+      "capacity": "15400",
+      "team": "",
+      "built": "1957",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Труд",
+      "city": "Архангельск",
+      "capacity": "10000",
+      "team": "Водник",
+      "built": "1973",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Сибсельмаш",
+      "city": "Новосибирск",
+      "capacity": "8500",
+      "team": "Сибсельмаш",
+      "built": "1972",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Респбуликанский стадион",
+      "city": "Сыктывкар",
+      "capacity": "8200",
+      "team": "Строитель",
+      "built": "1947",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Зоркий",
+      "city": "Красногорск",
+      "capacity": "8000",
+      "team": "Зоркий",
+      "built": "1948",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Ракета",
+      "city": "Казань",
+      "capacity": "7500",
+      "team": "Динамо — Ак Барс",
+      "built": "1947",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Родина",
+      "city": "Киров",
+      "capacity": "7500",
+      "team": "Родина",
+      "built": "1936",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Старт",
+      "city": "Нижний Новгород",
+      "capacity": "6200",
+      "team": "Старт",
+      "built": "1980",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Уральский трубник",
+      "city": "Первоуральск",
+      "capacity": "6000",
+      "team": "Уральский трубник, СКА-Свердловск",
+      "built": "1955",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Строитель",
+      "city": "Шелехов",
+      "capacity": "5500",
+      "team": "",
+      "built": "1958",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Динамо",
+      "city": "Уфа",
+      "capacity": "5000",
+      "team": "Кировец",
+      "built": "1934",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Строитель",
+      "city": "Мурманск",
+      "capacity": "5000",
+      "team": "Мурман",
+      "built": "",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Трудовые резервы",
+      "city": "Казань",
+      "capacity": "5000",
+      "team": "Ак Барс — Динамо (запасной)",
+      "built": "",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "Зенит",
+      "city": "Иркутск",
+      "capacity": "3500",
+      "team": "",
+      "built": "1957",
+      "venue_type": "Открытые"
+    },
+    {
+      "name": "СК «Обухово»",
+      "city": "пос. Обухово",
+      "capacity": "1500",
+      "team": "",
+      "built": "1939",
+      "venue_type": "Открытые"
+    }
+  ],
+  "meta": {
+    "title": "Стадионы России для хоккея с мячом - Free Download",
+    "description": "Список крытых и открытых стадионов России для хоккея с мячом с городом, вместимостью, командой и годом постройки. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Стадионы России для хоккея с мячом | ListBase",
+    "seo_description": "Download Стадионы России для хоккея с мячом — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

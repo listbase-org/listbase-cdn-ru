@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-27T02:26:18.421Z",
-  "total_datasets": 644,
-  "total_records": 234628,
+  "generated": "2026-12-27T02:26:27.676Z",
+  "total_datasets": 645,
+  "total_records": 234652,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -14987,6 +14987,33 @@
         "xlsx": {
           "name": "ru-rpl-poseshchaemost_RU.xlsx",
           "size": 7680
+        }
+      }
+    },
+    {
+      "id": "ru-stadiony-hokkeya-s-myachom",
+      "name": "Стадионы России для хоккея с мячом",
+      "category": "sports",
+      "record_count": 24,
+      "columns": [
+        "name",
+        "city",
+        "capacity",
+        "team",
+        "built",
+        "venue_type"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6811,
+      "files": {
+        "csv": {
+          "name": "ru-stadiony-hokkeya-s-myachom_RU.csv",
+          "size": 2262
+        },
+        "xlsx": {
+          "name": "ru-stadiony-hokkeya-s-myachom_RU.xlsx",
+          "size": 8120
         }
       }
     },
