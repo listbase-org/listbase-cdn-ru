@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-26T02:43:41.256Z",
-  "total_datasets": 643,
-  "total_records": 234593,
+  "generated": "2026-12-27T02:26:18.421Z",
+  "total_datasets": 644,
+  "total_records": 234628,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -1186,6 +1186,34 @@
         "xlsx": {
           "name": "ru-voennye-vuzy-rossii_RU.xlsx",
           "size": 10042
+        }
+      }
+    },
+    {
+      "id": "ru-vuzy-bashkortostana",
+      "name": "Высшие учебные заведения Башкортостана",
+      "category": "education",
+      "record_count": 35,
+      "columns": [
+        "name",
+        "ownership",
+        "founded",
+        "location",
+        "students",
+        "parent_location",
+        "institution_group"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 18590,
+      "files": {
+        "csv": {
+          "name": "ru-vuzy-bashkortostana_RU.csv",
+          "size": 11020
+        },
+        "xlsx": {
+          "name": "ru-vuzy-bashkortostana_RU.xlsx",
+          "size": 9229
         }
       }
     },
