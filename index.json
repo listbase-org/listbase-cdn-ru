@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-28T02:26:48.696Z",
-  "total_datasets": 647,
-  "total_records": 234792,
+  "generated": "2026-12-28T02:26:57.692Z",
+  "total_datasets": 648,
+  "total_records": 235439,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "economy",
@@ -388,6 +388,31 @@
         "xlsx": {
           "name": "ru-vylov-vodnykh-bioresursov_RU.xlsx",
           "size": 8776
+        }
+      }
+    },
+    {
+      "id": "ru-gerbovye-devizy-dvoryanskih-rodov",
+      "name": "Гербовые девизы дворянских родов Российской империи",
+      "category": "culture",
+      "record_count": 647,
+      "columns": [
+        "gerbovladeltsy",
+        "deviz_na_inostrannom",
+        "deviz_na_russkom",
+        "ogdr"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 126099,
+      "files": {
+        "csv": {
+          "name": "ru-gerbovye-devizy-dvoryanskih-rodov_RU.csv",
+          "size": 52979
+        },
+        "xlsx": {
+          "name": "ru-gerbovye-devizy-dvoryanskih-rodov_RU.xlsx",
+          "size": 35808
         }
       }
     },

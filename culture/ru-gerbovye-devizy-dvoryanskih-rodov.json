@@ -1,0 +1,3928 @@
+{
+  "id": "ru-gerbovye-devizy-dvoryanskih-rodov",
+  "name": "Гербовые девизы дворянских родов Российской империи",
+  "title": "Гербовые девизы дворянских родов Российской империи",
+  "description": "Девизы на гербах дворянских родов Российской империи на иностранном языке и в русском переводе, со ссылкой на Общий гербовник.",
+  "category": "culture",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 647,
+  "columns": [
+    {
+      "key": "gerbovladeltsy",
+      "label": "Gerbovladeltsy",
+      "type": "string"
+    },
+    {
+      "key": "deviz_na_inostrannom",
+      "label": "Deviz Na Inostrannom",
+      "type": "string"
+    },
+    {
+      "key": "deviz_na_russkom",
+      "label": "Deviz Na Russkom",
+      "type": "string"
+    },
+    {
+      "key": "ogdr",
+      "label": "Ogdr",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "gerbovladeltsy": "Абрагамсоны",
+      "deviz_na_inostrannom": "Nihil non potest fortis animus",
+      "deviz_na_russkom": "Сильному духу всё возможно",
+      "ogdr": "1, 2"
+    },
+    {
+      "gerbovladeltsy": "Аврамовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Не словами а делом",
+      "ogdr": "XV № 74"
+    },
+    {
+      "gerbovladeltsy": "Авринские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд и честь",
+      "ogdr": "СНГ"
+    },
+    {
+      "gerbovladeltsy": "Адлерберг (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вера и верность (c 1847)",
+      "ogdr": "IX № 18"
+    },
+    {
+      "gerbovladeltsy": "Азарьевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Свобода и труд",
+      "ogdr": "XVIII № 6"
+    },
+    {
+      "gerbovladeltsy": "Акимовы",
+      "deviz_na_inostrannom": "Deus, honor et gloria",
+      "deviz_na_russkom": "Бог, честь и слава",
+      "ogdr": "1, 14"
+    },
+    {
+      "gerbovladeltsy": "Акимовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Любовью и правдою — меч мой",
+      "ogdr": "XXI № 15"
+    },
+    {
+      "gerbovladeltsy": "Алабышевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "К свету и правде",
+      "ogdr": "XIX № 90"
+    },
+    {
+      "gerbovladeltsy": "Александровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Жизнь в труде",
+      "ogdr": "XV № 118"
+    },
+    {
+      "gerbovladeltsy": "Александровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Знанием и Трудом",
+      "ogdr": "XVII № 50"
+    },
+    {
+      "gerbovladeltsy": "Алексеевы",
+      "deviz_na_inostrannom": "Non inferiora secutus",
+      "deviz_na_russkom": "Не следуй низшему",
+      "ogdr": "1, 24"
+    },
+    {
+      "gerbovladeltsy": "Алексеевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Сила в знании",
+      "ogdr": "XVII № 58"
+    },
+    {
+      "gerbovladeltsy": "Амировы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "С Божиею помощью",
+      "ogdr": "XVIII № 126"
+    },
+    {
+      "gerbovladeltsy": "Андреев (Александр)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд и честность",
+      "ogdr": "1, 31"
+    },
+    {
+      "gerbovladeltsy": "Андреев (Валерьян)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд и правда",
+      "ogdr": "XV № 36"
+    },
+    {
+      "gerbovladeltsy": "Андреев (Владимир)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Всегда вперёд",
+      "ogdr": "XX № 38"
+    },
+    {
+      "gerbovladeltsy": "Аничковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верность земле и преданиям",
+      "ogdr": "XIV № 25"
+    },
+    {
+      "gerbovladeltsy": "Антоновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Искусством",
+      "ogdr": "XVII № 93"
+    },
+    {
+      "gerbovladeltsy": "Аракчеевы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Без лести предан (с 1799)",
+      "ogdr": "IV № 15 IX № 3."
+    },
+    {
+      "gerbovladeltsy": "Афанасьевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Ревность и верность",
+      "ogdr": "XVIII № 52"
+    },
+    {
+      "gerbovladeltsy": "Аш (бароны)",
+      "deviz_na_inostrannom": "Virtute duce",
+      "deviz_na_russkom": "Под руководством добродетели",
+      "ogdr": "V № 126."
+    },
+    {
+      "gerbovladeltsy": "Базаровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бог, честь, долг",
+      "ogdr": "XXI № 16"
+    },
+    {
+      "gerbovladeltsy": "Баранова (графиня)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу вера, правда Царю (с 1846)",
+      "ogdr": "XI № 17"
+    },
+    {
+      "gerbovladeltsy": "Баранцовы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Царю и родине",
+      "ogdr": "XIV № 10"
+    },
+    {
+      "gerbovladeltsy": "Барклай-де-Толли (князья)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верность и терпение (с 1813)",
+      "ogdr": "X № 1"
+    },
+    {
+      "gerbovladeltsy": "Барклай-де-Толли-Веймарнъ (князья)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верность и терпение (с 1813)",
+      "ogdr": "XIII № 4"
+    },
+    {
+      "gerbovladeltsy": "Барсуковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Господь моя защита",
+      "ogdr": "XVIII № 7"
+    },
+    {
+      "gerbovladeltsy": "Бартоломей",
+      "deviz_na_inostrannom": "Per aspera ad astra",
+      "deviz_na_russkom": "Через тернии к звёздам",
+      "ogdr": "XV № 34"
+    },
+    {
+      "gerbovladeltsy": "Баулины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "К высокому стремись",
+      "ogdr": "XIX № 70"
+    },
+    {
+      "gerbovladeltsy": "Башкировы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Неусыпность и правдою",
+      "ogdr": "XIV № 40"
+    },
+    {
+      "gerbovladeltsy": "Бачмановы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честию трудом и правдою",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Бегильдеевы (князья)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Стойкость и верность",
+      "ogdr": "XIX № 13"
+    },
+    {
+      "gerbovladeltsy": "Бедо",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Скромность и постоянство",
+      "ogdr": "XIII № 186"
+    },
+    {
+      "gerbovladeltsy": "Безбородко (графы)",
+      "deviz_na_inostrannom": "Labore et zelo",
+      "deviz_na_russkom": "Трудом и усердием",
+      "ogdr": "I № 29 МГ"
+    },
+    {
+      "gerbovladeltsy": "Безобразовы",
+      "deviz_na_inostrannom": "Res non verba",
+      "deviz_na_russkom": "Дела не слова",
+      "ogdr": "XIII № 92"
+    },
+    {
+      "gerbovladeltsy": "Беленихины",
+      "deviz_na_inostrannom": "Dominus nobiscum",
+      "deviz_na_russkom": "Господь с нами",
+      "ogdr": "V № 99"
+    },
+    {
+      "gerbovladeltsy": "Беликовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом и любовью",
+      "ogdr": "XIV № 85"
+    },
+    {
+      "gerbovladeltsy": "Белобровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Ты моя сила, Господи",
+      "ogdr": "XVIII № 65"
+    },
+    {
+      "gerbovladeltsy": "Белозёрские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Долг воина — отвага",
+      "ogdr": "XVIII № 66 МГ"
+    },
+    {
+      "gerbovladeltsy": "Беляевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "От востока свет",
+      "ogdr": "XX № 65"
+    },
+    {
+      "gerbovladeltsy": "Бенедиктовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правда и честь",
+      "ogdr": "XIII № 57"
+    },
+    {
+      "gerbovladeltsy": "Бенкендорфы (графы)",
+      "deviz_na_inostrannom": "Perseverance",
+      "deviz_na_russkom": "Настойчивость",
+      "ogdr": "БГ"
+    },
+    {
+      "gerbovladeltsy": "Беннигсены (графы)",
+      "deviz_na_inostrannom": "Durant virtute parata",
+      "deviz_na_russkom": "",
+      "ogdr": "СНГ"
+    },
+    {
+      "gerbovladeltsy": "Берг-фонъ (графы)",
+      "deviz_na_inostrannom": "Ora et labora",
+      "deviz_na_russkom": "Молись и трудись",
+      "ogdr": "XIII № 114"
+    },
+    {
+      "gerbovladeltsy": "Берлинские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правда и мужество",
+      "ogdr": "XX № 114"
+    },
+    {
+      "gerbovladeltsy": "Бестужевы-Рюмины (графы)",
+      "deviz_na_inostrannom": "In Deo salus mea (c 1742)",
+      "deviz_na_russkom": "В Боге моё спасение",
+      "ogdr": "I № 19"
+    },
+    {
+      "gerbovladeltsy": "Бильбасовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Сила в правде",
+      "ogdr": "XIV № 46"
+    },
+    {
+      "gerbovladeltsy": "Блахеры",
+      "deviz_na_inostrannom": "Disce et labora",
+      "deviz_na_russkom": "Учись и трудись",
+      "ogdr": "XIV № 140"
+    },
+    {
+      "gerbovladeltsy": "Блиохи",
+      "deviz_na_inostrannom": "Omnia labore",
+      "deviz_na_russkom": "Всё трудом",
+      "ogdr": "XIV № 106"
+    },
+    {
+      "gerbovladeltsy": "Блидины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Сила в правде и чести",
+      "ogdr": "XXI № 17"
+    },
+    {
+      "gerbovladeltsy": "Блудовы (графы)",
+      "deviz_na_inostrannom": "Non in aves, sed in angues",
+      "deviz_na_russkom": "Не на птиц, а на змей",
+      "ogdr": "XI № 15"
+    },
+    {
+      "gerbovladeltsy": "Бобровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Живи трудом и правдою",
+      "ogdr": "XVII № 126"
+    },
+    {
+      "gerbovladeltsy": "Бобринские (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу слава, жизнь тебе (с 1797)",
+      "ogdr": "I № 27"
+    },
+    {
+      "gerbovladeltsy": "Бобриковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Жизнь за правду",
+      "ogdr": "XVII № 89"
+    },
+    {
+      "gerbovladeltsy": "Боголюбовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом и правдою",
+      "ogdr": "XIII № 103"
+    },
+    {
+      "gerbovladeltsy": "Боголюбовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За верность и ревность",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Боде-Колычевы (бароны)",
+      "deviz_na_inostrannom": "Deus, honor, gloria",
+      "deviz_na_russkom": "Бог, честь, слава",
+      "ogdr": "XIII № 19"
+    },
+    {
+      "gerbovladeltsy": "Боткины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верою, верностью, трудом",
+      "ogdr": "XX № 124"
+    },
+    {
+      "gerbovladeltsy": "Борх (графы)",
+      "deviz_na_inostrannom": "Omne trinum perfectum",
+      "deviz_na_russkom": "Всякая троица совершенна",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Боссе",
+      "deviz_na_inostrannom": "Perfer et perficies",
+      "deviz_na_russkom": "Терпи и достигнешь",
+      "ogdr": "II № 65"
+    },
+    {
+      "gerbovladeltsy": "Боярские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Сильные впереди",
+      "ogdr": "XVI № 128"
+    },
+    {
+      "gerbovladeltsy": "Брагины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верою и трудом (с 1851)",
+      "ogdr": "XIII № 151 XI № 2"
+    },
+    {
+      "gerbovladeltsy": "Браницкие (графы)",
+      "deviz_na_inostrannom": "Pro fide et patria",
+      "deviz_na_russkom": "За веру и отечество",
+      "ogdr": "XI № 14"
+    },
+    {
+      "gerbovladeltsy": "Брискорны",
+      "deviz_na_inostrannom": "Tu numinis instar mihi",
+      "deviz_na_russkom": "Ты для меня подобие божества",
+      "ogdr": "IV № 144"
+    },
+    {
+      "gerbovladeltsy": "Броуны (графы Римской империи)",
+      "deviz_na_inostrannom": "Fidem servare genusque",
+      "deviz_na_russkom": "Вера спасет народы",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Бродовичи; (от Платона Матвеевича)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Разум и совесть",
+      "ogdr": "XVIII № 20"
+    },
+    {
+      "gerbovladeltsy": "Бруны",
+      "deviz_na_inostrannom": "Tenax propositi",
+      "deviz_na_russkom": "Твёрдость в твоём решении",
+      "ogdr": "II № 75"
+    },
+    {
+      "gerbovladeltsy": "Брюн-де-сент Гипполит",
+      "deviz_na_inostrannom": "Fide sed cui vide",
+      "deviz_na_russkom": "Смотри кому доверяешь",
+      "ogdr": "XIV № 76"
+    },
+    {
+      "gerbovladeltsy": "Брюсы (графа)",
+      "deviz_na_inostrannom": "Fuimus (с 1721)",
+      "deviz_na_russkom": "Мы были",
+      "ogdr": "II № 11"
+    },
+    {
+      "gerbovladeltsy": "Будлянские",
+      "deviz_na_inostrannom": "Amor patriae duleis",
+      "deviz_na_russkom": "",
+      "ogdr": "МГ"
+    },
+    {
+      "gerbovladeltsy": "Бутурлины (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Единому предан (с 1732)",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Буттлер",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честным трудом",
+      "ogdr": "XXI № 24"
+    },
+    {
+      "gerbovladeltsy": "Буда-Жемчужниковы",
+      "deviz_na_inostrannom": "Veritate, amore, honore",
+      "deviz_na_russkom": "Правдою, любовью, честию",
+      "ogdr": "XIII № 51"
+    },
+    {
+      "gerbovladeltsy": "Бутковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь и самоотвержение",
+      "ogdr": "XVI № 132"
+    },
+    {
+      "gerbovladeltsy": "Буши",
+      "deviz_na_inostrannom": "Frangor non flector",
+      "deviz_na_russkom": "Сломлюсь, а не согнусь",
+      "ogdr": "II № 95"
+    },
+    {
+      "gerbovladeltsy": "Буяльские",
+      "deviz_na_inostrannom": "Sagitta salutis",
+      "deviz_na_russkom": "Стрела счастья",
+      "ogdr": "XI № 152"
+    },
+    {
+      "gerbovladeltsy": "Быковы",
+      "deviz_na_inostrannom": "Labore et arte",
+      "deviz_na_russkom": "Трудом и искусством",
+      "ogdr": "XIV № 114"
+    },
+    {
+      "gerbovladeltsy": "Быковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За веру и правду",
+      "ogdr": "XX № 28"
+    },
+    {
+      "gerbovladeltsy": "Беликовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом и любовью",
+      "ogdr": "XIV № 104"
+    },
+    {
+      "gerbovladeltsy": "Бюлеры",
+      "deviz_na_inostrannom": "Deo et Caesari",
+      "deviz_na_russkom": "Богу и Государю",
+      "ogdr": "XI № 52"
+    },
+    {
+      "gerbovladeltsy": "Валевские (графы)",
+      "deviz_na_inostrannom": "Sto rectitudine",
+      "deviz_na_russkom": "Я стою прямой",
+      "ogdr": "ГЦП 1, 22"
+    },
+    {
+      "gerbovladeltsy": "Валуевы",
+      "deviz_na_inostrannom": "Amantib ivstit pietat et fidem",
+      "deviz_na_russkom": "",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Вальтеры",
+      "deviz_na_inostrannom": "Labore ac fide",
+      "deviz_na_russkom": "Трудом и верностью",
+      "ogdr": "XIV № 104"
+    },
+    {
+      "gerbovladeltsy": "Варшавские (князья), Паскевичи-Эриванские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь и верность",
+      "ogdr": "X № 3 и 14; XI № 1; МГ"
+    },
+    {
+      "gerbovladeltsy": "Васильевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Не казаться, а быть",
+      "ogdr": "XVI № 122"
+    },
+    {
+      "gerbovladeltsy": "Васильчиковы (князья)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Жизнь Царю, честь никому",
+      "ogdr": "XI № 5"
+    },
+    {
+      "gerbovladeltsy": "Варыпаевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Исполнит свой долг",
+      "ogdr": "XXI № 11"
+    },
+    {
+      "gerbovladeltsy": "Вейнеры",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд, знание, честь, слава",
+      "ogdr": "XIV № 115"
+    },
+    {
+      "gerbovladeltsy": "Вейсманы",
+      "deviz_na_inostrannom": "Für Ehre und Recht",
+      "deviz_na_russkom": "За честь и правду",
+      "ogdr": "XIII № 91"
+    },
+    {
+      "gerbovladeltsy": "Вейсы",
+      "deviz_na_inostrannom": "Per aspera ad astra",
+      "deviz_na_russkom": "По тернистому пути к звёздам",
+      "ogdr": "XIV № 168"
+    },
+    {
+      "gerbovladeltsy": "Верховцевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь, труд, наука",
+      "ogdr": "XIV № 108"
+    },
+    {
+      "gerbovladeltsy": "Вестфалены",
+      "deviz_na_inostrannom": "Primum omnium officium",
+      "deviz_na_russkom": "Прежде всего долг",
+      "ogdr": "XIV № 131"
+    },
+    {
+      "gerbovladeltsy": "Виллие (баронет)",
+      "deviz_na_inostrannom": "Labore et scientia",
+      "deviz_na_russkom": "Трудом и знанием",
+      "ogdr": "III № 42"
+    },
+    {
+      "gerbovladeltsy": "Виленкины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд и постоянство",
+      "ogdr": "XX № 61"
+    },
+    {
+      "gerbovladeltsy": "Вильчур",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Помогай страждущим",
+      "ogdr": "XX № 42"
+    },
+    {
+      "gerbovladeltsy": "Винклер-Ульрихсы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В Боге моя надежда",
+      "ogdr": "XVI № 66"
+    },
+    {
+      "gerbovladeltsy": "Виридарские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом и неусыпностью",
+      "ogdr": "XIII № 45 МГ"
+    },
+    {
+      "gerbovladeltsy": "Витгенштейны",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Чести моей никому не отдам",
+      "ogdr": "20, 10"
+    },
+    {
+      "gerbovladeltsy": "Витманы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудами",
+      "ogdr": "XVI № 64"
+    },
+    {
+      "gerbovladeltsy": "Вишняковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бог надежда моя",
+      "ogdr": "XVII № 107"
+    },
+    {
+      "gerbovladeltsy": "Владимировы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь, труд и терпение",
+      "ogdr": "XIV № 129"
+    },
+    {
+      "gerbovladeltsy": "Воловские",
+      "deviz_na_inostrannom": "Deum cole Regem serva",
+      "deviz_na_russkom": "Поклоняйтесь Богу и служите королю",
+      "ogdr": "ГЦП 1, 193"
+    },
+    {
+      "gerbovladeltsy": "Волошиновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь дороже жизни",
+      "ogdr": "XIII № 77"
+    },
+    {
+      "gerbovladeltsy": "Воронцовы (князья)",
+      "deviz_na_inostrannom": "Semper immota fides",
+      "deviz_na_russkom": "Верность никогда непоколебима (Вечно непоколебимая верность)",
+      "ogdr": "I № 28; XI № 3; XIV № 4; ГК"
+    },
+    {
+      "gerbovladeltsy": "Воронцовы-графы Шуваловы",
+      "deviz_na_inostrannom": "Semper immota fides",
+      "deviz_na_russkom": "Верность никогда непоколебима (Вечно непоколебимая верность)",
+      "ogdr": "I № 28; XI № 3; XIV № 4; ГК"
+    },
+    {
+      "gerbovladeltsy": "Воронцовы (графы)",
+      "deviz_na_inostrannom": "Semper immota fides",
+      "deviz_na_russkom": "Верность никогда непоколебима (Вечно непоколебимая верность)",
+      "ogdr": "I № 28; XI № 3; XIV № 4; ГК"
+    },
+    {
+      "gerbovladeltsy": "Воронцовы-Дашковы (графы)",
+      "deviz_na_inostrannom": "Semper immota fides",
+      "deviz_na_russkom": "Верность никогда непоколебима (Вечно непоколебимая верность)",
+      "ogdr": "XV № 5"
+    },
+    {
+      "gerbovladeltsy": "Вронченко",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом и честию",
+      "ogdr": "XI № 21"
+    },
+    {
+      "gerbovladeltsy": "Вронченко (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом и честию",
+      "ogdr": "XI № 21"
+    },
+    {
+      "gerbovladeltsy": "Воско",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудись и надейся",
+      "ogdr": "XIV № 166"
+    },
+    {
+      "gerbovladeltsy": "Вульф",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Стремясь, достигаю",
+      "ogdr": "XVIII № 45"
+    },
+    {
+      "gerbovladeltsy": "Вышнеградские",
+      "deviz_na_inostrannom": "Studio et labore",
+      "deviz_na_russkom": "Ревностью и трудом",
+      "ogdr": "III № 76"
+    },
+    {
+      "gerbovladeltsy": "Вяземские (князья)",
+      "deviz_na_inostrannom": "In deo spes mea",
+      "deviz_na_russkom": "",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Вязмитиновы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Путём правды и усердия",
+      "ogdr": "X № 6"
+    },
+    {
+      "gerbovladeltsy": "Гагарины-Стурдза (князья)",
+      "deviz_na_inostrannom": "Utrogue clarescere pulchrum",
+      "deviz_na_russkom": "Хорошо отличиться и в том и другом",
+      "ogdr": "ГК XI № 4"
+    },
+    {
+      "gerbovladeltsy": "Галкины",
+      "deviz_na_inostrannom": "Avorum respice mores",
+      "deviz_na_russkom": "Почитай нравы предков",
+      "ogdr": "XIII № 48 и 95"
+    },
+    {
+      "gerbovladeltsy": "Галкины-Враские",
+      "deviz_na_inostrannom": "Avorum respice mores",
+      "deviz_na_russkom": "Почитай нравы предков",
+      "ogdr": "XIII № 48 и 95"
+    },
+    {
+      "gerbovladeltsy": "Гальперты",
+      "deviz_na_inostrannom": "Proxima recta",
+      "deviz_na_russkom": "Ближайший путь прямой",
+      "ogdr": "IV № 10"
+    },
+    {
+      "gerbovladeltsy": "Гантоверы",
+      "deviz_na_inostrannom": "Per se ipsum",
+      "deviz_na_russkom": "Самим собою",
+      "ogdr": "XIII № 142"
+    },
+    {
+      "gerbovladeltsy": "Гантоверы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честью и трудом",
+      "ogdr": "XIX № 52"
+    },
+    {
+      "gerbovladeltsy": "Гардеры",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Всегда неизменен",
+      "ogdr": "XVIII № 44"
+    },
+    {
+      "gerbovladeltsy": "Гарднеры",
+      "deviz_na_inostrannom": "Valet anchora virtus",
+      "deviz_na_russkom": "Добродетель надёжный якорь",
+      "ogdr": "IV № 16"
+    },
+    {
+      "gerbovladeltsy": "Гаршинские",
+      "deviz_na_inostrannom": "Nescia fallere vita",
+      "deviz_na_russkom": "",
+      "ogdr": "ГЦП"
+    },
+    {
+      "gerbovladeltsy": "Гасманы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вся сила в труде",
+      "ogdr": "XIX № 84"
+    },
+    {
+      "gerbovladeltsy": "Гафферберги",
+      "deviz_na_inostrannom": "Gutta cavat lapidem",
+      "deviz_na_russkom": "Капля точит камень",
+      "ogdr": "XIV № 137"
+    },
+    {
+      "gerbovladeltsy": "Гезен",
+      "deviz_na_inostrannom": "O crux ave spes unica",
+      "deviz_na_russkom": "Да будь благославен крест — моя единственная надежда",
+      "ogdr": "XIII № 109"
+    },
+    {
+      "gerbovladeltsy": "Гельвих",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Молитвою и работаю",
+      "ogdr": "XVIII № 108"
+    },
+    {
+      "gerbovladeltsy": "Гейлеры",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вперёд",
+      "ogdr": "XVI № 110"
+    },
+    {
+      "gerbovladeltsy": "Гейманы",
+      "deviz_na_inostrannom": "Carpe diem",
+      "deviz_na_russkom": "Дорожи временем",
+      "ogdr": "IV № 26"
+    },
+    {
+      "gerbovladeltsy": "Гейнсы",
+      "deviz_na_inostrannom": "Laboremus",
+      "deviz_na_russkom": "Будем трудиться",
+      "ogdr": "IV № 27"
+    },
+    {
+      "gerbovladeltsy": "Гейне",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Всегда верен",
+      "ogdr": "XVI № 73"
+    },
+    {
+      "gerbovladeltsy": "Геники",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Помощь страждующим",
+      "ogdr": "XIV № 125"
+    },
+    {
+      "gerbovladeltsy": "Герн",
+      "deviz_na_inostrannom": "Per aspera ad astra",
+      "deviz_na_russkom": "По тернистому пути к звёздам",
+      "ogdr": "IV № 39"
+    },
+    {
+      "gerbovladeltsy": "Герингеры",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Будь, а не кажись",
+      "ogdr": "XIX № 39"
+    },
+    {
+      "gerbovladeltsy": "Германы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вся жизнь служба",
+      "ogdr": "XX № 41"
+    },
+    {
+      "gerbovladeltsy": "Гессе",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верностью и трудом",
+      "ogdr": "XVIII № 132"
+    },
+    {
+      "gerbovladeltsy": "Гуревичи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Путём правды",
+      "ogdr": "XV № 143"
+    },
+    {
+      "gerbovladeltsy": "Гудовичи (графы)",
+      "deviz_na_inostrannom": "Armis et labore",
+      "deviz_na_russkom": "",
+      "ogdr": "МГ"
+    },
+    {
+      "gerbovladeltsy": "Глазуновы (Иван)",
+      "deviz_na_inostrannom": "Quaerendo",
+      "deviz_na_russkom": "На поисках",
+      "ogdr": "IV № 52"
+    },
+    {
+      "gerbovladeltsy": "Глазуновы (Александр и Константин)",
+      "deviz_na_inostrannom": "Labor utilis",
+      "deviz_na_russkom": "Труд полезен",
+      "ogdr": "IV № 51"
+    },
+    {
+      "gerbovladeltsy": "Глебович-Полонские",
+      "deviz_na_inostrannom": "Acta non verda",
+      "deviz_na_russkom": "Дела не слова",
+      "ogdr": "XIV № 20"
+    },
+    {
+      "gerbovladeltsy": "Голицыны (князья) графы Остерманы",
+      "deviz_na_inostrannom": "Nec sol, nec frigora, mutant",
+      "deviz_na_russkom": "Ни зной, ни стужа, не изменят меня",
+      "ogdr": "I № 13; XII № 8"
+    },
+    {
+      "gerbovladeltsy": "Головкины (графы)",
+      "deviz_na_inostrannom": "Dedit haec insignia virtus (с 1710)",
+      "deviz_na_russkom": "Доблесть дала эти отличия",
+      "ogdr": "I № 16"
+    },
+    {
+      "gerbovladeltsy": "Голофтеевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом",
+      "ogdr": "XV № 80"
+    },
+    {
+      "gerbovladeltsy": "Гончаровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В честном труде успех",
+      "ogdr": "XVI № 133"
+    },
+    {
+      "gerbovladeltsy": "Гордоны",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Токмо честным трудом",
+      "ogdr": "XIX № 98"
+    },
+    {
+      "gerbovladeltsy": "Готвихи",
+      "deviz_na_inostrannom": "Scio, quod nescio",
+      "deviz_na_russkom": "Знаю, что не знаю",
+      "ogdr": "XIII № 183"
+    },
+    {
+      "gerbovladeltsy": "Гофманы",
+      "deviz_na_inostrannom": "Omnia cum tempore",
+      "deviz_na_russkom": "Всё со временем",
+      "ogdr": "XIV № 112"
+    },
+    {
+      "gerbovladeltsy": "Греве",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Век живи, век учись",
+      "ogdr": "IV № 68"
+    },
+    {
+      "gerbovladeltsy": "Грейг",
+      "deviz_na_inostrannom": "Strike sure",
+      "deviz_na_russkom": "Бей в цель",
+      "ogdr": "XX № 93"
+    },
+    {
+      "gerbovladeltsy": "Григорьевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудись, люби",
+      "ogdr": "XIX № 104"
+    },
+    {
+      "gerbovladeltsy": "Григоровичи-Барские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд моя сила",
+      "ogdr": "XX № 19"
+    },
+    {
+      "gerbovladeltsy": "Грушко",
+      "deviz_na_inostrannom": "Labore",
+      "deviz_na_russkom": "Трудом",
+      "ogdr": "IV № 86"
+    },
+    {
+      "gerbovladeltsy": "Грюнбладт",
+      "deviz_na_inostrannom": "Esto mihi in Deum protectorem",
+      "deviz_na_russkom": "Будь мне Бог защитником",
+      "ogdr": "XIV № 145"
+    },
+    {
+      "gerbovladeltsy": "Губкины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Ум и наука",
+      "ogdr": "IV № 88"
+    },
+    {
+      "gerbovladeltsy": "Губонины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Не себе. а родине",
+      "ogdr": "XII № 143"
+    },
+    {
+      "gerbovladeltsy": "Гудовичи (графы)",
+      "deviz_na_inostrannom": "Armis et labore",
+      "deviz_na_russkom": "Оружием и трудом",
+      "ogdr": "IV № 8; IX № 4; II № 128"
+    },
+    {
+      "gerbovladeltsy": "Гуттен-Чапские (графы)",
+      "deviz_na_inostrannom": "Vitam patriae honorem nemini",
+      "deviz_na_russkom": "Жизнь отечеству. честь никому",
+      "ogdr": "XIII № 9"
+    },
+    {
+      "gerbovladeltsy": "Дабижа (князья)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Тако хочет Бог",
+      "ogdr": "XVI № 3"
+    },
+    {
+      "gerbovladeltsy": "Давыдовы (Иван)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Братолюбие",
+      "ogdr": "XIV № 61"
+    },
+    {
+      "gerbovladeltsy": "Давыдовы (с 1881)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу и Государю",
+      "ogdr": "XIV № 28"
+    },
+    {
+      "gerbovladeltsy": "Давидовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правдою и добром",
+      "ogdr": "XIX № 53"
+    },
+    {
+      "gerbovladeltsy": "Дадиани-Мингрельские (князья)",
+      "deviz_na_inostrannom": "Hoc noli tangere",
+      "deviz_na_russkom": "Не прикасайся ко сему",
+      "ogdr": "XIII № 2"
+    },
+    {
+      "gerbovladeltsy": "Даниловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу, Царю, Отечеству",
+      "ogdr": "XVII № 47"
+    },
+    {
+      "gerbovladeltsy": "Даниловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Умом и трудом",
+      "ogdr": "XVIII № 26"
+    },
+    {
+      "gerbovladeltsy": "Дайнезе",
+      "deviz_na_inostrannom": "Prudenter et fortiter",
+      "deviz_na_russkom": "Разумно и храбро",
+      "ogdr": "XIII № 69"
+    },
+    {
+      "gerbovladeltsy": "Дворжицкие",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В единение сила — победа",
+      "ogdr": "XVIII № 9"
+    },
+    {
+      "gerbovladeltsy": "Двукраевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В вере просвещение",
+      "ogdr": "XVI № 67"
+    },
+    {
+      "gerbovladeltsy": "Дедюхины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бог моя надежда",
+      "ogdr": "XX № 131"
+    },
+    {
+      "gerbovladeltsy": "Де-ла-Тробе",
+      "deviz_na_inostrannom": "Tutto si fa",
+      "deviz_na_russkom": "Всё возможно",
+      "ogdr": "XIV № 44"
+    },
+    {
+      "gerbovladeltsy": "Деляновы (графы)",
+      "deviz_na_inostrannom": "Immobilis in mobili",
+      "deviz_na_russkom": "Неподвижен в подвижном",
+      "ogdr": "XIV № 11"
+    },
+    {
+      "gerbovladeltsy": "Демидовы князья Сан-Донато",
+      "deviz_na_inostrannom": "Acta non verba",
+      "deviz_na_russkom": "Дела не слова/Делами не словами",
+      "ogdr": "XIII № 66"
+    },
+    {
+      "gerbovladeltsy": "Демчинские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Работа — жизнь",
+      "ogdr": "XVIII № 47"
+    },
+    {
+      "gerbovladeltsy": "Ден",
+      "deviz_na_inostrannom": "Verbam animi proferre",
+      "deviz_na_russkom": "",
+      "ogdr": "СНГ"
+    },
+    {
+      "gerbovladeltsy": "Денисовы (графы) Орловы-Денисовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Службою и храбростью",
+      "ogdr": "VII № 4"
+    },
+    {
+      "gerbovladeltsy": "Депп",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За Царя и Русь",
+      "ogdr": "XIV № 141"
+    },
+    {
+      "gerbovladeltsy": "Державины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Силою Вышнею держуся",
+      "ogdr": "V № 38"
+    },
+    {
+      "gerbovladeltsy": "Дибич-Забалканские (графы)",
+      "deviz_na_inostrannom": "Suum cuigue",
+      "deviz_na_russkom": "Всякому своё",
+      "ogdr": "X № 13"
+    },
+    {
+      "gerbovladeltsy": "Дитцы (бароны)",
+      "deviz_na_inostrannom": "Deo Providente",
+      "deviz_na_russkom": "",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Дмитриевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верою и трудом",
+      "ogdr": "XIV № 93"
+    },
+    {
+      "gerbovladeltsy": "Дмитровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вера, верность, труд",
+      "ogdr": "XVI № 140"
+    },
+    {
+      "gerbovladeltsy": "Добронравовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь, труд и терпение",
+      "ogdr": "V № 31"
+    },
+    {
+      "gerbovladeltsy": "Добролюбовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Что сильно пылает — скоро сгорает",
+      "ogdr": "XXI № 48"
+    },
+    {
+      "gerbovladeltsy": "Доливо-Добровольский-Евдокимов (граф)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Собою",
+      "ogdr": "XII № 25"
+    },
+    {
+      "gerbovladeltsy": "Донауровы",
+      "deviz_na_inostrannom": "Tibi soli",
+      "deviz_na_russkom": "Тебе единому (с 1799)",
+      "ogdr": "IV № 142"
+    },
+    {
+      "gerbovladeltsy": "Донауровы",
+      "deviz_na_inostrannom": "Tibi soli",
+      "deviz_na_russkom": "Тебе единому (с 1799)",
+      "ogdr": "IV № 142"
+    },
+    {
+      "gerbovladeltsy": "Дробязгины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудолюбие вознаграждается",
+      "ogdr": "XIV № 18"
+    },
+    {
+      "gerbovladeltsy": "Друри",
+      "deviz_na_inostrannom": "Nil desperandum",
+      "deviz_na_russkom": "Не следует отчаиваться",
+      "ogdr": "V № 42"
+    },
+    {
+      "gerbovladeltsy": "Дубягские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бог, Отечество, Правда",
+      "ogdr": "XVIII № 128"
+    },
+    {
+      "gerbovladeltsy": "Дьяковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В труде отрада",
+      "ogdr": "XX № 66"
+    },
+    {
+      "gerbovladeltsy": "Евдокимовы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Собою",
+      "ogdr": "XII № 21"
+    },
+    {
+      "gerbovladeltsy": "Евневичи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верность и добродетель",
+      "ogdr": "XVI № 70"
+    },
+    {
+      "gerbovladeltsy": "Евтихеевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бескорыстие и правда",
+      "ogdr": "XVIII № 140"
+    },
+    {
+      "gerbovladeltsy": "Егоровы",
+      "deviz_na_inostrannom": "Labore",
+      "deviz_na_russkom": "Трудом",
+      "ogdr": "XIII № 175"
+    },
+    {
+      "gerbovladeltsy": "Егорьевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Прямым путём",
+      "ogdr": "XVIII № 22"
+    },
+    {
+      "gerbovladeltsy": "Елисеевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Будьте доблестны",
+      "ogdr": "XIX, 30"
+    },
+    {
+      "gerbovladeltsy": "Ельчаниновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За верность и ревность",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Епанчины",
+      "deviz_na_inostrannom": "Deus, fides, amor, virtus",
+      "deviz_na_russkom": "Бог, вера. любовь, добродетель",
+      "ogdr": "XIII № 32"
+    },
+    {
+      "gerbovladeltsy": "Еремеевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Право, истина и честь",
+      "ogdr": "XIX № 118 МГ"
+    },
+    {
+      "gerbovladeltsy": "Ершовы-Павловичи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За Бога, Царя-Самодержавца и Русь",
+      "ogdr": "XIX № 122"
+    },
+    {
+      "gerbovladeltsy": "Есауловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правдою и службою",
+      "ogdr": "XIV № 53"
+    },
+    {
+      "gerbovladeltsy": "Ефимовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Служу",
+      "ogdr": "XVIII № 24"
+    },
+    {
+      "gerbovladeltsy": "Ефремовские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Спеши осмотрительно",
+      "ogdr": "XV № 82"
+    },
+    {
+      "gerbovladeltsy": "Ждановы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Любовью к ближнему",
+      "ogdr": "XX № 49"
+    },
+    {
+      "gerbovladeltsy": "Жандр",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Прямо и твёрдо",
+      "ogdr": "XIII № 82"
+    },
+    {
+      "gerbovladeltsy": "Жуковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь побеждает всё",
+      "ogdr": "XIII № 119"
+    },
+    {
+      "gerbovladeltsy": "Жуковские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Боже Царя храни (с 1839)",
+      "ogdr": "XI № 136"
+    },
+    {
+      "gerbovladeltsy": "Завадовские (графы)",
+      "deviz_na_inostrannom": "Fieri praestat guam nasci",
+      "deviz_na_russkom": "Лучше быть пожалованным, чем родиться",
+      "ogdr": "I № 31 МГ"
+    },
+    {
+      "gerbovladeltsy": "Завелейские",
+      "deviz_na_inostrannom": "Omnia cum Deo",
+      "deviz_na_russkom": "Всё с Богом",
+      "ogdr": "XIV № 79"
+    },
+    {
+      "gerbovladeltsy": "Замятнины",
+      "deviz_na_inostrannom": "Acta sine verbis",
+      "deviz_na_russkom": "Дела без слов",
+      "ogdr": "XI № 30"
+    },
+    {
+      "gerbovladeltsy": "Залеманы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудами",
+      "ogdr": "XVI № 40"
+    },
+    {
+      "gerbovladeltsy": "Зарецкие",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правдою",
+      "ogdr": "XIII № 97"
+    },
+    {
+      "gerbovladeltsy": "Захерт (бароны)",
+      "deviz_na_inostrannom": "Merenti",
+      "deviz_na_russkom": "Заслуженному",
+      "ogdr": "XII № 38"
+    },
+    {
+      "gerbovladeltsy": "Зеленские",
+      "deviz_na_inostrannom": "In scientia veritas",
+      "deviz_na_russkom": "В знании правда",
+      "ogdr": "XIII № 161"
+    },
+    {
+      "gerbovladeltsy": "Зайченко",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Борись и надейся",
+      "ogdr": "XVIII № 68"
+    },
+    {
+      "gerbovladeltsy": "Зиссерманы",
+      "deviz_na_inostrannom": "Nil desperandum",
+      "deviz_na_russkom": "Не следует отчаиваться",
+      "ogdr": "XIV № 54"
+    },
+    {
+      "gerbovladeltsy": "Злобины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу, царю, родине",
+      "ogdr": "XX № 125"
+    },
+    {
+      "gerbovladeltsy": "Злоказовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честностью и трудом",
+      "ogdr": "XX № 95"
+    },
+    {
+      "gerbovladeltsy": "Знамеровские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "На страже",
+      "ogdr": "XV № 124"
+    },
+    {
+      "gerbovladeltsy": "Зотовы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верность и терпение (с 1710)",
+      "ogdr": "VIII № 3"
+    },
+    {
+      "gerbovladeltsy": "Зубовы (князья)",
+      "deviz_na_inostrannom": "Non sibi, sed imperio",
+      "deviz_na_russkom": "Не себе, а государству",
+      "ogdr": "VI № 4"
+    },
+    {
+      "gerbovladeltsy": "Зубовы (дворяне) (графы Рим. Импер)",
+      "deviz_na_inostrannom": "Meritis crescunt honores",
+      "deviz_na_russkom": "С заслугами возрастают почести",
+      "ogdr": "II № 25"
+    },
+    {
+      "gerbovladeltsy": "Зуевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Делом, а не словом",
+      "ogdr": "XIX № 58"
+    },
+    {
+      "gerbovladeltsy": "Зыбины",
+      "deviz_na_inostrannom": "Fuimus",
+      "deviz_na_russkom": "Мы были",
+      "ogdr": "III № 76"
+    },
+    {
+      "gerbovladeltsy": "Ивашкины-Потаповы",
+      "deviz_na_inostrannom": "Fortitudine",
+      "deviz_na_russkom": "Храбрость",
+      "ogdr": "XIV № 30"
+    },
+    {
+      "gerbovladeltsy": "Ивановы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Не за страх, но за совесть",
+      "ogdr": "XV № 40"
+    },
+    {
+      "gerbovladeltsy": "Ивковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд и терпение",
+      "ogdr": "XVIII № 8"
+    },
+    {
+      "gerbovladeltsy": "Игнатьевы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вере, Царю, Отечеству",
+      "ogdr": "VIII № 15"
+    },
+    {
+      "gerbovladeltsy": "Измалковы",
+      "deviz_na_inostrannom": "Pro patria moriamur",
+      "deviz_na_russkom": "Умрём за отечество",
+      "ogdr": "VIII № 25"
+    },
+    {
+      "gerbovladeltsy": "Изразцовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верен до смерти",
+      "ogdr": "XXI № 39"
+    },
+    {
+      "gerbovladeltsy": "Икавитцы",
+      "deviz_na_inostrannom": "In labore virtus",
+      "deviz_na_russkom": "В труде добродетель",
+      "ogdr": "XIV № 88"
+    },
+    {
+      "gerbovladeltsy": "Ике",
+      "deviz_na_inostrannom": "Honeste et publice",
+      "deviz_na_russkom": "",
+      "ogdr": "ГЦП"
+    },
+    {
+      "gerbovladeltsy": "Ильинские",
+      "deviz_na_inostrannom": "Aliis serviendo consumor",
+      "deviz_na_russkom": "Служба другим, истощаюсь",
+      "ogdr": "VI № 58"
+    },
+    {
+      "gerbovladeltsy": "Ильинских",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Доброе имя выше всего",
+      "ogdr": "XVII № 84"
+    },
+    {
+      "gerbovladeltsy": "Ильяшевичи",
+      "deviz_na_inostrannom": "Labore",
+      "deviz_na_russkom": "Трудом",
+      "ogdr": "XIV № 161"
+    },
+    {
+      "gerbovladeltsy": "Искрицкие",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Помяну милость твою в роды родов",
+      "ogdr": "VI № 154 МГ"
+    },
+    {
+      "gerbovladeltsy": "Истомины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Не оставлю пути чести и долга",
+      "ogdr": "VI № 70"
+    },
+    {
+      "gerbovladeltsy": "Иогихесс",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правда и труд",
+      "ogdr": "XIV № 133"
+    },
+    {
+      "gerbovladeltsy": "Казим-Бек",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд отечеству, честь себе",
+      "ogdr": "XIV № 41"
+    },
+    {
+      "gerbovladeltsy": "Казины",
+      "deviz_na_inostrannom": "Te Deum laudamus",
+      "deviz_na_russkom": "Тебе Бога хвалим",
+      "ogdr": "VII № 5"
+    },
+    {
+      "gerbovladeltsy": "Казицыны",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Храбростью обретён",
+      "ogdr": "XXI № 32"
+    },
+    {
+      "gerbovladeltsy": "Кайгородовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Долг и сердце",
+      "ogdr": "XV № 50"
+    },
+    {
+      "gerbovladeltsy": "Кайзеры",
+      "deviz_na_inostrannom": "Per ardua ad astra",
+      "deviz_na_russkom": "По тернистому пути к звёздам",
+      "ogdr": "VII № 7"
+    },
+    {
+      "gerbovladeltsy": "Калантарианц",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд и Знание",
+      "ogdr": "XVII № 114"
+    },
+    {
+      "gerbovladeltsy": "Канкрины (графы)",
+      "deviz_na_inostrannom": "Labore",
+      "deviz_na_russkom": "Трудом",
+      "ogdr": "X № 16"
+    },
+    {
+      "gerbovladeltsy": "Кантакузены (князья)",
+      "deviz_na_inostrannom": "Quae nocent — docent",
+      "deviz_na_russkom": "Беда учит",
+      "ogdr": "XII № 7"
+    },
+    {
+      "gerbovladeltsy": "Кантемировы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Наукою и службою",
+      "ogdr": "XIII № 156"
+    },
+    {
+      "gerbovladeltsy": "Капнисты (графы)",
+      "deviz_na_inostrannom": "Sub igne immotus",
+      "deviz_na_russkom": "Недвижим под огнём",
+      "ogdr": "XIII № 13 МГ"
+    },
+    {
+      "gerbovladeltsy": "Каргановы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Всю жизнь Царю",
+      "ogdr": "XV № 29"
+    },
+    {
+      "gerbovladeltsy": "Карелль",
+      "deviz_na_inostrannom": "Pro fide",
+      "deviz_na_russkom": "За верность",
+      "ogdr": "VII № 22"
+    },
+    {
+      "gerbovladeltsy": "Карповы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За правду и честь",
+      "ogdr": "XV № 92"
+    },
+    {
+      "gerbovladeltsy": "Кар",
+      "deviz_na_inostrannom": "Pro Christo et patria dulce periculum",
+      "deviz_na_russkom": "Страдание за Христа и отечество усладительно",
+      "ogdr": "IV № 76"
+    },
+    {
+      "gerbovladeltsy": "Касаткины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд и честность",
+      "ogdr": "VII № 29"
+    },
+    {
+      "gerbovladeltsy": "Кауфманы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь и совесть",
+      "ogdr": "XVIII № 133"
+    },
+    {
+      "gerbovladeltsy": "Каховские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Ни робости, ни дерзости",
+      "ogdr": "XVIII № 11"
+    },
+    {
+      "gerbovladeltsy": "Кеммерер",
+      "deviz_na_inostrannom": "Sit Sine crimine vita",
+      "deviz_na_russkom": "Да будет жизнь моя беспорочна",
+      "ogdr": "VII № 36"
+    },
+    {
+      "gerbovladeltsy": "Кене (бароны)",
+      "deviz_na_inostrannom": "We fear nae Foe",
+      "deviz_na_russkom": "Не боимся врага",
+      "ogdr": "XII № 40"
+    },
+    {
+      "gerbovladeltsy": "Кефала",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Великодушием побеждаю",
+      "ogdr": "XIV № 37"
+    },
+    {
+      "gerbovladeltsy": "Кинасты",
+      "deviz_na_inostrannom": "Qoud dubitas ne feceris",
+      "deviz_na_russkom": "В чём сомневаешся, того не делай",
+      "ogdr": "XIV № 110"
+    },
+    {
+      "gerbovladeltsy": "Кириловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Неизменно правдою",
+      "ogdr": "XVI № 78"
+    },
+    {
+      "gerbovladeltsy": "Киселёвы (графы)",
+      "deviz_na_inostrannom": "Aeguitate adseguar",
+      "deviz_na_russkom": "Да достигну чесностью",
+      "ogdr": "XI № 12"
+    },
+    {
+      "gerbovladeltsy": "Кич",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "На страже долга",
+      "ogdr": "XVII № 40"
+    },
+    {
+      "gerbovladeltsy": "Клейнмихели (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Усердие всё превозмогает",
+      "ogdr": "XI № 13"
+    },
+    {
+      "gerbovladeltsy": "Климовские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Твёрдость и верность",
+      "ogdr": "XIV № 67"
+    },
+    {
+      "gerbovladeltsy": "Ключаревы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вера, любовь и терпение",
+      "ogdr": "XVII № 110"
+    },
+    {
+      "gerbovladeltsy": "Ковалевские (Иван)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верность долгу и чести",
+      "ogdr": "XVI № 119"
+    },
+    {
+      "gerbovladeltsy": "Ковалевские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Неизменен",
+      "ogdr": "XXI № 59"
+    },
+    {
+      "gerbovladeltsy": "Ковалевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бога бойтеся, Царя чтите",
+      "ogdr": "7, 60"
+    },
+    {
+      "gerbovladeltsy": "Козаковские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верною, честною службою",
+      "ogdr": "XIX № 107"
+    },
+    {
+      "gerbovladeltsy": "Коленкины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Не изменяюсь",
+      "ogdr": "XVI № 28"
+    },
+    {
+      "gerbovladeltsy": "Коленковские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Живи, стремясь вперёд",
+      "ogdr": "XIX № 102"
+    },
+    {
+      "gerbovladeltsy": "Колесниковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За веру и царя",
+      "ogdr": "XX № 84"
+    },
+    {
+      "gerbovladeltsy": "Коллинс",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Будь верен до смерти",
+      "ogdr": "XVII № 111"
+    },
+    {
+      "gerbovladeltsy": "Колычевы",
+      "deviz_na_inostrannom": "Deus, honor et gloria",
+      "deviz_na_russkom": "Бог, честь и слава",
+      "ogdr": "II № 27"
+    },
+    {
+      "gerbovladeltsy": "Комиссаровы-Костромские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Рукою провидения",
+      "ogdr": "VII № 72"
+    },
+    {
+      "gerbovladeltsy": "Коновницыны (графы)",
+      "deviz_na_inostrannom": "Est immortale, quod opto",
+      "deviz_na_russkom": "То, чего желаю, бессмертно",
+      "ogdr": "X № 7"
+    },
+    {
+      "gerbovladeltsy": "Конради",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Знай меру",
+      "ogdr": "XIII № 144"
+    },
+    {
+      "gerbovladeltsy": "Корфы (графы)",
+      "deviz_na_inostrannom": "Fide sed cui vide",
+      "deviz_na_russkom": "Верь тому, что видишь",
+      "ogdr": "XI № 25"
+    },
+    {
+      "gerbovladeltsy": "Корфы (бароны)",
+      "deviz_na_inostrannom": "Fide sed cui vide",
+      "deviz_na_russkom": "Верь тому, что видишь",
+      "ogdr": "XII № 29"
+    },
+    {
+      "gerbovladeltsy": "Корша",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом",
+      "ogdr": "XIII № 105"
+    },
+    {
+      "gerbovladeltsy": "Копиевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Не поколеблет",
+      "ogdr": "VII № 92"
+    },
+    {
+      "gerbovladeltsy": "Копыткины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Следуй добродетели",
+      "ogdr": "XVI № 106"
+    },
+    {
+      "gerbovladeltsy": "Короченцовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бог мне надежда",
+      "ogdr": "XIX № 49"
+    },
+    {
+      "gerbovladeltsy": "Корш",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом",
+      "ogdr": "XIII 105."
+    },
+    {
+      "gerbovladeltsy": "Котляровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В добродетели cила",
+      "ogdr": "XVI № 36"
+    },
+    {
+      "gerbovladeltsy": "Котляровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В добродетели cила",
+      "ogdr": "XIX № 123"
+    },
+    {
+      "gerbovladeltsy": "Кох",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Помяну милость твою в роды родов",
+      "ogdr": "XIV № 132"
+    },
+    {
+      "gerbovladeltsy": "Коцебу",
+      "deviz_na_inostrannom": "Labore et perseverantia",
+      "deviz_na_russkom": "Трудом и выдержкою",
+      "ogdr": "XIII № 10"
+    },
+    {
+      "gerbovladeltsy": "Кочубеи",
+      "deviz_na_inostrannom": "Elevor ubi consumor",
+      "deviz_na_russkom": "Возвышаюсь, когда погибаю",
+      "ogdr": "III № 49 IV № 13 X № 4"
+    },
+    {
+      "gerbovladeltsy": "Кочубеи (графы)",
+      "deviz_na_inostrannom": "Elevor ubi consumor",
+      "deviz_na_russkom": "Возвышаюсь, когда погибаю",
+      "ogdr": "III № 49 IV № 13 X № 4"
+    },
+    {
+      "gerbovladeltsy": "Кочубеи (князья)",
+      "deviz_na_inostrannom": "Elevor ubi consumor",
+      "deviz_na_russkom": "Возвышаюсь, когда погибаю",
+      "ogdr": "III № 49 IV № 13 X № 4"
+    },
+    {
+      "gerbovladeltsy": "Красинские (графы)",
+      "deviz_na_inostrannom": "Vaillance et loyaute",
+      "deviz_na_russkom": "",
+      "ogdr": "ГЦП"
+    },
+    {
+      "gerbovladeltsy": "Крамер",
+      "deviz_na_inostrannom": "Semper probitas immota",
+      "deviz_na_russkom": "Всегда непоколебимая честность",
+      "ogdr": "XIV № 35"
+    },
+    {
+      "gerbovladeltsy": "Крейтон",
+      "deviz_na_inostrannom": "Fidelis",
+      "deviz_na_russkom": "Верен",
+      "ogdr": "XIV № 72"
+    },
+    {
+      "gerbovladeltsy": "Крейцы (графы)",
+      "deviz_na_inostrannom": "Sanguine et virtute",
+      "deviz_na_russkom": "Кровью и храбростью",
+      "ogdr": "XI № 26"
+    },
+    {
+      "gerbovladeltsy": "Крестьяновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд, честь и слава",
+      "ogdr": "XIV № 160"
+    },
+    {
+      "gerbovladeltsy": "Кристи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Смелым Бог владеет",
+      "ogdr": "XVIII № 18"
+    },
+    {
+      "gerbovladeltsy": "Кроненберги (Леопольд)",
+      "deviz_na_inostrannom": "Labor",
+      "deviz_na_russkom": "Труд",
+      "ogdr": "XVI № 13"
+    },
+    {
+      "gerbovladeltsy": "Кроненберги (Андрей)",
+      "deviz_na_inostrannom": "Semper recte",
+      "deviz_na_russkom": "Всегда прямо",
+      "ogdr": "VII № 123"
+    },
+    {
+      "gerbovladeltsy": "Кротковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Ничто меня не переменит",
+      "ogdr": "XVII № 14"
+    },
+    {
+      "gerbovladeltsy": "Кудрины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правда прежде всего",
+      "ogdr": "XIV № 39"
+    },
+    {
+      "gerbovladeltsy": "Кузнецовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Всё для отечества",
+      "ogdr": "XIV № 122"
+    },
+    {
+      "gerbovladeltsy": "Кулжинские",
+      "deviz_na_inostrannom": "Procede semper",
+      "deviz_na_russkom": "Всегда вперёд",
+      "ogdr": "XIV № 62"
+    },
+    {
+      "gerbovladeltsy": "Кульберги",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Берегу добродетель",
+      "ogdr": "XVI № 80"
+    },
+    {
+      "gerbovladeltsy": "Курбатовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Усердием",
+      "ogdr": "XIII № 179"
+    },
+    {
+      "gerbovladeltsy": "Курисы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Да будет правда",
+      "ogdr": "XIV № 50"
+    },
+    {
+      "gerbovladeltsy": "Кусовы (бароны)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом и твёрдостью",
+      "ogdr": "XII № 37"
+    },
+    {
+      "gerbovladeltsy": "Кутайсовы (бароны)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Живу одним и для одного (с 1799)",
+      "ogdr": "IV № 13"
+    },
+    {
+      "gerbovladeltsy": "Кутайсовы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Живу одним и для одного (с 1799)",
+      "ogdr": "IV № 14"
+    },
+    {
+      "gerbovladeltsy": "Кушелевы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За верность, храбрость и неутомимые труды (с 1799)",
+      "ogdr": "IV № 2"
+    },
+    {
+      "gerbovladeltsy": "Кушелевы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Единому предан",
+      "ogdr": "IV № 11"
+    },
+    {
+      "gerbovladeltsy": "Лабзины",
+      "deviz_na_inostrannom": "8, 1",
+      "deviz_na_russkom": "Знание и труд",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Лазаревы",
+      "deviz_na_inostrannom": "Disce pati",
+      "deviz_na_russkom": "Учись терпеть",
+      "ogdr": "XI № 28"
+    },
+    {
+      "gerbovladeltsy": "Лазаревы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вера, труд, правда (с 1874)",
+      "ogdr": "XIII № 130"
+    },
+    {
+      "gerbovladeltsy": "Лазаревы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Храбрым слава",
+      "ogdr": "XIX № 100"
+    },
+    {
+      "gerbovladeltsy": "Ламздорфы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу предаю мою надежду (с 1890)",
+      "ogdr": "x № 5"
+    },
+    {
+      "gerbovladeltsy": "Ламсдорфы-Галаганы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Господь моя надежда",
+      "ogdr": "XVII № 4"
+    },
+    {
+      "gerbovladeltsy": "Ланские (графы)",
+      "deviz_na_inostrannom": "Patientia et perseverantia",
+      "deviz_na_russkom": "",
+      "ogdr": "XII № 23"
+    },
+    {
+      "gerbovladeltsy": "Ларионовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За верность и ревность",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Ларионовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Исполнением долга",
+      "ogdr": "XVII № 54"
+    },
+    {
+      "gerbovladeltsy": "Ласси (графы)",
+      "deviz_na_inostrannom": "Meritis augentur honores",
+      "deviz_na_russkom": "Заслуги умножают честь",
+      "ogdr": "БГ"
+    },
+    {
+      "gerbovladeltsy": "Лебедевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Любовь и долг",
+      "ogdr": "XVII № 55"
+    },
+    {
+      "gerbovladeltsy": "Левашовы (графы)",
+      "deviz_na_inostrannom": "Virtuti et honori",
+      "deviz_na_russkom": "",
+      "ogdr": "XI № 9"
+    },
+    {
+      "gerbovladeltsy": "Левковец",
+      "deviz_na_inostrannom": "Labore",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII № 76"
+    },
+    {
+      "gerbovladeltsy": "Левенштерны",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Царю и ближним",
+      "ogdr": "XVIII № 76"
+    },
+    {
+      "gerbovladeltsy": "Леонтьевы",
+      "deviz_na_inostrannom": "Atvbara po kidiovita",
+      "deviz_na_russkom": "",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Леляновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верность и усердие",
+      "ogdr": "XIX № 65"
+    },
+    {
+      "gerbovladeltsy": "Леман",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу, Государю, Отечеству",
+      "ogdr": "XX № 75"
+    },
+    {
+      "gerbovladeltsy": "Ливен-фон (графы)",
+      "deviz_na_inostrannom": "Gott und dem kaiser",
+      "deviz_na_russkom": "Богу и Государь (с 1799)",
+      "ogdr": "IV № 9 X № 2"
+    },
+    {
+      "gerbovladeltsy": "Ливен-фон (князья",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу и Государь (с 1799)",
+      "ogdr": "IV № 9 X № 2"
+    },
+    {
+      "gerbovladeltsy": "Лигины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Закон, знание, труд",
+      "ogdr": "XV № 110"
+    },
+    {
+      "gerbovladeltsy": "Литке (графы)",
+      "deviz_na_inostrannom": "Vigilans servit",
+      "deviz_na_russkom": "",
+      "ogdr": "XII № 27"
+    },
+    {
+      "gerbovladeltsy": "Лихачёвы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верен долгу",
+      "ogdr": "XVIII № 61"
+    },
+    {
+      "gerbovladeltsy": "Логановы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу — Вера, Царю — Верность",
+      "ogdr": "XVII № 66"
+    },
+    {
+      "gerbovladeltsy": "Лопухины (князья)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Благодать",
+      "ogdr": "IV № 6"
+    },
+    {
+      "gerbovladeltsy": "Лопухины-Демидовы (князья)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бог — моя надежда",
+      "ogdr": "XIII № 5"
+    },
+    {
+      "gerbovladeltsy": "Лорис-Меликовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "С боя за братьев по Христу",
+      "ogdr": "XIII № 16"
+    },
+    {
+      "gerbovladeltsy": "Лермонтовы",
+      "deviz_na_inostrannom": "Sors mea Jesus",
+      "deviz_na_russkom": "Судьба моя Иисус",
+      "ogdr": "IV № 103"
+    },
+    {
+      "gerbovladeltsy": "Лукьяновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Каждому должное",
+      "ogdr": "XVI № 105"
+    },
+    {
+      "gerbovladeltsy": "Львовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Боже Царя храни",
+      "ogdr": "XI № 41"
+    },
+    {
+      "gerbovladeltsy": "Люце-фон",
+      "deviz_na_inostrannom": "Luce sua lucet",
+      "deviz_na_russkom": "",
+      "ogdr": "XX № 68"
+    },
+    {
+      "gerbovladeltsy": "Ляпишевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "С Богом вперёд",
+      "ogdr": "XVIII № 49"
+    },
+    {
+      "gerbovladeltsy": "Маврокордато",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Преданность и любовь",
+      "ogdr": "9, 1"
+    },
+    {
+      "gerbovladeltsy": "Мазаракия -Дебольцевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Всем светят",
+      "ogdr": "XIII № 49"
+    },
+    {
+      "gerbovladeltsy": "Мазинги",
+      "deviz_na_inostrannom": "Recte faciendo neminem timeas",
+      "deviz_na_russkom": "Действуя правильно - не сомневайся",
+      "ogdr": "XIV № 103"
+    },
+    {
+      "gerbovladeltsy": "Макавеевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь и слава спасшему знамя",
+      "ogdr": "XIII № 42"
+    },
+    {
+      "gerbovladeltsy": "Максимовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Жизнь моя Царю",
+      "ogdr": "XIX № 59"
+    },
+    {
+      "gerbovladeltsy": "Мамантовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бог моя надежда",
+      "ogdr": "XXI № 61"
+    },
+    {
+      "gerbovladeltsy": "Мануци (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Твоей есмъ азъ спаси мя",
+      "ogdr": "VI № 133"
+    },
+    {
+      "gerbovladeltsy": "Маразли",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь паче почести",
+      "ogdr": "9, 19"
+    },
+    {
+      "gerbovladeltsy": "Мардарьевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верою и службою",
+      "ogdr": "XXI № 34"
+    },
+    {
+      "gerbovladeltsy": "Марксы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Неустанными трудами",
+      "ogdr": "XVII № 139"
+    },
+    {
+      "gerbovladeltsy": "Марковы (графы Римской империи)",
+      "deviz_na_inostrannom": "Stabo quocumque ferar",
+      "deviz_na_russkom": "Устою, где бы ни был поставлен",
+      "ogdr": "I № 60"
+    },
+    {
+      "gerbovladeltsy": "Марковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верою и правдою",
+      "ogdr": "XIV № 135"
+    },
+    {
+      "gerbovladeltsy": "Маркаровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Мирно трудись",
+      "ogdr": "XVIII № 77"
+    },
+    {
+      "gerbovladeltsy": "Мартенсы",
+      "deviz_na_inostrannom": "Suum cuique",
+      "deviz_na_russkom": "Каждому своё",
+      "ogdr": "XIV № 164"
+    },
+    {
+      "gerbovladeltsy": "Мартыновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Оружием",
+      "ogdr": "XVIII № 37"
+    },
+    {
+      "gerbovladeltsy": "Масловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Всегда верный",
+      "ogdr": "XVII № 42"
+    },
+    {
+      "gerbovladeltsy": "Матвеевы (графы)",
+      "deviz_na_inostrannom": "Laboribus, meritis, virtute ас sanguine",
+      "deviz_na_russkom": "Трудами, заслугами, храбростью и кровью",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Матвеевы",
+      "deviz_na_inostrannom": "Semper augustum",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 15"
+    },
+    {
+      "gerbovladeltsy": "Матвеевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верою и любовью",
+      "ogdr": "XIX № 27"
+    },
+    {
+      "gerbovladeltsy": "Матвеевские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Силою твоею",
+      "ogdr": "XV № 126"
+    },
+    {
+      "gerbovladeltsy": "Майдели (бароны)",
+      "deviz_na_inostrannom": "Fidem genusque servamus",
+      "deviz_na_russkom": "",
+      "ogdr": "XII № 33"
+    },
+    {
+      "gerbovladeltsy": "Майковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Не останусь",
+      "ogdr": "ГК III № 67"
+    },
+    {
+      "gerbovladeltsy": "Махотины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верность долгу",
+      "ogdr": "XV № 35"
+    },
+    {
+      "gerbovladeltsy": "Мацко",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Своим мечом",
+      "ogdr": "XIX № 55"
+    },
+    {
+      "gerbovladeltsy": "Мевес -фон",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честью и правдою",
+      "ogdr": "XV № 48"
+    },
+    {
+      "gerbovladeltsy": "Мельгрен",
+      "deviz_na_inostrannom": "Labore honesto",
+      "deviz_na_russkom": "",
+      "ogdr": "9, 47"
+    },
+    {
+      "gerbovladeltsy": "Мердеры",
+      "deviz_na_inostrannom": "Nil admirari",
+      "deviz_na_russkom": "Ничему не удивляйся",
+      "ogdr": "XIII № 63"
+    },
+    {
+      "gerbovladeltsy": "Месняевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Токмо за совесть",
+      "ogdr": "XVIII № 56"
+    },
+    {
+      "gerbovladeltsy": "Мейнгард",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Искусством и трудом",
+      "ogdr": "XIV № 86"
+    },
+    {
+      "gerbovladeltsy": "Мейнгард",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Нет добра без труда",
+      "ogdr": "XIV № 169"
+    },
+    {
+      "gerbovladeltsy": "Микешины",
+      "deviz_na_inostrannom": "Per aspera ad astra",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 126"
+    },
+    {
+      "gerbovladeltsy": "Мингрельские (князья)",
+      "deviz_na_inostrannom": "Hoc Noli tangere",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII № 1 XIII № 2"
+    },
+    {
+      "gerbovladeltsy": "Мингрельские-Дадиани",
+      "deviz_na_inostrannom": "Hoc Noli tangere",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII № 1 XIII № 2"
+    },
+    {
+      "gerbovladeltsy": "Миллеры",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудолюбием",
+      "ogdr": "XIII № 54"
+    },
+    {
+      "gerbovladeltsy": "Милорадовичи (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Без страха и упрёка",
+      "ogdr": "XII № 30 МГ"
+    },
+    {
+      "gerbovladeltsy": "Минихи (графы)",
+      "deviz_na_inostrannom": "Obsequio et candore",
+      "deviz_na_russkom": "",
+      "ogdr": "БГ"
+    },
+    {
+      "gerbovladeltsy": "Минковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом честным",
+      "ogdr": "XVIII № 109"
+    },
+    {
+      "gerbovladeltsy": "Миончинские (графы)",
+      "deviz_na_inostrannom": "Gentem ex virtute, virtutem ex gente",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII № 22"
+    },
+    {
+      "gerbovladeltsy": "Митревичи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу молитва, Царю служба",
+      "ogdr": "XVI № 60"
+    },
+    {
+      "gerbovladeltsy": "Михайловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом и правдою",
+      "ogdr": "XIV № 102"
+    },
+    {
+      "gerbovladeltsy": "Михайловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Силою Всевышнего",
+      "ogdr": "XV № 57"
+    },
+    {
+      "gerbovladeltsy": "Михайловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "С Богом за Отечество",
+      "ogdr": "XVI № 101"
+    },
+    {
+      "gerbovladeltsy": "Михальские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу, царю, науке",
+      "ogdr": "XX № 60"
+    },
+    {
+      "gerbovladeltsy": "Михеевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Долг, честь и верность",
+      "ogdr": "XX № 76"
+    },
+    {
+      "gerbovladeltsy": "Могилянские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Путём науки",
+      "ogdr": "XV № 141"
+    },
+    {
+      "gerbovladeltsy": "Молявко-Высоцкие",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Даже если один",
+      "ogdr": "XXI № 19"
+    },
+    {
+      "gerbovladeltsy": "Мономаховы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Помятую честь своих предков",
+      "ogdr": "XVIII № 12"
+    },
+    {
+      "gerbovladeltsy": "Морголи",
+      "deviz_na_inostrannom": "Mai scordar",
+      "deviz_na_russkom": "Никогда не забывай",
+      "ogdr": "9, 91"
+    },
+    {
+      "gerbovladeltsy": "Морицы",
+      "deviz_na_inostrannom": "Memini",
+      "deviz_na_russkom": "Помнить",
+      "ogdr": "9, 93"
+    },
+    {
+      "gerbovladeltsy": "Мордвиновы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верностью и правдою (с 1834)",
+      "ogdr": "X № 10"
+    },
+    {
+      "gerbovladeltsy": "Мордвиновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За Царя",
+      "ogdr": "XIX № 7"
+    },
+    {
+      "gerbovladeltsy": "Мойхо",
+      "deviz_na_inostrannom": "Labor omnia vincit",
+      "deviz_na_russkom": "Труд побеждает всё",
+      "ogdr": "9, 88"
+    },
+    {
+      "gerbovladeltsy": "Мукаевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом достиг почести",
+      "ogdr": "XV № 105"
+    },
+    {
+      "gerbovladeltsy": "Муравьёвы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Не посрамим земли русской",
+      "ogdr": "XVI № 5"
+    },
+    {
+      "gerbovladeltsy": "Муравьёвы-Апостолы - Коробьины",
+      "deviz_na_inostrannom": "Tria In Uno",
+      "deviz_na_russkom": "Трое в одном",
+      "ogdr": "XV № 16"
+    },
+    {
+      "gerbovladeltsy": "Мусины-Юрьевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Сила Божия в немощи совершается",
+      "ogdr": "VII № 171"
+    },
+    {
+      "gerbovladeltsy": "Муженковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Храбрость и честь",
+      "ogdr": "XIX № 72"
+    },
+    {
+      "gerbovladeltsy": "Мятлевы",
+      "deviz_na_inostrannom": "Virtus meliora ministrat",
+      "deviz_na_russkom": "Доблесть доставляет лучшее",
+      "ogdr": "VI № 8"
+    },
+    {
+      "gerbovladeltsy": "Направник",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом и искусством",
+      "ogdr": "10, 4"
+    },
+    {
+      "gerbovladeltsy": "Натансон",
+      "deviz_na_inostrannom": "Veritate ac labore",
+      "deviz_na_russkom": "",
+      "ogdr": "10, 7"
+    },
+    {
+      "gerbovladeltsy": "Назарьевские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь службы выше награды",
+      "ogdr": "XIX № 134"
+    },
+    {
+      "gerbovladeltsy": "Назимовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Сила в доброте и вере",
+      "ogdr": "XX № 11"
+    },
+    {
+      "gerbovladeltsy": "Невинские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В невинности сила",
+      "ogdr": "XVIII № 57"
+    },
+    {
+      "gerbovladeltsy": "Неверович",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вера, честь, долг и труд",
+      "ogdr": "XIX № 6"
+    },
+    {
+      "gerbovladeltsy": "Нежинский",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бог — моя защита",
+      "ogdr": "10, 43"
+    },
+    {
+      "gerbovladeltsy": "Никитины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Сила в вере",
+      "ogdr": "XX № 86"
+    },
+    {
+      "gerbovladeltsy": "Николаи (бароны Римской империи)",
+      "deviz_na_inostrannom": "Sustine et abstine",
+      "deviz_na_russkom": "Выдерживай и воздерживайся",
+      "ogdr": "XI № 51"
+    },
+    {
+      "gerbovladeltsy": "Николаи",
+      "deviz_na_inostrannom": "Semper veritas",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 38"
+    },
+    {
+      "gerbovladeltsy": "Никольские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Все за одного — один за всех",
+      "ogdr": "XVIII № 62"
+    },
+    {
+      "gerbovladeltsy": "Новосильцевы (Шель)",
+      "deviz_na_inostrannom": "Honeste et publice",
+      "deviz_na_russkom": "Честь — обществу",
+      "ogdr": "VIII № 11"
+    },
+    {
+      "gerbovladeltsy": "Новосильцевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Достойно и для всех (лат)",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Норовы",
+      "deviz_na_inostrannom": "Omnia si perdas animam seruare memento",
+      "deviz_na_russkom": "Если всё погубишь, помни о сохранении души",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Норман",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу и Царю",
+      "ogdr": "XV № 87"
+    },
+    {
+      "gerbovladeltsy": "Обидины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Всё Царю и Отечеству",
+      "ogdr": "XIV № 130"
+    },
+    {
+      "gerbovladeltsy": "Обольяниновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Твердостью и усердием",
+      "ogdr": "IV № 62"
+    },
+    {
+      "gerbovladeltsy": "Образцовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд, польза, усердие",
+      "ogdr": "10, 45"
+    },
+    {
+      "gerbovladeltsy": "Оверы",
+      "deviz_na_inostrannom": "Nec aspera terrent",
+      "deviz_na_russkom": "",
+      "ogdr": "10, 50"
+    },
+    {
+      "gerbovladeltsy": "Олсуфьевы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Никто, как Бог",
+      "ogdr": "XII № 19"
+    },
+    {
+      "gerbovladeltsy": "Оппенгеймы",
+      "deviz_na_inostrannom": "Humanitate et labore",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII № 176"
+    },
+    {
+      "gerbovladeltsy": "Орловы (графы) (графы Римской империи)",
+      "deviz_na_inostrannom": "Fortitudine et constantia (c 1762)",
+      "deviz_na_russkom": "",
+      "ogdr": "I № 23 I № 24 X № 9 XI № 6 XII № 10"
+    },
+    {
+      "gerbovladeltsy": "Орловы (князья)",
+      "deviz_na_inostrannom": "Fortitudine et constantia (c 1762)",
+      "deviz_na_russkom": "",
+      "ogdr": "I № 23 I № 24 X № 9 XI № 6 XII № 10"
+    },
+    {
+      "gerbovladeltsy": "Орловы-Давыдовы (графы)",
+      "deviz_na_inostrannom": "Fortitudine et constantia",
+      "deviz_na_russkom": "",
+      "ogdr": "XII № 17"
+    },
+    {
+      "gerbovladeltsy": "Орловы-Денисовы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Службой и храбростью",
+      "ogdr": "VIII № 4"
+    },
+    {
+      "gerbovladeltsy": "Орловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Силою правды",
+      "ogdr": "XVII № 132"
+    },
+    {
+      "gerbovladeltsy": "О\" Рурки (графы)",
+      "deviz_na_inostrannom": "Victoriosus, victorieux",
+      "deviz_na_russkom": "",
+      "ogdr": "БГ"
+    },
+    {
+      "gerbovladeltsy": "Осиповы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Служение истине и добру",
+      "ogdr": "XIII № 145"
+    },
+    {
+      "gerbovladeltsy": "Остен-Сакены (графы)",
+      "deviz_na_inostrannom": "Honor honestas patria",
+      "deviz_na_russkom": "",
+      "ogdr": "XII № 15"
+    },
+    {
+      "gerbovladeltsy": "Остерманы (бароны)",
+      "deviz_na_inostrannom": "Fuimus (c 1721)",
+      "deviz_na_russkom": "",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Остерманы (бароны)",
+      "deviz_na_inostrannom": "Nec sol nec frigora mutant",
+      "deviz_na_russkom": "",
+      "ogdr": "II № 13"
+    },
+    {
+      "gerbovladeltsy": "Остроумовы",
+      "deviz_na_inostrannom": "Amanti Justitiam, Pietatem, Fidem; (изм. девиз ордена Святой Анны )",
+      "deviz_na_russkom": "Любящий правду, благочестие, верность",
+      "ogdr": "XIII № 126"
+    },
+    {
+      "gerbovladeltsy": "Остророг",
+      "deviz_na_inostrannom": "«Contentus sue vere sorte»",
+      "deviz_na_russkom": "",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Оффенберг",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Будь твёрд и мужествен",
+      "ogdr": "XX № 78"
+    },
+    {
+      "gerbovladeltsy": "Павловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честность и стойкость",
+      "ogdr": "XX № 71"
+    },
+    {
+      "gerbovladeltsy": "Палены (графы)",
+      "deviz_na_inostrannom": "Constantia et zelo",
+      "deviz_na_russkom": "",
+      "ogdr": "IV № 10"
+    },
+    {
+      "gerbovladeltsy": "Палтовы",
+      "deviz_na_inostrannom": "Memor sum bonorum",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII № 31"
+    },
+    {
+      "gerbovladeltsy": "Панины (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За веру и верность",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Пашутины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Справедливость и неустанный труд",
+      "ogdr": "XVI № 116"
+    },
+    {
+      "gerbovladeltsy": "Пащенко-Розвадовские",
+      "deviz_na_inostrannom": "Pro dro imperatore officio",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 8"
+    },
+    {
+      "gerbovladeltsy": "Певцовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Жизнь Царю и Родине",
+      "ogdr": "XIX № 4"
+    },
+    {
+      "gerbovladeltsy": "Пель",
+      "deviz_na_inostrannom": "Nitimur in altius",
+      "deviz_na_russkom": "Стремимся ввысь",
+      "ogdr": "XIV № 118"
+    },
+    {
+      "gerbovladeltsy": "Перовские (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Не слыть, а быть",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Перловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь во труд",
+      "ogdr": "XV № 28."
+    },
+    {
+      "gerbovladeltsy": "Перль",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Постоянством и трудом",
+      "ogdr": "XVI № 102"
+    },
+    {
+      "gerbovladeltsy": "Пестеревы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Сила в труде",
+      "ogdr": "XIX № 66"
+    },
+    {
+      "gerbovladeltsy": "Петерс",
+      "deviz_na_inostrannom": "Ora et labora",
+      "deviz_na_russkom": "Молись и трудись",
+      "ogdr": "XV № 75"
+    },
+    {
+      "gerbovladeltsy": "Петровы (протоиеирей)",
+      "deviz_na_inostrannom": "Multa paucis",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII. № 171"
+    },
+    {
+      "gerbovladeltsy": "Петровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Терпение и труд",
+      "ogdr": "XVII № 49"
+    },
+    {
+      "gerbovladeltsy": "Петроковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Учись и служи",
+      "ogdr": "XIV № 83"
+    },
+    {
+      "gerbovladeltsy": "Пилкины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Всегда прямым путём",
+      "ogdr": "XVI № 42"
+    },
+    {
+      "gerbovladeltsy": "Плансоны",
+      "deviz_na_inostrannom": "Perseverez",
+      "deviz_na_russkom": "Пребывайте доблестными",
+      "ogdr": "XIX № 73, 112"
+    },
+    {
+      "gerbovladeltsy": "Платовы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За верность, храбрость и неутомимые труды (с 1812)",
+      "ogdr": "IX № 5"
+    },
+    {
+      "gerbovladeltsy": "Платоновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "",
+      "ogdr": "XV № 62"
+    },
+    {
+      "gerbovladeltsy": "Плеске",
+      "deviz_na_inostrannom": "Fac et spera",
+      "deviz_na_russkom": "Действуй и надейся",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Поггенполи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верен слову",
+      "ogdr": "XVI № 111"
+    },
+    {
+      "gerbovladeltsy": "Подгорецкие",
+      "deviz_na_inostrannom": "Aut vincere aut more",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 26"
+    },
+    {
+      "gerbovladeltsy": "Подруцкие",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правдою, трудом и отвагою",
+      "ogdr": "XX № 54"
+    },
+    {
+      "gerbovladeltsy": "Полидоровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верностью и постоянством",
+      "ogdr": "XV № 111"
+    },
+    {
+      "gerbovladeltsy": "Политковские",
+      "deviz_na_inostrannom": "Deo duce",
+      "deviz_na_russkom": "",
+      "ogdr": "V № 133 МГ"
+    },
+    {
+      "gerbovladeltsy": "Полушкины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Полагайся на себя",
+      "ogdr": "XVI № 18"
+    },
+    {
+      "gerbovladeltsy": "Поляковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бог моя помощь",
+      "ogdr": "XVIII № 28 и 29"
+    },
+    {
+      "gerbovladeltsy": "Пономарёвы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В бурях покой",
+      "ogdr": "XIX № 50"
+    },
+    {
+      "gerbovladeltsy": "Поповы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Своим трудом",
+      "ogdr": "XIV № 155"
+    },
+    {
+      "gerbovladeltsy": "Поповы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верь Богу и себе",
+      "ogdr": "XVII № 113"
+    },
+    {
+      "gerbovladeltsy": "Поповы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честию",
+      "ogdr": "XIX № 103"
+    },
+    {
+      "gerbovladeltsy": "Поповичи-Липовац",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Смелым Бог владеет",
+      "ogdr": "XVII № 72"
+    },
+    {
+      "gerbovladeltsy": "Потаповы",
+      "deviz_na_inostrannom": "Fortitudine",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 16"
+    },
+    {
+      "gerbovladeltsy": "Потаповы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Молитвою и трудом",
+      "ogdr": "XVIII № 101"
+    },
+    {
+      "gerbovladeltsy": "Поццо ди-Борго (графы)",
+      "deviz_na_inostrannom": "Virtute et consilio",
+      "deviz_na_russkom": "",
+      "ogdr": "X № 10"
+    },
+    {
+      "gerbovladeltsy": "Правиковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Сила во чести и правде",
+      "ogdr": "XIV № 27"
+    },
+    {
+      "gerbovladeltsy": "Преображенские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верою и трудами",
+      "ogdr": "XVI № 55"
+    },
+    {
+      "gerbovladeltsy": "Прибыльские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Прежде о других, потом о себе",
+      "ogdr": "XIV № 139"
+    },
+    {
+      "gerbovladeltsy": "Путятины (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Не нам, а имени твоему",
+      "ogdr": "XII № 16"
+    },
+    {
+      "gerbovladeltsy": "Пфейферы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Ум, труд, вера",
+      "ogdr": "XIV № 100"
+    },
+    {
+      "gerbovladeltsy": "Пчелины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Прямо",
+      "ogdr": "XIX № 56"
+    },
+    {
+      "gerbovladeltsy": "Радзивиллы (князья)",
+      "deviz_na_inostrannom": "Bóg nam radzi",
+      "deviz_na_russkom": "Нам советует Бог",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Разумовские (графы)",
+      "deviz_na_inostrannom": "Famam extendere factis",
+      "deviz_na_russkom": "Славу умножим делами",
+      "ogdr": "ГК; МГ I № 22"
+    },
+    {
+      "gerbovladeltsy": "Рахманиновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За верность и ревность",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Розвадовские (графы) Пащенко-Развадовские (графы)",
+      "deviz_na_inostrannom": "Pro deo imperatore officio",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 7, 8"
+    },
+    {
+      "gerbovladeltsy": "Радкевичи",
+      "deviz_na_inostrannom": "Suum cuique",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 97"
+    },
+    {
+      "gerbovladeltsy": "Растопчины (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честью и верностью",
+      "ogdr": "IV № 12"
+    },
+    {
+      "gerbovladeltsy": "Раттэль",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Жизнь царю и Отечеству",
+      "ogdr": "XX № 92"
+    },
+    {
+      "gerbovladeltsy": "Ратьковы-Рожновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правом и правдою",
+      "ogdr": "XV № 24"
+    },
+    {
+      "gerbovladeltsy": "Раймонд-Моден (французские графы)",
+      "deviz_na_inostrannom": "Sauciat et defendit",
+      "deviz_na_russkom": "",
+      "ogdr": "VI № 134"
+    },
+    {
+      "gerbovladeltsy": "Редриковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вера, человеколюбие и правосудие",
+      "ogdr": "XVII № 15"
+    },
+    {
+      "gerbovladeltsy": "Редько",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В труде сила",
+      "ogdr": "XVII № 52"
+    },
+    {
+      "gerbovladeltsy": "Ремизовы",
+      "deviz_na_inostrannom": "Ora et labora",
+      "deviz_na_russkom": "Молись и трудись",
+      "ogdr": "XIII № 170"
+    },
+    {
+      "gerbovladeltsy": "Реут",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Храбрость, честь и слава",
+      "ogdr": "XVIII № 74"
+    },
+    {
+      "gerbovladeltsy": "Риттеры",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь и слава",
+      "ogdr": "12, 30"
+    },
+    {
+      "gerbovladeltsy": "Романовские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Моё имя — мой щит",
+      "ogdr": "XXI № 28"
+    },
+    {
+      "gerbovladeltsy": "Романченки",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Терпением",
+      "ogdr": "XIII № 152"
+    },
+    {
+      "gerbovladeltsy": "Розвадовские (графы)",
+      "deviz_na_inostrannom": "Pro dro imperatore officio",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 7"
+    },
+    {
+      "gerbovladeltsy": "Розенкампф (бароны)",
+      "deviz_na_inostrannom": "Principi legi patriae",
+      "deviz_na_russkom": "Отечество — прежде всего",
+      "ogdr": "ВКФ"
+    },
+    {
+      "gerbovladeltsy": "Розенблат",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честными трудами",
+      "ogdr": "XVIII № 86"
+    },
+    {
+      "gerbovladeltsy": "Розмариц-Новаковичи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верность царю и отечеству",
+      "ogdr": "XX № 133"
+    },
+    {
+      "gerbovladeltsy": "Роте",
+      "deviz_na_inostrannom": "Labore more ad astra",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 157"
+    },
+    {
+      "gerbovladeltsy": "Розовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вера, надежда, любовь",
+      "ogdr": "XIX № 101"
+    },
+    {
+      "gerbovladeltsy": "Рудаковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Благодарному моя заслуга",
+      "ogdr": "XIII № 123"
+    },
+    {
+      "gerbovladeltsy": "Румянцевы (графы)",
+      "deviz_na_inostrannom": "Non solum armis",
+      "deviz_na_russkom": "",
+      "ogdr": "ГК III № 4"
+    },
+    {
+      "gerbovladeltsy": "Ржевуские (графы)",
+      "deviz_na_inostrannom": "Nie czyn, nie cierp",
+      "deviz_na_russkom": "",
+      "ogdr": "XII № 20"
+    },
+    {
+      "gerbovladeltsy": "Рутницкие",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу и Родине",
+      "ogdr": "XXI № 46"
+    },
+    {
+      "gerbovladeltsy": "Савурские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "С нами вера, честь и верность",
+      "ogdr": "XVIII № 59"
+    },
+    {
+      "gerbovladeltsy": "Салтыковы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За верность, усердие и труды За верность и ревность (с 1790)",
+      "ogdr": "II № 15 IX № 2 XV № 136"
+    },
+    {
+      "gerbovladeltsy": "Салтыковы (князья)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За верность, усердие и труды За верность и ревность (с 1790)",
+      "ogdr": "II № 15 IX № 2 XV № 136"
+    },
+    {
+      "gerbovladeltsy": "Салтыковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Терпением и трудом",
+      "ogdr": "II № 15 IX № 2 XV № 136"
+    },
+    {
+      "gerbovladeltsy": "Сапежко",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Служи правде, помни долг",
+      "ogdr": "XXI № 20"
+    },
+    {
+      "gerbovladeltsy": "Саркисовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правдою и трудом",
+      "ogdr": "XVI № 43"
+    },
+    {
+      "gerbovladeltsy": "Саханские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правда и труд",
+      "ogdr": "XIII № 93"
+    },
+    {
+      "gerbovladeltsy": "Свешниковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вера, правда, труд (с 1878)",
+      "ogdr": "XIII № 113"
+    },
+    {
+      "gerbovladeltsy": "Свиридовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правдою и честью",
+      "ogdr": "XIX № 46"
+    },
+    {
+      "gerbovladeltsy": "Секиринские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верностью, храбростью, честью и трудом",
+      "ogdr": "XIV № 143"
+    },
+    {
+      "gerbovladeltsy": "Сергеевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь и правда",
+      "ogdr": "XV № 67"
+    },
+    {
+      "gerbovladeltsy": "Серебряковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Прямым путём",
+      "ogdr": "X № 6"
+    },
+    {
+      "gerbovladeltsy": "Сеславины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Горжусь предками",
+      "ogdr": "XVIII № 16"
+    },
+    {
+      "gerbovladeltsy": "Силины",
+      "deviz_na_inostrannom": "Pro imperatore dulce periculum",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 57"
+    },
+    {
+      "gerbovladeltsy": "Симолины (бароны)",
+      "deviz_na_inostrannom": "Szabat es hiv; Frei und treu",
+      "deviz_na_russkom": "Свободен и верен",
+      "ogdr": "СНГ, БГ"
+    },
+    {
+      "gerbovladeltsy": "Склифасовские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В знании сила",
+      "ogdr": "XVI № 62"
+    },
+    {
+      "gerbovladeltsy": "Скоропадские",
+      "deviz_na_inostrannom": "Conjungit favores",
+      "deviz_na_russkom": "Соединяет милости",
+      "ogdr": "13, 45; МГ"
+    },
+    {
+      "gerbovladeltsy": "Слесаревские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За Богом молитва, за царём служба не пропадают",
+      "ogdr": "XVI № 103"
+    },
+    {
+      "gerbovladeltsy": "Сметанниковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В порядке сила",
+      "ogdr": "XVII № 70"
+    },
+    {
+      "gerbovladeltsy": "Смирновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Прямота и решимость",
+      "ogdr": "XIX № 48"
+    },
+    {
+      "gerbovladeltsy": "Смоличи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд и молитва",
+      "ogdr": "XVII № 86"
+    },
+    {
+      "gerbovladeltsy": "Смоличи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудись, счастлив будешь",
+      "ogdr": "XX № 87"
+    },
+    {
+      "gerbovladeltsy": "Соллогубы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вперёд к добру",
+      "ogdr": "XII № 22"
+    },
+    {
+      "gerbovladeltsy": "Солдатенковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Иду прямым путём",
+      "ogdr": "XV № 114"
+    },
+    {
+      "gerbovladeltsy": "Сольские (графы)",
+      "deviz_na_inostrannom": "Laboremus",
+      "deviz_na_russkom": "",
+      "ogdr": "XVIII № 1"
+    },
+    {
+      "gerbovladeltsy": "Софийские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Престолу, отечеству и церкви",
+      "ogdr": "XVII № 105"
+    },
+    {
+      "gerbovladeltsy": "Сперанские (графы)",
+      "deviz_na_inostrannom": "Sperat in adversis",
+      "deviz_na_russkom": "",
+      "ogdr": "XI № 11"
+    },
+    {
+      "gerbovladeltsy": "Спиридоновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Сила в свете и доблести",
+      "ogdr": "XVIII № 136"
+    },
+    {
+      "gerbovladeltsy": "Спиридоновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудись на пользу человечества",
+      "ogdr": "XVIII № 141"
+    },
+    {
+      "gerbovladeltsy": "Столыпины",
+      "deviz_na_inostrannom": "Deo spes mea",
+      "deviz_na_russkom": "",
+      "ogdr": "X № 31"
+    },
+    {
+      "gerbovladeltsy": "Стояновы",
+      "deviz_na_inostrannom": "Si in armis et labor sine pro gressu sed veritas con veniet",
+      "deviz_na_russkom": "",
+      "ogdr": "VII № 149"
+    },
+    {
+      "gerbovladeltsy": "Степановы",
+      "deviz_na_inostrannom": "Suum cuigue",
+      "deviz_na_russkom": "",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Страшкевичи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Пребывающий в любви, в Боге пребывает",
+      "ogdr": "XVI № 118"
+    },
+    {
+      "gerbovladeltsy": "Строгановы (графы)",
+      "deviz_na_inostrannom": "Ferram opes patriae, sibi nomen",
+      "deviz_na_russkom": "Отечеству принесу богатство, себе (оставлю) имя",
+      "ogdr": "II № 16 X № 12"
+    },
+    {
+      "gerbovladeltsy": "Строгановы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Жизнь в энергии",
+      "ogdr": "XVIII № 124"
+    },
+    {
+      "gerbovladeltsy": "Суворовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Обязан — значит могу",
+      "ogdr": "XVIII № 31 и 106"
+    },
+    {
+      "gerbovladeltsy": "Суворовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вера, наука, труд",
+      "ogdr": "XVIII № 31 и 106"
+    },
+    {
+      "gerbovladeltsy": "Сувчинские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудолюбие и правда",
+      "ogdr": "XVIII № 115"
+    },
+    {
+      "gerbovladeltsy": "Сумароковы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Одним путём без изгибов",
+      "ogdr": "XII № 18"
+    },
+    {
+      "gerbovladeltsy": "Сумароковы-Эльстон (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Одним путём без изгибов",
+      "ogdr": "XV № 3"
+    },
+    {
+      "gerbovladeltsy": "Сутугины",
+      "deviz_na_inostrannom": "Concordia res parve crescunt",
+      "deviz_na_russkom": "Согласием малые государства укрепляются",
+      "ogdr": "XIII № 172"
+    },
+    {
+      "gerbovladeltsy": "Сурины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Учение — свет",
+      "ogdr": "XX № 111"
+    },
+    {
+      "gerbovladeltsy": "Сусловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь, честность и труд",
+      "ogdr": "XX № 88"
+    },
+    {
+      "gerbovladeltsy": "Сыробоярские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Клятве не изменяю",
+      "ogdr": "XXI № 10"
+    },
+    {
+      "gerbovladeltsy": "Суховы",
+      "deviz_na_inostrannom": "Keep the memory of childbirth, and descendants will remember your name",
+      "deviz_na_russkom": "Сохрани память о радах и потомки будут помнить о вас",
+      "ogdr": "XXI № 315"
+    },
+    {
+      "gerbovladeltsy": "Таганцевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом счастлив",
+      "ogdr": "XV № 119"
+    },
+    {
+      "gerbovladeltsy": "Татариновы",
+      "deviz_na_inostrannom": "Mea gloria fides",
+      "deviz_na_russkom": "",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Тайльсы",
+      "deviz_na_inostrannom": "Recte faciendo neminem timeas",
+      "deviz_na_russkom": "",
+      "ogdr": "VI № 131"
+    },
+    {
+      "gerbovladeltsy": "Терминские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Все во славу божию",
+      "ogdr": "XVII № 61"
+    },
+    {
+      "gerbovladeltsy": "Тейхманы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Путём труда",
+      "ogdr": "XVI № 46"
+    },
+    {
+      "gerbovladeltsy": "Теняковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бог мой защитник",
+      "ogdr": "СНГ"
+    },
+    {
+      "gerbovladeltsy": "Тимковские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вера, труд, надежда",
+      "ogdr": "XVII № 92"
+    },
+    {
+      "gerbovladeltsy": "Толь",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бог моя надежда (с 1829)",
+      "ogdr": "X № 15"
+    },
+    {
+      "gerbovladeltsy": "Толстые (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Преданностью и усердием",
+      "ogdr": "XII № 26"
+    },
+    {
+      "gerbovladeltsy": "Толочиновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Жить, значит работать",
+      "ogdr": "XX № 45"
+    },
+    {
+      "gerbovladeltsy": "Томары",
+      "deviz_na_inostrannom": "Ducit, alit, salvet",
+      "deviz_na_russkom": "",
+      "ogdr": "VIII № 113 МГ"
+    },
+    {
+      "gerbovladeltsy": "Тонковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь и труд",
+      "ogdr": "XV № 42"
+    },
+    {
+      "gerbovladeltsy": "Тотлебены (графы)",
+      "deviz_na_inostrannom": "Treu auf tod und leben",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 9"
+    },
+    {
+      "gerbovladeltsy": "Треповы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Храню и охраняю",
+      "ogdr": "XIX № 40"
+    },
+    {
+      "gerbovladeltsy": "Третьяковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Делом, а не словами",
+      "ogdr": "XVII № 53"
+    },
+    {
+      "gerbovladeltsy": "Трейдосевичи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Наукою",
+      "ogdr": "XV № 140"
+    },
+    {
+      "gerbovladeltsy": "Триполитовы",
+      "deviz_na_inostrannom": "Omne trinum perfectum",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 134"
+    },
+    {
+      "gerbovladeltsy": "Трощинские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За труды и отечество",
+      "ogdr": "БГ; МГ"
+    },
+    {
+      "gerbovladeltsy": "Трубниковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Исполнение долга",
+      "ogdr": "XVI № 26"
+    },
+    {
+      "gerbovladeltsy": "Туловы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Терпением",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Тур",
+      "deviz_na_inostrannom": "Vim vi repellere",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 163"
+    },
+    {
+      "gerbovladeltsy": "Уваровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Православие, Самодержавие, Народность (с 1841)",
+      "ogdr": "XI № 16"
+    },
+    {
+      "gerbovladeltsy": "Унгерн-Штернберги (графы)",
+      "deviz_na_inostrannom": "Nescit occasum",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII № 12"
+    },
+    {
+      "gerbovladeltsy": "Унтербергеры",
+      "deviz_na_inostrannom": "Labora et ora",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 63"
+    },
+    {
+      "gerbovladeltsy": "Устимовичи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Родина, закон, труд",
+      "ogdr": "XX № 99"
+    },
+    {
+      "gerbovladeltsy": "Ушаковы (потомство Василия Васильевича)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верность и постоянство",
+      "ogdr": "IX № 80"
+    },
+    {
+      "gerbovladeltsy": "Фелейзен (бароны)",
+      "deviz_na_inostrannom": "Constantia",
+      "deviz_na_russkom": "",
+      "ogdr": "XII № 36"
+    },
+    {
+      "gerbovladeltsy": "Федотовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Моя надежда в Боге",
+      "ogdr": "XVIII № 88"
+    },
+    {
+      "gerbovladeltsy": "Федотовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Прямым путём",
+      "ogdr": "XXI № 53"
+    },
+    {
+      "gerbovladeltsy": "Феодотьевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бдительно и осторожливо",
+      "ogdr": "XVII № 82"
+    },
+    {
+      "gerbovladeltsy": "Фельман",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Терпением всё побеждаю",
+      "ogdr": "XXI № 52"
+    },
+    {
+      "gerbovladeltsy": "Фёдоровы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Божий дар",
+      "ogdr": "15, 9"
+    },
+    {
+      "gerbovladeltsy": "Филипповы",
+      "deviz_na_inostrannom": "Ne cede malis",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 148"
+    },
+    {
+      "gerbovladeltsy": "Фишеры",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Молитва, труд, любовь",
+      "ogdr": "XIX № 61"
+    },
+    {
+      "gerbovladeltsy": "Фоссa",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Труд и искусство",
+      "ogdr": "XIV № 99"
+    },
+    {
+      "gerbovladeltsy": "Форбрихер",
+      "deviz_na_inostrannom": "Labore et arte",
+      "deviz_na_russkom": "Трудом и искусством",
+      "ogdr": "XIV № 107"
+    },
+    {
+      "gerbovladeltsy": "Фосс",
+      "deviz_na_inostrannom": "Per aspera ad astra",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 119"
+    },
+    {
+      "gerbovladeltsy": "Франк",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "В вере надежда",
+      "ogdr": "XV № 49"
+    },
+    {
+      "gerbovladeltsy": "Франкенштейны",
+      "deviz_na_inostrannom": "Ace et spera",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII № 181"
+    },
+    {
+      "gerbovladeltsy": "Франтц",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Знамением креста",
+      "ogdr": "XVII № 28"
+    },
+    {
+      "gerbovladeltsy": "Фрейлебен",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Сила в правде",
+      "ogdr": "XV № 97"
+    },
+    {
+      "gerbovladeltsy": "Фрейтаг фон Лорингофен",
+      "deviz_na_inostrannom": "Fidelis usque ad mortem",
+      "deviz_na_russkom": "Верен до смерти",
+      "ogdr": "15, 31"
+    },
+    {
+      "gerbovladeltsy": "Френкели (бароны)",
+      "deviz_na_inostrannom": "Honor virtutis premium",
+      "deviz_na_russkom": "",
+      "ogdr": "XII № 34"
+    },
+    {
+      "gerbovladeltsy": "Френкели",
+      "deviz_na_inostrannom": "Sapienter et audacter",
+      "deviz_na_russkom": "",
+      "ogdr": "ГЦП"
+    },
+    {
+      "gerbovladeltsy": "Фредериксы (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Богу душа, жизнь Царю, честь никому",
+      "ogdr": "XIX № 2"
+    },
+    {
+      "gerbovladeltsy": "Фридолины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честность и труд",
+      "ogdr": "XVII № 79"
+    },
+    {
+      "gerbovladeltsy": "Фреммерт",
+      "deviz_na_inostrannom": "In labore salus",
+      "deviz_na_russkom": "",
+      "ogdr": "XV № 68"
+    },
+    {
+      "gerbovladeltsy": "Фрицше",
+      "deviz_na_inostrannom": "Res non verba",
+      "deviz_na_russkom": "",
+      "ogdr": "15, 33"
+    },
+    {
+      "gerbovladeltsy": "Хартулари",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Правом и правдою",
+      "ogdr": "XVIII № 143"
+    },
+    {
+      "gerbovladeltsy": "Харитоновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верность, честь, закон",
+      "ogdr": "XIV № 149"
+    },
+    {
+      "gerbovladeltsy": "Харламовы",
+      "deviz_na_inostrannom": "Adsit fortior",
+      "deviz_na_russkom": "",
+      "ogdr": "20, 62"
+    },
+    {
+      "gerbovladeltsy": "Хагельстрем",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Любовь, честь и труд",
+      "ogdr": "XIX № 68"
+    },
+    {
+      "gerbovladeltsy": "Христиани",
+      "deviz_na_inostrannom": "Beatus qui utilis",
+      "deviz_na_russkom": "Блаженны полезные",
+      "ogdr": "ГЦП 2, 217"
+    },
+    {
+      "gerbovladeltsy": "Хрущёвы",
+      "deviz_na_inostrannom": "Nutrisco et extinguo",
+      "deviz_na_russkom": "Лелею и уничтожаю",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Хрущёвы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Силою и храбростью",
+      "ogdr": "XIX № 19"
+    },
+    {
+      "gerbovladeltsy": "Цветаевы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Родине научным трудом",
+      "ogdr": "XXI № 47"
+    },
+    {
+      "gerbovladeltsy": "Цейля",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Вперёд без страха",
+      "ogdr": "XVI № 137"
+    },
+    {
+      "gerbovladeltsy": "Цукато (графы)",
+      "deviz_na_inostrannom": "Fortiter circumspectum",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII № 8"
+    },
+    {
+      "gerbovladeltsy": "Цулукидзе (князья)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Царю и Отечеству",
+      "ogdr": "XVII № 3"
+    },
+    {
+      "gerbovladeltsy": "Цыгальские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудолюбием и правдою",
+      "ogdr": "XVII № 30"
+    },
+    {
+      "gerbovladeltsy": "Чеботаревы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Заблистаем благодаря верному равновесию",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Чеботаревы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честью, правдою, трудом",
+      "ogdr": "XX № 135"
+    },
+    {
+      "gerbovladeltsy": "Чекуновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Надежда моя Бог",
+      "ogdr": "XVIII № 125"
+    },
+    {
+      "gerbovladeltsy": "Червлянские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Нет жизни без чести",
+      "ogdr": "XXI № 35"
+    },
+    {
+      "gerbovladeltsy": "Черносвитовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За верность и ревность",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Чернышевы (князья)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верою и правдою (с 1841)",
+      "ogdr": "XVI № 4"
+    },
+    {
+      "gerbovladeltsy": "Четыркины",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Бог моё упование",
+      "ogdr": "XVII № 45"
+    },
+    {
+      "gerbovladeltsy": "Чистяковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Всё от Бога",
+      "ogdr": "XX № 58"
+    },
+    {
+      "gerbovladeltsy": "Чистяковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Всегда за Родину",
+      "ogdr": "XXI № 41"
+    },
+    {
+      "gerbovladeltsy": "Чижовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Дело, а не слова",
+      "ogdr": "XIX № 89"
+    },
+    {
+      "gerbovladeltsy": "Чохрон",
+      "deviz_na_inostrannom": "Virtute et labore",
+      "deviz_na_russkom": "",
+      "ogdr": "ГЦП"
+    },
+    {
+      "gerbovladeltsy": "Шаламовы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Жизнь — Труд",
+      "ogdr": "XIV № 150"
+    },
+    {
+      "gerbovladeltsy": "Шапировы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Тщися быть мудрым",
+      "ogdr": "XVI № 127"
+    },
+    {
+      "gerbovladeltsy": "Шаховские-Глебовы-Стрешневы",
+      "deviz_na_inostrannom": "Cum benedictione dii nihil meretardat",
+      "deviz_na_russkom": "Ничто не заставит меня повернуть назад",
+      "ogdr": "XII № 11"
+    },
+    {
+      "gerbovladeltsy": "Шванка",
+      "deviz_na_inostrannom": "Sapere aude",
+      "deviz_na_russkom": "",
+      "ogdr": "XV № 69"
+    },
+    {
+      "gerbovladeltsy": "Шебеко",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Предками",
+      "ogdr": "XV № 22"
+    },
+    {
+      "gerbovladeltsy": "Шелеховы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верою и усердием (с 1799)",
+      "ogdr": "IV № 143"
+    },
+    {
+      "gerbovladeltsy": "Шереметьевы (графы) Шереметьевы",
+      "deviz_na_inostrannom": "Deus conservat omnia",
+      "deviz_na_russkom": "",
+      "ogdr": "ГК III № 10 II № 11"
+    },
+    {
+      "gerbovladeltsy": "Шепф",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Твёрдостью и справедливостью",
+      "ogdr": "XIX № 57"
+    },
+    {
+      "gerbovladeltsy": "Шифф",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Трудом и правдою",
+      "ogdr": "XVII № 106"
+    },
+    {
+      "gerbovladeltsy": "Шлёцеры",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Лета вечная помянух",
+      "ogdr": "16, 52"
+    },
+    {
+      "gerbovladeltsy": "Шнейдеры",
+      "deviz_na_inostrannom": "Fiat justitia",
+      "deviz_na_russkom": "",
+      "ogdr": "XIV № 73"
+    },
+    {
+      "gerbovladeltsy": "Шрёдеры",
+      "deviz_na_inostrannom": "Verus et fidus",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII № 169"
+    },
+    {
+      "gerbovladeltsy": "Шретеры",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Творческим трудом",
+      "ogdr": "XX № 74"
+    },
+    {
+      "gerbovladeltsy": "Шуваловы",
+      "deviz_na_inostrannom": "Prouidentia duce",
+      "deviz_na_russkom": "",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Штоквичи",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Царю и Отечеству",
+      "ogdr": "XIV № 152"
+    },
+    {
+      "gerbovladeltsy": "Шуберты",
+      "deviz_na_inostrannom": "Quo fas et gloria ducunt",
+      "deviz_na_russkom": "Ведомые правом и славой",
+      "ogdr": "16, 76"
+    },
+    {
+      "gerbovladeltsy": "Шульговские",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Ревнуй о благе Родины",
+      "ogdr": "XVI № 131"
+    },
+    {
+      "gerbovladeltsy": "Шульцы",
+      "deviz_na_inostrannom": "Non haberi sed esse",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII № 180"
+    },
+    {
+      "gerbovladeltsy": "Шуриновы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За верность и ревность",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Щербатовы (князья)",
+      "deviz_na_inostrannom": "Spes mea Deus est",
+      "deviz_na_russkom": "",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Энгельман",
+      "deviz_na_inostrannom": "Immobilis in mobili",
+      "deviz_na_russkom": "Недвижный в подвижном",
+      "ogdr": "17, 10"
+    },
+    {
+      "gerbovladeltsy": "Эллисоны",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Честь, правда и труд",
+      "ogdr": "XVIII № 116"
+    },
+    {
+      "gerbovladeltsy": "Эссены (графы)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "Верою и верностью (с 1833)",
+      "ogdr": "X № 15"
+    },
+    {
+      "gerbovladeltsy": "Эпштейны",
+      "deviz_na_inostrannom": "Labore",
+      "deviz_na_russkom": "",
+      "ogdr": ""
+    },
+    {
+      "gerbovladeltsy": "Эпштейны",
+      "deviz_na_inostrannom": "Labore et constantia",
+      "deviz_na_russkom": "",
+      "ogdr": "17, 13"
+    },
+    {
+      "gerbovladeltsy": "Юрьевы",
+      "deviz_na_inostrannom": "Veritas vita mea",
+      "deviz_na_russkom": "",
+      "ogdr": "XIII № 184"
+    },
+    {
+      "gerbovladeltsy": "Юрьевские (князья)",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За веру, Царя и Отечество",
+      "ogdr": "XIV № 3"
+    },
+    {
+      "gerbovladeltsy": "Языковы",
+      "deviz_na_inostrannom": "",
+      "deviz_na_russkom": "За верность и ревность",
+      "ogdr": "ГК"
+    },
+    {
+      "gerbovladeltsy": "Яковлевы",
+      "deviz_na_inostrannom": "Deus, honor et gloria",
+      "deviz_na_russkom": "Бог, честь и слава",
+      "ogdr": "II № 28"
+    }
+  ],
+  "meta": {
+    "title": "Гербовые девизы дворянских родов Российской империи - Free Download",
+    "description": "Девизы на гербах дворянских родов Российской империи на иностранном языке и в русском переводе, со ссылкой на Общий гербовник. Contains 647 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Гербовые девизы дворянских родов Российской империи | ListBase",
+    "seo_description": "Download Гербовые девизы дворянских родов Российской империи — 647 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 647 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
