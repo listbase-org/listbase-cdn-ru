@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-28T02:26:57.692Z",
-  "total_datasets": 648,
-  "total_records": 235439,
+  "generated": "2026-12-28T02:27:06.778Z",
+  "total_datasets": 649,
+  "total_records": 235482,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -5992,6 +5992,33 @@
         "xlsx": {
           "name": "ru-rukovoditeli-sssr_RU.xlsx",
           "size": 7779
+        }
+      }
+    },
+    {
+      "id": "ru-sohranivshiesya-pushki-do-1700",
+      "name": "Сохранившиеся русские пушки до 1700 года",
+      "category": "history",
+      "record_count": 43,
+      "columns": [
+        "tip",
+        "naimenovanie",
+        "god_izgotovleniya",
+        "master_liteyshchik",
+        "pravlenie",
+        "mesto_nahozhdeniya"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 16067,
+      "files": {
+        "csv": {
+          "name": "ru-sohranivshiesya-pushki-do-1700_RU.csv",
+          "size": 7324
+        },
+        "xlsx": {
+          "name": "ru-sohranivshiesya-pushki-do-1700_RU.xlsx",
+          "size": 9107
         }
       }
     },

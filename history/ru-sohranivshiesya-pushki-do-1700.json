@@ -1,0 +1,400 @@
+{
+  "id": "ru-sohranivshiesya-pushki-do-1700",
+  "name": "Сохранившиеся русские пушки до 1700 года",
+  "title": "Сохранившиеся русские пушки до 1700 года",
+  "description": "Сохранившиеся русские артиллерийские орудия, изготовленные до 1700 года: тип, наименование, год изготовления, мастер-литейщик, правление и место нахождения.",
+  "category": "history",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 43,
+  "columns": [
+    {
+      "key": "tip",
+      "label": "Tip",
+      "type": "string"
+    },
+    {
+      "key": "naimenovanie",
+      "label": "Naimenovanie",
+      "type": "string"
+    },
+    {
+      "key": "god_izgotovleniya",
+      "label": "God Izgotovleniya",
+      "type": "string"
+    },
+    {
+      "key": "master_liteyshchik",
+      "label": "Master Liteyshchik",
+      "type": "string"
+    },
+    {
+      "key": "pravlenie",
+      "label": "Pravlenie",
+      "type": "string"
+    },
+    {
+      "key": "mesto_nahozhdeniya",
+      "label": "Mesto Nahozhdeniya",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "",
+      "god_izgotovleniya": "к. XIV — н. XV вв",
+      "master_liteyshchik": "",
+      "pravlenie": "",
+      "mesto_nahozhdeniya": "город Санкт-Петербург , Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1491",
+      "master_liteyshchik": "Яков",
+      "pravlenie": "Иван III Васильевич",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Гаубица",
+      "naimenovanie": "",
+      "god_izgotovleniya": "XVI век",
+      "master_liteyshchik": "",
+      "pravlenie": "Иван IV Васильевич (Грозный)",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Три Аспида",
+      "god_izgotovleniya": "сер. XVI века",
+      "master_liteyshchik": "",
+      "pravlenie": "Иван IV Васильевич",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1550 — 1565",
+      "master_liteyshchik": "Кашпир Ганусов",
+      "pravlenie": "Иван IV Васильевич",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1555 — 1563",
+      "master_liteyshchik": "Богдан",
+      "pravlenie": "Иван IV Васильевич",
+      "mesto_nahozhdeniya": "Польша , г. Гданьск , Гданьский центральный морской музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1563",
+      "master_liteyshchik": "Богдан",
+      "pravlenie": "Иван IV Васильевич",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Онагр",
+      "god_izgotovleniya": "1581",
+      "master_liteyshchik": "Кузьмин",
+      "pravlenie": "Иван IV Васильевич",
+      "mesto_nahozhdeniya": "г. Москва , Арсенал Московского кремля"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Волк",
+      "god_izgotovleniya": "1577 и 1579",
+      "master_liteyshchik": "Андрей Чохов",
+      "pravlenie": "Иван IV Васильевич",
+      "mesto_nahozhdeniya": "Швеция , музей замка Грипсхольм"
+    },
+    {
+      "tip": "Бомбарда",
+      "naimenovanie": "Царь-пушка",
+      "god_izgotovleniya": "1586",
+      "master_liteyshchik": "Андрей Чохов",
+      "pravlenie": "Фёдор I Иванович",
+      "mesto_nahozhdeniya": "г. Москва, Ивановская площадь"
+    },
+    {
+      "tip": "Мортира",
+      "naimenovanie": "Егуп",
+      "god_izgotovleniya": "1587",
+      "master_liteyshchik": "Андрей Чохов",
+      "pravlenie": "Фёдор I Иванович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Лев",
+      "god_izgotovleniya": "1590",
+      "master_liteyshchik": "Андрей Чохов",
+      "pravlenie": "Фёдор I Иванович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Скоропея» («Сердитая», «Злая»)",
+      "god_izgotovleniya": "1590",
+      "master_liteyshchik": "Андрей Чохов",
+      "pravlenie": "Фёдор I Иванович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "Аспид",
+      "god_izgotovleniya": "1590",
+      "master_liteyshchik": "Андрей Чохов",
+      "pravlenie": "Фёдор I Иванович",
+      "mesto_nahozhdeniya": "г. Москва, Арсенал Московского кремля"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "Троил",
+      "god_izgotovleniya": "1590",
+      "master_liteyshchik": "Андрей Чохов",
+      "pravlenie": "Фёдор I Иванович",
+      "mesto_nahozhdeniya": "г. Москва, Арсенал Московского кремля"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Медведь",
+      "god_izgotovleniya": "1590",
+      "master_liteyshchik": "Семён Дубинин",
+      "pravlenie": "Фёдор I Иванович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Свиток",
+      "god_izgotovleniya": "1591",
+      "master_liteyshchik": "Семён Дубинин",
+      "pravlenie": "Фёдор I Иванович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Мортира",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1605",
+      "master_liteyshchik": "Андрей Чохов, Проня Фёдоров",
+      "pravlenie": "Лжедмитрий I",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Царь Ахиллес",
+      "god_izgotovleniya": "1617",
+      "master_liteyshchik": "Андрей Чохов",
+      "pravlenie": "Михаил Фёдорович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1628",
+      "master_liteyshchik": "Григорий Наумов",
+      "pravlenie": "Михаил Фёдорович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1629",
+      "master_liteyshchik": "Григорий Наумов",
+      "pravlenie": "Михаил Фёдорович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Дикобраз",
+      "god_izgotovleniya": "1646",
+      "master_liteyshchik": "",
+      "pravlenie": "Алексей Михайлович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1648",
+      "master_liteyshchik": "Тимофей и Петр",
+      "pravlenie": "Алексей Михайлович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1640-е",
+      "master_liteyshchik": "Тимофей Феоктистов",
+      "pravlenie": "Алексей Михайлович",
+      "mesto_nahozhdeniya": "г. Москва, Арсенал Московского кремля"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1666",
+      "master_liteyshchik": "Мартьян Осипов",
+      "pravlenie": "Алексей Михайлович",
+      "mesto_nahozhdeniya": "г. Москва, Арсенал Московского кремля"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1666 — 1671",
+      "master_liteyshchik": "Харитон Иванов, Фёдор Кириллов",
+      "pravlenie": "Алексей Михайлович",
+      "mesto_nahozhdeniya": "г. Москва, Арсенал Московского кремля"
+    },
+    {
+      "tip": "Мортира",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1668",
+      "master_liteyshchik": "Пантелей Яковлев",
+      "pravlenie": "Алексей Михайлович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Мортира",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1669",
+      "master_liteyshchik": "Яков Дубина",
+      "pravlenie": "Алексей Михайлович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1671",
+      "master_liteyshchik": "Яков Дубина",
+      "pravlenie": "Алексей Михайлович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "",
+      "god_izgotovleniya": "XVII век",
+      "master_liteyshchik": "",
+      "pravlenie": "",
+      "mesto_nahozhdeniya": "г. Сергиев Посад , СПГИХМЗ"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "",
+      "god_izgotovleniya": "XVII век",
+      "master_liteyshchik": "",
+      "pravlenie": "",
+      "mesto_nahozhdeniya": "г. Суздаль , Владимирская область , Спасо-Евфимиев монастырь"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Змеиная голова",
+      "god_izgotovleniya": "XVII век",
+      "master_liteyshchik": "",
+      "pravlenie": "",
+      "mesto_nahozhdeniya": "Железо , ковка , насечка . Из Пафнутиева-Боровского монастыря под Калугой . Орудие находится в музей-заповеднике « Коломенское », г. Москва"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "",
+      "god_izgotovleniya": "Конец XVI века",
+      "master_liteyshchik": "",
+      "pravlenie": "",
+      "mesto_nahozhdeniya": "г. Москва, ГИМ"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "",
+      "god_izgotovleniya": "XVII век",
+      "master_liteyshchik": "",
+      "pravlenie": "",
+      "mesto_nahozhdeniya": "г. Сергиев Посад, СПГИХМЗ"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1661-1673 гг",
+      "master_liteyshchik": "Григорий Вяткин",
+      "pravlenie": "Алексей Михаилович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1661-1673 гг",
+      "master_liteyshchik": "Ермолай Фёдоров",
+      "pravlenie": "Алексей Михаилович",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "Волк",
+      "god_izgotovleniya": "1679",
+      "master_liteyshchik": "Яков Дубина",
+      "pravlenie": "Фёдор III Алексеевич",
+      "mesto_nahozhdeniya": "г. Москва, Арсенал Московского кремля"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1676 — 1697",
+      "master_liteyshchik": "Андрей Екимов, Иван Михайлов",
+      "pravlenie": "Фёдор Алексеевич , Пётр Великий",
+      "mesto_nahozhdeniya": "г. Москва, Арсенал Московского кремля"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Волк",
+      "god_izgotovleniya": "1684",
+      "master_liteyshchik": "Яков Дубина",
+      "pravlenie": "Пётр I Алексеевич",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Новый перс",
+      "god_izgotovleniya": "1686",
+      "master_liteyshchik": "Мартьян Осипов",
+      "pravlenie": "Пётр I Алексеевич",
+      "mesto_nahozhdeniya": "г. Москва, Арсенал Московского кремля"
+    },
+    {
+      "tip": "Пушка",
+      "naimenovanie": "Гамаюн",
+      "god_izgotovleniya": "1690",
+      "master_liteyshchik": "Мартьян Осипов",
+      "pravlenie": "Пётр I Алексеевич",
+      "mesto_nahozhdeniya": "г. Москва, Арсенал Московского кремля"
+    },
+    {
+      "tip": "Пищаль",
+      "naimenovanie": "Орёл",
+      "god_izgotovleniya": "1693",
+      "master_liteyshchik": "Мартьян Осипов",
+      "pravlenie": "Пётр I Алексеевич",
+      "mesto_nahozhdeniya": "г. Москва, Арсенал Московского кремля"
+    },
+    {
+      "tip": "Мортира",
+      "naimenovanie": "",
+      "god_izgotovleniya": "1698",
+      "master_liteyshchik": "Карп Иосифович",
+      "pravlenie": "Пётр I Алексеевич",
+      "mesto_nahozhdeniya": "г. Санкт-Петербург, Артиллерийский музей"
+    }
+  ],
+  "meta": {
+    "title": "Сохранившиеся русские пушки до 1700 года - Free Download",
+    "description": "Сохранившиеся русские артиллерийские орудия, изготовленные до 1700 года: тип, наименование, год изготовления, мастер-литейщик, правление и место нахождения. Contains 43 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Сохранившиеся русские пушки до 1700 года | ListBase",
+    "seo_description": "Download Сохранившиеся русские пушки до 1700 года — 43 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 43 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
