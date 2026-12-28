@@ -1,0 +1,1146 @@
+{
+  "id": "ru-neftyanye-mestorozhdeniya",
+  "name": "Нефтяные месторождения России",
+  "title": "Нефтяные месторождения России",
+  "description": "Крупнейшие нефтяные месторождения России: год открытия, глубина залегания, запасы, добыча и оператор.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 108,
+  "columns": [
+    {
+      "key": "mestorozhdenie",
+      "label": "Mestorozhdenie",
+      "type": "string"
+    },
+    {
+      "key": "god_otkrytiya",
+      "label": "God Otkrytiya",
+      "type": "number"
+    },
+    {
+      "key": "glubina_zaleganiya_m",
+      "label": "Glubina Zaleganiya M",
+      "type": "string"
+    },
+    {
+      "key": "polnye_zapasy_mln_t",
+      "label": "Polnye Zapasy Mln T",
+      "type": "number"
+    },
+    {
+      "key": "ostatochnye_izvlekaemye_zapasy_mln_t",
+      "label": "Ostatochnye Izvlekaemye Zapasy Mln T",
+      "type": "string"
+    },
+    {
+      "key": "dobycha_tys_t_sut",
+      "label": "Dobycha Tys T Sut",
+      "type": "string"
+    },
+    {
+      "key": "vsego_dobyto_mln_t",
+      "label": "Vsego Dobyto Mln T",
+      "type": "string"
+    },
+    {
+      "key": "operator",
+      "label": "Operator",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "mestorozhdenie": "Самотлорское",
+      "god_otkrytiya": "1965",
+      "glubina_zaleganiya_m": "1600—2400",
+      "polnye_zapasy_mln_t": "7100",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "1000 (2004)",
+      "dobycha_tys_t_sut": "422 (1980); 67 (2011); 53 (2016)",
+      "vsego_dobyto_mln_t": "2630 (2012)",
+      "operator": "Роснефть"
+    },
+    {
+      "mestorozhdenie": "Ромашкинское",
+      "god_otkrytiya": "1948",
+      "glubina_zaleganiya_m": "1600—1800",
+      "polnye_zapasy_mln_t": "5000",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "400 (2004)",
+      "dobycha_tys_t_sut": "15,2 (2008)",
+      "vsego_dobyto_mln_t": "3000",
+      "operator": "Татнефть"
+    },
+    {
+      "mestorozhdenie": "Приобское",
+      "god_otkrytiya": "1982",
+      "glubina_zaleganiya_m": "2300—2600",
+      "polnye_zapasy_mln_t": "5000",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "1700 (2005)",
+      "dobycha_tys_t_sut": "110 (2011); 100 (2016): 33 — Газпром нефть, 67 — Роснефть",
+      "vsego_dobyto_mln_t": "313 (2012)",
+      "operator": "Роснефть , Газпром нефть"
+    },
+    {
+      "mestorozhdenie": "Лянторское",
+      "god_otkrytiya": "1965",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "2000",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "380 (2004)",
+      "dobycha_tys_t_sut": "26 (2004)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Сургутнефтегаз"
+    },
+    {
+      "mestorozhdenie": "Фёдоровское",
+      "god_otkrytiya": "1971",
+      "glubina_zaleganiya_m": "1800—2300",
+      "polnye_zapasy_mln_t": "1800",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "189,9 (2009)",
+      "dobycha_tys_t_sut": "23 (2011)",
+      "vsego_dobyto_mln_t": "571 (2012)",
+      "operator": "Сургутнефтегаз"
+    },
+    {
+      "mestorozhdenie": "Салымская группа (в том числе Правдинское , Салымское , Северное , Верхнее , Западное , Ваделыпское )",
+      "god_otkrytiya": "1966",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "1800",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "24,7 ( (1) .2007)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Роснефть , Салым Петролеум Девелопмент ( Shell / Sibir Energy )"
+    },
+    {
+      "mestorozhdenie": "Уренгойское газонефтеконденсатное",
+      "god_otkrytiya": "1966",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "свыше 1500",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "27 (2007)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром"
+    },
+    {
+      "mestorozhdenie": "Мамонтовское",
+      "god_otkrytiya": "1965",
+      "glubina_zaleganiya_m": "1900—2500",
+      "polnye_zapasy_mln_t": "1400",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "96 (1986); 20 (2007)",
+      "vsego_dobyto_mln_t": "561 (2012)",
+      "operator": "Роснефть"
+    },
+    {
+      "mestorozhdenie": "Красноленинская группа (в том числе Каменное , Талинское , Ем-Ёговское , Северо-Каменное , Пальяновское , Ингинское , Восточно-Ингинское , Поттымско-Ингинское , Елизаровское , Лебяжье )",
+      "god_otkrytiya": "1965",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "1200",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "60 (2012)",
+      "operator": "ТНК-BP / Лукойл / Газпром"
+    },
+    {
+      "mestorozhdenie": "проект Сахалин-5",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "до 1500",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "0 (2008)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Роснефть / ТНК-BP"
+    },
+    {
+      "mestorozhdenie": "Курмангазы (с Казахстаном)",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "1100",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Роснефть / КазМунайГаз"
+    },
+    {
+      "mestorozhdenie": "Ново-Елховское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "1000",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Татнефть"
+    },
+    {
+      "mestorozhdenie": "Повховское",
+      "god_otkrytiya": "1972",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "800",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "105 (2005)",
+      "dobycha_tys_t_sut": "16 (2005)",
+      "vsego_dobyto_mln_t": "200 (2012)",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "проект Сахалин-3",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "700",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "0 (2008)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "распределено частично, Роснефть (2007)"
+    },
+    {
+      "mestorozhdenie": "Приразломное (ХМАО)",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "658",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "23,8 (2016)",
+      "vsego_dobyto_mln_t": "70 (2012)",
+      "operator": "Роснефть"
+    },
+    {
+      "mestorozhdenie": "Великое",
+      "god_otkrytiya": "2014",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "500",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром Нефть"
+    },
+    {
+      "mestorozhdenie": "Южное Хыльчую",
+      "god_otkrytiya": "1981",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "490",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Туймазинское",
+      "god_otkrytiya": "1937",
+      "glubina_zaleganiya_m": "1000—1700",
+      "polnye_zapasy_mln_t": "480",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "2,5 (2004)",
+      "vsego_dobyto_mln_t": "300 (1983)",
+      "operator": "Башнефть"
+    },
+    {
+      "mestorozhdenie": "Северо-Рогожниковское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "430",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "100 (2011)",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Сургутнефтегаз"
+    },
+    {
+      "mestorozhdenie": "Бавлинское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Татнефть"
+    },
+    {
+      "mestorozhdenie": "Русское газонефтяное",
+      "god_otkrytiya": "1968",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "400",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром"
+    },
+    {
+      "mestorozhdenie": "Арланское",
+      "god_otkrytiya": "1955",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "400",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Башнефть"
+    },
+    {
+      "mestorozhdenie": "Астраханское газоконденсатное",
+      "god_otkrytiya": "1976",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "400",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром"
+    },
+    {
+      "mestorozhdenie": "Северо-Долгинское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "350",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "не распределено (2007)"
+    },
+    {
+      "mestorozhdenie": "Ватьёганское",
+      "god_otkrytiya": "1971",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "325",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "180 (2005)",
+      "dobycha_tys_t_sut": "22,5 (2005)",
+      "vsego_dobyto_mln_t": "190 (2012)",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "проект Сахалин-1 (Чайво, Одопту , Аркутун-Даги)",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "307",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "ExxonMobil / Роснефть / ONGC / SODECO"
+    },
+    {
+      "mestorozhdenie": "Нижнечутинское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "273",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Timan Oil & Gas"
+    },
+    {
+      "mestorozhdenie": "Ванкорское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "260",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Роснефть"
+    },
+    {
+      "mestorozhdenie": "Южно-Долгинское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "260",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Тевлинско-Русскинское",
+      "god_otkrytiya": "1981",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "250",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "140 (2005)",
+      "dobycha_tys_t_sut": "31 (2005)",
+      "vsego_dobyto_mln_t": "170 (2012)",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Юрубчено-Тохомское",
+      "god_otkrytiya": "1982",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "240",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Роснефть"
+    },
+    {
+      "mestorozhdenie": "Усинское",
+      "god_otkrytiya": "1963",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "236",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "80 (2005)",
+      "dobycha_tys_t_sut": "5,8 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Южно-Ягунское",
+      "god_otkrytiya": "1978",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "222",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "104 (2005)",
+      "dobycha_tys_t_sut": "12 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Имени Владимира Филановского",
+      "god_otkrytiya": "2005",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "220",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "0 (2009)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Верхнечонское",
+      "god_otkrytiya": "1978",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "202",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "22,5 (2014)",
+      "vsego_dobyto_mln_t": "7 (2014)",
+      "operator": "ТНК-BP / Роснефть"
+    },
+    {
+      "mestorozhdenie": "Имилорское",
+      "god_otkrytiya": "1981",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "193",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Среднеботуобинское",
+      "god_otkrytiya": "1970",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "134 (нефть), 155 млрд м 3 (природного газа)",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "3,53 (2006)",
+      "vsego_dobyto_mln_t": "166 млн тонн нефти и конденсата и 180 млрд м 3 газа (2016)",
+      "operator": "ООО «Таас-Юрях Нефтегазодобыча», АО «РНГ», ОАО «АЛРОСА-Газ»"
+    },
+    {
+      "mestorozhdenie": "Покачёвское",
+      "god_otkrytiya": "1970",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "185",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "50 (2005)",
+      "dobycha_tys_t_sut": "9,3 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "проект Сахалин-2",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "182",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "10 (2008)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром / Shell / Mitsui / Mitsubishi"
+    },
+    {
+      "mestorozhdenie": "Западно-Матвеевское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "180",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Савостьяновское",
+      "god_otkrytiya": "2010",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "160",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Роснефть"
+    },
+    {
+      "mestorozhdenie": "Харьягинское",
+      "god_otkrytiya": "1970",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "160",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "130 (2005)",
+      "dobycha_tys_t_sut": "7,5 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Спорышевское",
+      "god_otkrytiya": "1993",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "151",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "54,6 (2007)",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпромнефть"
+    },
+    {
+      "mestorozhdenie": "Малобалыкское",
+      "god_otkrytiya": "1962",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "150",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "30 (2011); 24,6 (2016)",
+      "vsego_dobyto_mln_t": "100 (2012)",
+      "operator": "Роснефть"
+    },
+    {
+      "mestorozhdenie": "Лодочное",
+      "god_otkrytiya": "1985",
+      "glubina_zaleganiya_m": "1680—2890",
+      "polnye_zapasy_mln_t": "130",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Самотлорнефтегаз"
+    },
+    {
+      "mestorozhdenie": "Ярегское вязконефтяное",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "130",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "1,3 (2001)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Возейское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "127",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "30 (2005)",
+      "dobycha_tys_t_sut": "2,9 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Урьевское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "119",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "42 (2005)",
+      "dobycha_tys_t_sut": "5,3 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Ковыктинское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "115",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром"
+    },
+    {
+      "mestorozhdenie": "Талаканское нефтегазовое",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "105",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "4 (2008)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Сургутнефтегаз"
+    },
+    {
+      "mestorozhdenie": "Ишимбайское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "100",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "0",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Башнефть"
+    },
+    {
+      "mestorozhdenie": "Усть-Балыкское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "100",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Роснефть"
+    },
+    {
+      "mestorozhdenie": "Южно-Сургутское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "100",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Сургутнефтегаз"
+    },
+    {
+      "mestorozhdenie": "Западно-Сургутское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "100",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Сургутнефтегаз"
+    },
+    {
+      "mestorozhdenie": "Грозненские ( Гудермесское , Малгобек-Горское , Старогрозненское , Новогрозненское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "100",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Роснефть"
+    },
+    {
+      "mestorozhdenie": "Комсомольское нефтегазоконденсатное",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "81",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "5,4 (2007)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Роснефть"
+    },
+    {
+      "mestorozhdenie": "Имени Юрия Корчагина",
+      "god_otkrytiya": "2000",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "80",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "0 (2008)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Северо-Покачёвское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "76",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "2,4 (2009)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Ракушечное",
+      "god_otkrytiya": "2001",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "0",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "170-й км (Каспий)",
+      "god_otkrytiya": "2001",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "0",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Холмогорское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "70",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром нефть"
+    },
+    {
+      "mestorozhdenie": "Чаяндинское нефтегазоконденсатное",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "68",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром"
+    },
+    {
+      "mestorozhdenie": "Дружное",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "63",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "20 (2005)",
+      "dobycha_tys_t_sut": "3,8 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Ангаро-Ленское газовоконденсатное",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "62",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром"
+    },
+    {
+      "mestorozhdenie": "Нивагальское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "61",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "45 (2005)",
+      "dobycha_tys_t_sut": "3,5 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Нонг-Еганское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "57",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "28 (2005)",
+      "dobycha_tys_t_sut": "4,2 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Хвалынское нефтегазоконденсатное",
+      "god_otkrytiya": "2000",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "53",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "0 (2009)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Когалымское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "53",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "30 (2005)",
+      "dobycha_tys_t_sut": "6,7 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Памятно-Сасовское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "52",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "23 (2005)",
+      "dobycha_tys_t_sut": "6,9 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Южно-Тамбейское газоконденсатное",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "50",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "0 (2008)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Ямал СПГ"
+    },
+    {
+      "mestorozhdenie": "Сарматское нефтегазоконденсатное имени Ю.Кувыкина",
+      "god_otkrytiya": "2003",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "50",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "0 (2009)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Приразломное",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "70",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром нефть"
+    },
+    {
+      "mestorozhdenie": "Уньвинское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "43",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "20 (2005)",
+      "dobycha_tys_t_sut": "3,2 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Еты-Пуровское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "40",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром нефть"
+    },
+    {
+      "mestorozhdenie": "Тазовское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "40",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром"
+    },
+    {
+      "mestorozhdenie": "Юрчукское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "37",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "0,9",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Ключевое",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "36",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "18 (2005)",
+      "dobycha_tys_t_sut": "4 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Западно-Малобалыкское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "35",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "4,1 (2009)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "РуссНефть"
+    },
+    {
+      "mestorozhdenie": "Утреннее (Салмановское) газоконденсатнонефтяное",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "34",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "0 (2008)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "не распределено (2008)"
+    },
+    {
+      "mestorozhdenie": "Верх-Тарское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "32",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "3,7 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "ТНК-BP"
+    },
+    {
+      "mestorozhdenie": "Штокмановское газовое",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "31",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром"
+    },
+    {
+      "mestorozhdenie": "Ямбургское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "30",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром"
+    },
+    {
+      "mestorozhdenie": "Лугинецкое",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "27",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Роснефть"
+    },
+    {
+      "mestorozhdenie": "Южно-Шапкинское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "23",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "20 (2005)",
+      "dobycha_tys_t_sut": "4,1 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Кравцовское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "21",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "1,5 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Марковское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "20",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Иркутская НК"
+    },
+    {
+      "mestorozhdenie": "Тэдинское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "16",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "14 (2005)",
+      "dobycha_tys_t_sut": "2,4 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Ярактинское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "15",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "УстьКутНефтегаз"
+    },
+    {
+      "mestorozhdenie": "Кочевское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "14",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "11 (2005)",
+      "dobycha_tys_t_sut": "2,9 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Средне-Хулымское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "13",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "9 (2005)",
+      "dobycha_tys_t_sut": "3,0 (2005)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Бованенковское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "10",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром"
+    },
+    {
+      "mestorozhdenie": "Лонг-Юганское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "10",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Пашшорское",
+      "god_otkrytiya": "1975",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "10",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "2,0 (2010)",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Лукойл"
+    },
+    {
+      "mestorozhdenie": "Южно-Русское",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "6",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром / BASF"
+    },
+    {
+      "mestorozhdenie": "Южно-Ляминское",
+      "god_otkrytiya": "2009",
+      "glubina_zaleganiya_m": "2895—2930",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "2,3 (2009)",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Сургутнефтегаз"
+    },
+    {
+      "mestorozhdenie": "Западно-Мессояхское нефтегазовое месторождение",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "ТНК-ВР , Газпромнефть"
+    },
+    {
+      "mestorozhdenie": "Западно-Ракушечное нефтяное месторождение",
+      "god_otkrytiya": "2008",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Каспийская нефтяная компания ( Роснефть , Лукойл , Газпром )"
+    },
+    {
+      "mestorozhdenie": "Заполярное нефтегазоконденсатное месторождение",
+      "god_otkrytiya": "1965",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром добыча Ямбург"
+    },
+    {
+      "mestorozhdenie": "Куюмбинское нефтяное месторождение",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "ТНК-ВР , Газпромнефть"
+    },
+    {
+      "mestorozhdenie": "Луцеяхское",
+      "god_otkrytiya": "2011",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": ""
+    },
+    {
+      "mestorozhdenie": "Лыдушорское",
+      "god_otkrytiya": "1990",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "ООО «НК Северное сияние»"
+    },
+    {
+      "mestorozhdenie": "Тямкинское нефтяное месторождение",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "ТНК-ВР"
+    },
+    {
+      "mestorozhdenie": "Урненское нефтяное месторождение",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "ТНК-ВР"
+    },
+    {
+      "mestorozhdenie": "Усть-Тегусское нефтяное месторождение",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "ТНК-ВР"
+    },
+    {
+      "mestorozhdenie": "Харасавэйское нефтегазоконденсатное месторождение",
+      "god_otkrytiya": "",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Газпром добыча Надым"
+    },
+    {
+      "mestorozhdenie": "Центральное нефтегазоконденсатное месторождение",
+      "god_otkrytiya": "2008",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "СП ЦентрКаспнефтегаз ( Лукойл , Газпром , Казмунайгаз )"
+    },
+    {
+      "mestorozhdenie": "Чкаловское (Томская область)",
+      "god_otkrytiya": "1977",
+      "glubina_zaleganiya_m": "",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": "Томскнефть"
+    },
+    {
+      "mestorozhdenie": "Шкаповское нефтяное месторождение",
+      "god_otkrytiya": "1953",
+      "glubina_zaleganiya_m": "1600—2100",
+      "polnye_zapasy_mln_t": "",
+      "ostatochnye_izvlekaemye_zapasy_mln_t": "",
+      "dobycha_tys_t_sut": "",
+      "vsego_dobyto_mln_t": "",
+      "operator": ""
+    }
+  ],
+  "meta": {
+    "title": "Нефтяные месторождения России - Free Download",
+    "description": "Крупнейшие нефтяные месторождения России: год открытия, глубина залегания, запасы, добыча и оператор. Contains 108 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Нефтяные месторождения России | ListBase",
+    "seo_description": "Download Нефтяные месторождения России — 108 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 108 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

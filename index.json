@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-27T02:26:36.411Z",
-  "total_datasets": 646,
-  "total_records": 234684,
+  "generated": "2026-12-28T02:26:48.696Z",
+  "total_datasets": 647,
+  "total_records": 234792,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -870,6 +870,35 @@
         "xlsx": {
           "name": "ru-neftepererabatyvayushchie-zavody-rossii_RU.xlsx",
           "size": 9663
+        }
+      }
+    },
+    {
+      "id": "ru-neftyanye-mestorozhdeniya",
+      "name": "Нефтяные месторождения России",
+      "category": "economy",
+      "record_count": 108,
+      "columns": [
+        "mestorozhdenie",
+        "god_otkrytiya",
+        "glubina_zaleganiya_m",
+        "polnye_zapasy_mln_t",
+        "ostatochnye_izvlekaemye_zapasy_mln_t",
+        "dobycha_tys_t_sut",
+        "vsego_dobyto_mln_t",
+        "operator"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 39733,
+      "files": {
+        "csv": {
+          "name": "ru-neftyanye-mestorozhdeniya_RU.csv",
+          "size": 11261
+        },
+        "xlsx": {
+          "name": "ru-neftyanye-mestorozhdeniya_RU.xlsx",
+          "size": 13107
         }
       }
     },
