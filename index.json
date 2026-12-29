@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-28T02:27:06.778Z",
-  "total_datasets": 649,
-  "total_records": 235482,
+  "generated": "2026-12-29T02:28:24.431Z",
+  "total_datasets": 650,
+  "total_records": 235634,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -15967,6 +15967,31 @@
         "xlsx": {
           "name": "ru-predvaritelnyy-spisok-unesco_RU.xlsx",
           "size": 10528
+        }
+      }
+    },
+    {
+      "id": "ru-sady-i-parki-moskvy",
+      "name": "Сады и парки Москвы",
+      "category": "tourism",
+      "record_count": 152,
+      "columns": [
+        "name",
+        "administrative_okrug",
+        "district",
+        "area_ha"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%81%D0%B0%D0%B4%D0%BE%D0%B2_%D0%B8_%D0%BF%D0%B0%D1%80%D0%BA%D0%BE%D0%B2_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B",
+      "updated": "2026-12",
+      "size": 38880,
+      "files": {
+        "csv": {
+          "name": "ru-sady-i-parki-moskvy_RU.csv",
+          "size": 22396
+        },
+        "xlsx": {
+          "name": "ru-sady-i-parki-moskvy_RU.xlsx",
+          "size": 13249
         }
       }
     },
