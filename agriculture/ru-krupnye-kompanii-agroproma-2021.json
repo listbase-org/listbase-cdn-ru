@@ -1,0 +1,91 @@
+{
+  "id": "ru-krupnye-kompanii-agroproma-2021",
+  "name": "Крупные компании агропромышленного комплекса России (2021)",
+  "title": "Крупные компании агропромышленного комплекса России (2021)",
+  "description": "Крупные предприятия агропромышленного комплекса России, их специализация и выручка за 2021 год.",
+  "category": "agriculture",
+  "source": "https://ru.wikipedia.org/wiki/%D0%90%D0%B3%D1%80%D0%BE%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81",
+  "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B3%D1%80%D0%BE%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    },
+    {
+      "key": "specialization",
+      "label": "Specialization",
+      "type": "string"
+    },
+    {
+      "key": "revenue_2021_million_rub",
+      "label": "Revenue 2021 Million Rub",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "company": "ГК «Содружество» («С-Соя», «Агропродукт» + ТДС)",
+      "specialization": "переработка маслосодержащих культур",
+      "revenue_2021_million_rub": "300000"
+    },
+    {
+      "company": "ГК «Эфко»",
+      "specialization": "производство растительных рафинированных масел и жиров, яичных продуктов, пищевых ингредиентов",
+      "revenue_2021_million_rub": "222955"
+    },
+    {
+      "company": "ГК «Русагро»",
+      "specialization": "производство сахара, свинины, масложировой продукции, выращивание сельскохозяйственных культур",
+      "revenue_2021_million_rub": "222932"
+    },
+    {
+      "company": "Агрохолдинг «Мираторг»",
+      "specialization": "животноводство, растениеводство, переработка, розничная торговля, производство кормов",
+      "revenue_2021_million_rub": "189271"
+    },
+    {
+      "company": "КДВ Групп",
+      "specialization": "пищевая промышленность, животноводство, растениеводство, переработка, розничная торговля",
+      "revenue_2021_million_rub": "184731"
+    },
+    {
+      "company": "ТД РИФ",
+      "specialization": "оптовая торговля зерном",
+      "revenue_2021_million_rub": "176899"
+    },
+    {
+      "company": "Группа «Черкизово»",
+      "specialization": "животноводство и растениеводство, переработка, производство кормов",
+      "revenue_2021_million_rub": "157968"
+    },
+    {
+      "company": "ГК «Агропромкомплектация»",
+      "specialization": "животноводство и растениеводство, переработка, розничная торговля, производство кормов",
+      "revenue_2021_million_rub": "133511"
+    },
+    {
+      "company": "ГАП «Ресурс»",
+      "specialization": "животноводство, переработка мяса, производство и переработка зерновых и масличных культур",
+      "revenue_2021_million_rub": "125668"
+    },
+    {
+      "company": "ООО «Каргилл» (ГПК «Ефремовский»)",
+      "specialization": "производство крахмала и крахмалопродуктов,производство сахаров и сахарных сиропов, комбикормов",
+      "revenue_2021_million_rub": "117844"
+    }
+  ],
+  "meta": {
+    "title": "Крупные компании агропромышленного комплекса России (2021) - Free Download",
+    "description": "Крупные предприятия агропромышленного комплекса России, их специализация и выручка за 2021 год. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Крупные компании агропромышленного комплекса России (2021) | ListBase",
+    "seo_description": "Download Крупные компании агропромышленного комплекса России (2021) — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/%D0%90%D0%B3%D1%80%D0%BE%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81"
+    ]
+  }
+}

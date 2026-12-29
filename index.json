@@ -1,12 +1,12 @@
 {
   "lang": "ru",
-  "generated": "2026-12-29T02:28:37.212Z",
-  "total_datasets": 651,
-  "total_records": 235707,
+  "generated": "2026-12-29T02:28:48.957Z",
+  "total_datasets": 652,
+  "total_records": 235717,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -102,6 +102,30 @@
     }
   ],
   "datasets": [
+    {
+      "id": "ru-krupnye-kompanii-agroproma-2021",
+      "name": "Крупные компании агропромышленного комплекса России (2021)",
+      "category": "agriculture",
+      "record_count": 10,
+      "columns": [
+        "company",
+        "specialization",
+        "revenue_2021_million_rub"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%90%D0%B3%D1%80%D0%BE%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81",
+      "updated": "2026-12",
+      "size": 5202,
+      "files": {
+        "csv": {
+          "name": "ru-krupnye-kompanii-agroproma-2021_RU.csv",
+          "size": 1994
+        },
+        "xlsx": {
+          "name": "ru-krupnye-kompanii-agroproma-2021_RU.xlsx",
+          "size": 7580
+        }
+      }
+    },
     {
       "id": "ru-ministry-selskogo-khozyaystva",
       "name": "Министры сельского хозяйства России",
