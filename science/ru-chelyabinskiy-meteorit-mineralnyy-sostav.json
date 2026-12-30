@@ -1,0 +1,106 @@
+{
+  "id": "ru-chelyabinskiy-meteorit-mineralnyy-sostav",
+  "name": "Минеральный состав Челябинского метеорита",
+  "title": "Минеральный состав Челябинского метеорита",
+  "description": "Минералы и другие компоненты Челябинского метеорита с их химическими формулами и примечаниями.",
+  "category": "science",
+  "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82%D0%B0_%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA",
+  "source_url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82%D0%B0_%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "mineral",
+      "label": "Mineral",
+      "type": "string"
+    },
+    {
+      "key": "chemical_formula",
+      "label": "Chemical Formula",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "mineral": "Оливин",
+      "chemical_formula": "(Mg,Fe)2SiO4",
+      "notes": "Основа"
+    },
+    {
+      "mineral": "Ортопироксен",
+      "chemical_formula": "(Mg,Fe)2Si2O6",
+      "notes": "Основа"
+    },
+    {
+      "mineral": "Троилит",
+      "chemical_formula": "FeS",
+      "notes": "Примеси"
+    },
+    {
+      "mineral": "Хизлевудит",
+      "chemical_formula": "(Ni,Fe)3S2",
+      "notes": "Примеси"
+    },
+    {
+      "mineral": "Камасит",
+      "chemical_formula": "альфа-(Fe,Ni)",
+      "notes": "Примеси"
+    },
+    {
+      "mineral": "Тэнит",
+      "chemical_formula": "гамма-(Fe,Ni)",
+      "notes": "Примеси"
+    },
+    {
+      "mineral": "Хромит",
+      "chemical_formula": "(Fe,Mg)Cr2O4",
+      "notes": "Примеси"
+    },
+    {
+      "mineral": "Диопсид",
+      "chemical_formula": "CaMgSi2O6",
+      "notes": "Примеси"
+    },
+    {
+      "mineral": "Плагиоклаз",
+      "chemical_formula": "(Ca,Na)Al2Si2O8",
+      "notes": "Примеси"
+    },
+    {
+      "mineral": "Стекло полевошпатового состава",
+      "chemical_formula": "",
+      "notes": "Примеси"
+    },
+    {
+      "mineral": "Ильменит",
+      "chemical_formula": "FeTiO3",
+      "notes": ""
+    },
+    {
+      "mineral": "Хлорапатит",
+      "chemical_formula": "Ca5(PO4)3Cl",
+      "notes": ""
+    },
+    {
+      "mineral": "Мерриллит",
+      "chemical_formula": "Ca9NaMg(PO4)7",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Минеральный состав Челябинского метеорита - Free Download",
+    "description": "Минералы и другие компоненты Челябинского метеорита с их химическими формулами и примечаниями. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Минеральный состав Челябинского метеорита | ListBase",
+    "seo_description": "Download Минеральный состав Челябинского метеорита — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82%D0%B0_%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA"
+    ]
+  }
+}
