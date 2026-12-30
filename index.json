@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-30T02:19:47.073Z",
-  "total_datasets": 653,
-  "total_records": 235722,
+  "generated": "2026-12-30T02:19:56.287Z",
+  "total_datasets": 654,
+  "total_records": 235781,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -14895,6 +14895,30 @@
         "xlsx": {
           "name": "ru-voyskovye-kazachi-obshchestva_RU.xlsx",
           "size": 8131
+        }
+      }
+    },
+    {
+      "id": "ru-zaregistrirovannye-prestupleniya-1961-2020",
+      "name": "Число зарегистрированных преступлений в России (1961–2020)",
+      "category": "society",
+      "record_count": 59,
+      "columns": [
+        "year",
+        "registered_crimes",
+        "change_from_previous_year_percent"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8",
+      "updated": "2026-12",
+      "size": 9937,
+      "files": {
+        "csv": {
+          "name": "ru-zaregistrirovannye-prestupleniya-1961-2020_RU.csv",
+          "size": 1600
+        },
+        "xlsx": {
+          "name": "ru-zaregistrirovannye-prestupleniya-1961-2020_RU.xlsx",
+          "size": 8441
         }
       }
     },
