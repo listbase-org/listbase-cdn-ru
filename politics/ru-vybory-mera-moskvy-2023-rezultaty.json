@@ -1,0 +1,126 @@
+{
+  "id": "ru-vybory-mera-moskvy-2023-rezultaty",
+  "name": "Результаты выборов мэра Москвы 2023 года",
+  "title": "Результаты выборов мэра Москвы 2023 года",
+  "description": "Результаты голосования за кандидатов на выборах мэра Москвы в 2023 году: общее число голосов, дистанционное электронное голосование и бумажные бюллетени.",
+  "category": "politics",
+  "source": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B_%D0%BC%D1%8D%D1%80%D0%B0_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_%282023%29",
+  "source_url": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B_%D0%BC%D1%8D%D1%80%D0%B0_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_%282023%29",
+  "updated": "2026-12",
+  "record_count": 5,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "string"
+    },
+    {
+      "key": "candidate",
+      "label": "Candidate",
+      "type": "string"
+    },
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    },
+    {
+      "key": "total_votes",
+      "label": "Total Votes",
+      "type": "string"
+    },
+    {
+      "key": "total_percent",
+      "label": "Total Percent",
+      "type": "string"
+    },
+    {
+      "key": "remote_electronic_votes",
+      "label": "Remote Electronic Votes",
+      "type": "string"
+    },
+    {
+      "key": "remote_electronic_percent",
+      "label": "Remote Electronic Percent",
+      "type": "string"
+    },
+    {
+      "key": "paper_votes",
+      "label": "Paper Votes",
+      "type": "string"
+    },
+    {
+      "key": "paper_percent",
+      "label": "Paper Percent",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": "1.",
+      "candidate": "Сергей Собянин",
+      "party": "Единая Россия",
+      "total_votes": "2 499 116",
+      "total_percent": "76,39",
+      "remote_electronic_votes": "2 053 954",
+      "remote_electronic_percent": "77,05",
+      "paper_votes": "445 162",
+      "paper_percent": "73,47"
+    },
+    {
+      "rank": "2.",
+      "candidate": "Леонид Зюганов",
+      "party": "КПРФ",
+      "total_votes": "265 374",
+      "total_percent": "8,11",
+      "remote_electronic_votes": "212 153",
+      "remote_electronic_percent": "7,96",
+      "paper_votes": "53 221",
+      "paper_percent": "8,78"
+    },
+    {
+      "rank": "3.",
+      "candidate": "Борис Чернышов",
+      "party": "ЛДПР",
+      "total_votes": "183 509",
+      "total_percent": "5,61",
+      "remote_electronic_votes": "159 313",
+      "remote_electronic_percent": "5,98",
+      "paper_votes": "24 196",
+      "paper_percent": "3,99"
+    },
+    {
+      "rank": "4.",
+      "candidate": "Владислав Даванков",
+      "party": "Новые люди",
+      "total_votes": "174 869",
+      "total_percent": "5,35",
+      "remote_electronic_votes": "136 573",
+      "remote_electronic_percent": "5,12",
+      "paper_votes": "38 296",
+      "paper_percent": "6,32"
+    },
+    {
+      "rank": "5.",
+      "candidate": "Дмитрий Гусев",
+      "party": "СРЗП",
+      "total_votes": "128 701",
+      "total_percent": "3,93",
+      "remote_electronic_votes": "103 762",
+      "remote_electronic_percent": "3,89",
+      "paper_votes": "24 939",
+      "paper_percent": "4,12"
+    }
+  ],
+  "meta": {
+    "title": "Результаты выборов мэра Москвы 2023 года - Free Download",
+    "description": "Результаты голосования за кандидатов на выборах мэра Москвы в 2023 году: общее число голосов, дистанционное электронное голосование и бумажные бюллетени. Contains 5 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Результаты выборов мэра Москвы 2023 года | ListBase",
+    "seo_description": "Download Результаты выборов мэра Москвы 2023 года — 5 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 5 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B_%D0%BC%D1%8D%D1%80%D0%B0_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_%282023%29"
+    ]
+  }
+}

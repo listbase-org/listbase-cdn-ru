@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-29T02:28:48.957Z",
-  "total_datasets": 652,
-  "total_records": 235717,
+  "generated": "2026-12-30T02:19:47.073Z",
+  "total_datasets": 653,
+  "total_records": 235722,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -7261,6 +7261,36 @@
         "xlsx": {
           "name": "ru-voennye-raskhody-i-chislennost-vooruzhyonnykh-sil-po-godam_RU.xlsx",
           "size": 8128
+        }
+      }
+    },
+    {
+      "id": "ru-vybory-mera-moskvy-2023-rezultaty",
+      "name": "Результаты выборов мэра Москвы 2023 года",
+      "category": "politics",
+      "record_count": 5,
+      "columns": [
+        "rank",
+        "candidate",
+        "party",
+        "total_votes",
+        "total_percent",
+        "remote_electronic_votes",
+        "remote_electronic_percent",
+        "paper_votes",
+        "paper_percent"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B_%D0%BC%D1%8D%D1%80%D0%B0_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_%282023%29",
+      "updated": "2026-12",
+      "size": 4512,
+      "files": {
+        "csv": {
+          "name": "ru-vybory-mera-moskvy-2023-rezultaty_RU.csv",
+          "size": 665
+        },
+        "xlsx": {
+          "name": "ru-vybory-mera-moskvy-2023-rezultaty_RU.xlsx",
+          "size": 7383
         }
       }
     },
