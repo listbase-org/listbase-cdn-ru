@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-31T02:21:27.175Z",
-  "total_datasets": 656,
-  "total_records": 235815,
+  "generated": "2026-12-31T02:21:38.520Z",
+  "total_datasets": 657,
+  "total_records": 235866,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -6315,6 +6315,29 @@
         "xlsx": {
           "name": "ru-rasprostranyonnye-russkie-familii_RU.xlsx",
           "size": 11581
+        }
+      }
+    },
+    {
+      "id": "ru-slovari-russkogo-yazyka",
+      "name": "Словари русского языка",
+      "category": "language",
+      "record_count": 51,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%3A%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D0%B8_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0",
+      "updated": "2026-12",
+      "size": 21304,
+      "files": {
+        "csv": {
+          "name": "ru-slovari-russkogo-yazyka_RU.csv",
+          "size": 16910
+        },
+        "xlsx": {
+          "name": "ru-slovari-russkogo-yazyka_RU.xlsx",
+          "size": 11069
         }
       }
     },
