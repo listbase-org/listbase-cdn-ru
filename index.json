@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-30T02:20:05.316Z",
-  "total_datasets": 655,
-  "total_records": 235794,
+  "generated": "2026-12-31T02:21:27.175Z",
+  "total_datasets": 656,
+  "total_records": 235815,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 9
+      "dataset_count": 10
     }
   ],
   "datasets": [
@@ -19756,6 +19756,35 @@
         "xlsx": {
           "name": "ru-zabaykalskiy-kray-aeroporty_RU.xlsx",
           "size": 14545
+        }
+      }
+    },
+    {
+      "id": "ru-formaty-knig",
+      "name": "Стандартные форматы книг в России",
+      "category": "units",
+      "record_count": 21,
+      "columns": [
+        "format",
+        "size_class",
+        "untrimmed_sheet_first_dimension_cm",
+        "untrimmed_sheet_second_dimension_cm",
+        "sheet_fraction",
+        "trimmed_width_mm",
+        "trimmed_height_mm",
+        "aspect_ratio"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8",
+      "updated": "2026-12",
+      "size": 9100,
+      "files": {
+        "csv": {
+          "name": "ru-formaty-knig_RU.csv",
+          "size": 1724
+        },
+        "xlsx": {
+          "name": "ru-formaty-knig_RU.xlsx",
+          "size": 7933
         }
       }
     },

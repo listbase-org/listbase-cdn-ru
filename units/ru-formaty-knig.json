@@ -1,0 +1,276 @@
+{
+  "id": "ru-formaty-knig",
+  "name": "Стандартные форматы книг в России",
+  "title": "Стандартные форматы книг в России",
+  "description": "Форматы книг, используемые в России, с размерами бумажного листа и обрезанной страницы.",
+  "category": "units",
+  "source": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8",
+  "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "format",
+      "label": "Format",
+      "type": "string"
+    },
+    {
+      "key": "size_class",
+      "label": "Size Class",
+      "type": "string"
+    },
+    {
+      "key": "untrimmed_sheet_first_dimension_cm",
+      "label": "Untrimmed Sheet First Dimension Cm",
+      "type": "number"
+    },
+    {
+      "key": "untrimmed_sheet_second_dimension_cm",
+      "label": "Untrimmed Sheet Second Dimension Cm",
+      "type": "number"
+    },
+    {
+      "key": "sheet_fraction",
+      "label": "Sheet Fraction",
+      "type": "string"
+    },
+    {
+      "key": "trimmed_width_mm",
+      "label": "Trimmed Width Mm",
+      "type": "number"
+    },
+    {
+      "key": "trimmed_height_mm",
+      "label": "Trimmed Height Mm",
+      "type": "number"
+    },
+    {
+      "key": "aspect_ratio",
+      "label": "Aspect Ratio",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "format": "84×108/8",
+      "size_class": "Сверхкрупный",
+      "untrimmed_sheet_first_dimension_cm": "108",
+      "untrimmed_sheet_second_dimension_cm": "84",
+      "sheet_fraction": "8 (4×2)",
+      "trimmed_width_mm": "265",
+      "trimmed_height_mm": "410",
+      "aspect_ratio": "1,55"
+    },
+    {
+      "format": "70×108/8",
+      "size_class": "Сверхкрупный",
+      "untrimmed_sheet_first_dimension_cm": "108",
+      "untrimmed_sheet_second_dimension_cm": "70",
+      "sheet_fraction": "8 (4×2)",
+      "trimmed_width_mm": "265",
+      "trimmed_height_mm": "340",
+      "aspect_ratio": "1,28"
+    },
+    {
+      "format": "70×100/8",
+      "size_class": "Сверхкрупный",
+      "untrimmed_sheet_first_dimension_cm": "100",
+      "untrimmed_sheet_second_dimension_cm": "70",
+      "sheet_fraction": "8 (4×2)",
+      "trimmed_width_mm": "245",
+      "trimmed_height_mm": "340",
+      "aspect_ratio": "1,39"
+    },
+    {
+      "format": "60×90/8",
+      "size_class": "Крупный",
+      "untrimmed_sheet_first_dimension_cm": "90",
+      "untrimmed_sheet_second_dimension_cm": "60",
+      "sheet_fraction": "8 (4×2)",
+      "trimmed_width_mm": "220",
+      "trimmed_height_mm": "290",
+      "aspect_ratio": "1,32"
+    },
+    {
+      "format": "60×84/8",
+      "size_class": "Крупный",
+      "untrimmed_sheet_first_dimension_cm": "84",
+      "untrimmed_sheet_second_dimension_cm": "60",
+      "sheet_fraction": "8 (4×2)",
+      "trimmed_width_mm": "205",
+      "trimmed_height_mm": "290",
+      "aspect_ratio": "1,41"
+    },
+    {
+      "format": "84×108/16",
+      "size_class": "Крупный",
+      "untrimmed_sheet_first_dimension_cm": "84",
+      "untrimmed_sheet_second_dimension_cm": "108",
+      "sheet_fraction": "16 (4×4)",
+      "trimmed_width_mm": "205",
+      "trimmed_height_mm": "260",
+      "aspect_ratio": "1,27"
+    },
+    {
+      "format": "70×108/16",
+      "size_class": "Увеличенный",
+      "untrimmed_sheet_first_dimension_cm": "70",
+      "untrimmed_sheet_second_dimension_cm": "108",
+      "sheet_fraction": "16 (4×4)",
+      "trimmed_width_mm": "170",
+      "trimmed_height_mm": "260",
+      "aspect_ratio": "1,53"
+    },
+    {
+      "format": "70×100/16",
+      "size_class": "Увеличенный",
+      "untrimmed_sheet_first_dimension_cm": "70",
+      "untrimmed_sheet_second_dimension_cm": "100",
+      "sheet_fraction": "16 (4×4)",
+      "trimmed_width_mm": "170",
+      "trimmed_height_mm": "240",
+      "aspect_ratio": "1,41"
+    },
+    {
+      "format": "70×90/16",
+      "size_class": "Увеличенный",
+      "untrimmed_sheet_first_dimension_cm": "70",
+      "untrimmed_sheet_second_dimension_cm": "90",
+      "sheet_fraction": "16 (4×4)",
+      "trimmed_width_mm": "170",
+      "trimmed_height_mm": "215",
+      "aspect_ratio": "1,26"
+    },
+    {
+      "format": "60×90/16",
+      "size_class": "Стандартный",
+      "untrimmed_sheet_first_dimension_cm": "60",
+      "untrimmed_sheet_second_dimension_cm": "90",
+      "sheet_fraction": "16 (4×4)",
+      "trimmed_width_mm": "145",
+      "trimmed_height_mm": "215",
+      "aspect_ratio": "1,48"
+    },
+    {
+      "format": "60×84/16",
+      "size_class": "Стандартный",
+      "untrimmed_sheet_first_dimension_cm": "60",
+      "untrimmed_sheet_second_dimension_cm": "84",
+      "sheet_fraction": "16 (4×4)",
+      "trimmed_width_mm": "145",
+      "trimmed_height_mm": "200",
+      "aspect_ratio": "1,38"
+    },
+    {
+      "format": "84×108/32",
+      "size_class": "Стандартный",
+      "untrimmed_sheet_first_dimension_cm": "108",
+      "untrimmed_sheet_second_dimension_cm": "84",
+      "sheet_fraction": "32 (8×4)",
+      "trimmed_width_mm": "130",
+      "trimmed_height_mm": "200",
+      "aspect_ratio": "1,54"
+    },
+    {
+      "format": "75×90/32",
+      "size_class": "Малый",
+      "untrimmed_sheet_first_dimension_cm": "90",
+      "untrimmed_sheet_second_dimension_cm": "75",
+      "sheet_fraction": "32 (8×4)",
+      "trimmed_width_mm": "107",
+      "trimmed_height_mm": "177",
+      "aspect_ratio": "1,65"
+    },
+    {
+      "format": "70×108/32",
+      "size_class": "Малый",
+      "untrimmed_sheet_first_dimension_cm": "108",
+      "untrimmed_sheet_second_dimension_cm": "70",
+      "sheet_fraction": "32 (8×4)",
+      "trimmed_width_mm": "130",
+      "trimmed_height_mm": "165",
+      "aspect_ratio": "1,27"
+    },
+    {
+      "format": "70×100/32",
+      "size_class": "Малый",
+      "untrimmed_sheet_first_dimension_cm": "100",
+      "untrimmed_sheet_second_dimension_cm": "70",
+      "sheet_fraction": "32 (8×4)",
+      "trimmed_width_mm": "120",
+      "trimmed_height_mm": "165",
+      "aspect_ratio": "1,38"
+    },
+    {
+      "format": "70×90/32",
+      "size_class": "Малый",
+      "untrimmed_sheet_first_dimension_cm": "90",
+      "untrimmed_sheet_second_dimension_cm": "70",
+      "sheet_fraction": "32 (8×4)",
+      "trimmed_width_mm": "107",
+      "trimmed_height_mm": "165",
+      "aspect_ratio": "1,54"
+    },
+    {
+      "format": "60×90/32",
+      "size_class": "Малый",
+      "untrimmed_sheet_first_dimension_cm": "90",
+      "untrimmed_sheet_second_dimension_cm": "60",
+      "sheet_fraction": "32 (8×4)",
+      "trimmed_width_mm": "107",
+      "trimmed_height_mm": "140",
+      "aspect_ratio": "1,31"
+    },
+    {
+      "format": "60×84/32",
+      "size_class": "Малый",
+      "untrimmed_sheet_first_dimension_cm": "84",
+      "untrimmed_sheet_second_dimension_cm": "60",
+      "sheet_fraction": "32 (8×4)",
+      "trimmed_width_mm": "100",
+      "trimmed_height_mm": "140",
+      "aspect_ratio": "1,40"
+    },
+    {
+      "format": "84×108/64",
+      "size_class": "Сверхмалый",
+      "untrimmed_sheet_first_dimension_cm": "84",
+      "untrimmed_sheet_second_dimension_cm": "108",
+      "sheet_fraction": "64 (8×8)",
+      "trimmed_width_mm": "100",
+      "trimmed_height_mm": "125",
+      "aspect_ratio": "1,25"
+    },
+    {
+      "format": "70×108/64",
+      "size_class": "Сверхмалый",
+      "untrimmed_sheet_first_dimension_cm": "70",
+      "untrimmed_sheet_second_dimension_cm": "108",
+      "sheet_fraction": "64 (8×8)",
+      "trimmed_width_mm": "82",
+      "trimmed_height_mm": "125",
+      "aspect_ratio": "1,52"
+    },
+    {
+      "format": "70×100/64",
+      "size_class": "Сверхмалый",
+      "untrimmed_sheet_first_dimension_cm": "70",
+      "untrimmed_sheet_second_dimension_cm": "100",
+      "sheet_fraction": "64 (8×8)",
+      "trimmed_width_mm": "82",
+      "trimmed_height_mm": "120",
+      "aspect_ratio": "1,46"
+    }
+  ],
+  "meta": {
+    "title": "Стандартные форматы книг в России - Free Download",
+    "description": "Форматы книг, используемые в России, с размерами бумажного листа и обрезанной страницы. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Стандартные форматы книг в России | ListBase",
+    "seo_description": "Download Стандартные форматы книг в России — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8"
+    ]
+  }
+}
