@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2027-01-01T02:24:00.992Z",
-  "total_datasets": 660,
-  "total_records": 236107,
+  "generated": "2027-01-01T02:24:11.978Z",
+  "total_datasets": 661,
+  "total_records": 236134,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -2452,6 +2452,29 @@
         "xlsx": {
           "name": "ru-punshi-sssr_RU.xlsx",
           "size": 9635
+        }
+      }
+    },
+    {
+      "id": "ru-rossiyskie-deserty",
+      "name": "Российские десерты и сладости",
+      "category": "food",
+      "record_count": 27,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Категория:Российские_десерты",
+      "updated": "2027-01",
+      "size": 15849,
+      "files": {
+        "csv": {
+          "name": "ru-rossiyskie-deserty_RU.csv",
+          "size": 12920
+        },
+        "xlsx": {
+          "name": "ru-rossiyskie-deserty_RU.xlsx",
+          "size": 11415
         }
       }
     },
