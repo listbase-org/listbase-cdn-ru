@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2026-12-31T02:21:50.072Z",
-  "total_datasets": 658,
-  "total_records": 235926,
+  "generated": "2027-01-01T02:23:48.556Z",
+  "total_datasets": 659,
+  "total_records": 236076,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -6814,6 +6814,31 @@
         "xlsx": {
           "name": "ru-golos-pobediteli-sezonov_RU.xlsx",
           "size": 8506
+        }
+      }
+    },
+    {
+      "id": "ru-konkurs-chaykovskogo-laureaty",
+      "name": "Лауреаты Международного конкурса имени П. И. Чайковского",
+      "category": "music",
+      "record_count": 150,
+      "columns": [
+        "year",
+        "discipline",
+        "prize",
+        "laureates"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Международный_конкурс_имени_П._И._Чайковского",
+      "updated": "2027-01",
+      "size": 32373,
+      "files": {
+        "csv": {
+          "name": "ru-konkurs-chaykovskogo-laureaty_RU.csv",
+          "size": 17542
+        },
+        "xlsx": {
+          "name": "ru-konkurs-chaykovskogo-laureaty_RU.xlsx",
+          "size": 12237
         }
       }
     },
