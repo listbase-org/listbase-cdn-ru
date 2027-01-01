@@ -1,0 +1,376 @@
+{
+  "id": "ru-monety-banka-rossii-s-1997",
+  "name": "Монеты Банка России образца 1997 года",
+  "title": "Монеты Банка России образца 1997 года",
+  "description": "Номиналы и технические характеристики российских монет, выпускаемых с 1997 года: размеры, масса, материал и годы выпуска.",
+  "category": "finance",
+  "source": "https://ru.wikipedia.org/wiki/Монеты_Банка_России",
+  "source_url": "https://ru.wikipedia.org/wiki/Монеты_Банка_России",
+  "updated": "2027-01",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "coin_type",
+      "label": "Coin Type",
+      "type": "string"
+    },
+    {
+      "key": "denomination",
+      "label": "Denomination",
+      "type": "string"
+    },
+    {
+      "key": "diameter_mm",
+      "label": "Diameter Mm",
+      "type": "string"
+    },
+    {
+      "key": "thickness_mm",
+      "label": "Thickness Mm",
+      "type": "string"
+    },
+    {
+      "key": "mass_g",
+      "label": "Mass G",
+      "type": "string"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "type": "string"
+    },
+    {
+      "key": "edge",
+      "label": "Edge",
+      "type": "string"
+    },
+    {
+      "key": "years_issued",
+      "label": "Years Issued",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "1 копейка",
+      "diameter_mm": "15,5",
+      "thickness_mm": "1,25",
+      "mass_g": "1,50",
+      "material": "сталь, плак. мельхиором",
+      "edge": "гладкий",
+      "years_issued": "1997—2009 2014"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "5 копеек",
+      "diameter_mm": "18,5",
+      "thickness_mm": "1,45",
+      "mass_g": "2,60",
+      "material": "сталь, плак. мельхиором",
+      "edge": "гладкий",
+      "years_issued": "1997—2009 2014"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "10 копеек",
+      "diameter_mm": "17,5",
+      "thickness_mm": "1,25",
+      "mass_g": "1,95",
+      "material": "латунь",
+      "edge": "рубчатый / (98 рифлений)",
+      "years_issued": "1997—2006"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "10 копеек",
+      "diameter_mm": "17,5",
+      "thickness_mm": "1,25",
+      "mass_g": "1,85",
+      "material": "сталь, плак. томпаком",
+      "edge": "гладкий",
+      "years_issued": "2006—2014"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "10 копеек",
+      "diameter_mm": "17,5",
+      "thickness_mm": "1,25",
+      "mass_g": "1,85",
+      "material": "сталь, гальв. латунью",
+      "edge": "гладкий",
+      "years_issued": "2014—2015"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "50 копеек",
+      "diameter_mm": "19,5",
+      "thickness_mm": "1,50",
+      "mass_g": "2,90",
+      "material": "латунь",
+      "edge": "рубчатый / (105 рифов)",
+      "years_issued": "1997—1999 / 2001—2006"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "50 копеек",
+      "diameter_mm": "19,5",
+      "thickness_mm": "1,50",
+      "mass_g": "2,75",
+      "material": "сталь, плак. томпаком",
+      "edge": "гладкий",
+      "years_issued": "2006—2014"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "50 копеек",
+      "diameter_mm": "19,5",
+      "thickness_mm": "1,50",
+      "mass_g": "2,75",
+      "material": "сталь, гальв. латунью",
+      "edge": "гладкий",
+      "years_issued": "2014—2015"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "1 рубль",
+      "diameter_mm": "20,5",
+      "thickness_mm": "1,50",
+      "mass_g": "3,25",
+      "material": "медно-никелевый сплав",
+      "edge": "рубчатый / (110 рифов)",
+      "years_issued": "1997—1999 2001"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "1 рубль",
+      "diameter_mm": "20,5",
+      "thickness_mm": "1,50",
+      "mass_g": "3,25",
+      "material": "медно-никелевый сплав",
+      "edge": "рубчатый / (110 рифов)",
+      "years_issued": "2002—2003 / 2005—2009"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "1 рубль",
+      "diameter_mm": "20,5",
+      "thickness_mm": "1,50",
+      "mass_g": "3,0",
+      "material": "сталь, гальв. никелем",
+      "edge": "рубчатый / (110 рифов)",
+      "years_issued": "2009—2015"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "1 рубль",
+      "diameter_mm": "20,5",
+      "thickness_mm": "1,50",
+      "mass_g": "3,0",
+      "material": "сталь, гальв. никелем",
+      "edge": "рубчатый / (110 рифов)",
+      "years_issued": "с 2016"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "2 рубля",
+      "diameter_mm": "23,0",
+      "thickness_mm": "1,80",
+      "mass_g": "5,10",
+      "material": "медно-никелевый сплав",
+      "edge": "прерывисто-рубчатый / (12 участков по 7 рифов)",
+      "years_issued": "1997—1999 2001"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "2 рубля",
+      "diameter_mm": "23,0",
+      "thickness_mm": "1,80",
+      "mass_g": "5,10",
+      "material": "медно-никелевый сплав",
+      "edge": "прерывисто-рубчатый / (12 участков по 7 рифов)",
+      "years_issued": "2002—2003 / 2006—2009"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "2 рубля",
+      "diameter_mm": "23,0",
+      "thickness_mm": "1,80",
+      "mass_g": "5,0",
+      "material": "сталь, гальв. никелем",
+      "edge": "прерывисто-рубчатый / (12 участков по 7 рифов)",
+      "years_issued": "2009—2015"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "2 рубля",
+      "diameter_mm": "23,0",
+      "thickness_mm": "1,80",
+      "mass_g": "5,0",
+      "material": "сталь, гальв. никелем",
+      "edge": "прерывисто-рубчатый / (12 участков по 7 рифов)",
+      "years_issued": "с 2016"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "5 рублей",
+      "diameter_mm": "25,0",
+      "thickness_mm": "1,80",
+      "mass_g": "6,45",
+      "material": "медь, плак. мельхиором",
+      "edge": "прерывисто-рубчатый / (12 участков по 5 рифов)",
+      "years_issued": "1997—1999 2001"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "5 рублей",
+      "diameter_mm": "25,0",
+      "thickness_mm": "1,80",
+      "mass_g": "6,45",
+      "material": "медь, плак. мельхиором",
+      "edge": "прерывисто-рубчатый / (12 участков по 5 рифов)",
+      "years_issued": "2002—2003 2008—2009"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "5 рублей",
+      "diameter_mm": "25,0",
+      "thickness_mm": "1,80",
+      "mass_g": "6,0",
+      "material": "сталь, гальв. никелем",
+      "edge": "прерывисто-рубчатый / (12 участков по 5 рифов)",
+      "years_issued": "2009—2015"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "5 рублей",
+      "diameter_mm": "25,0",
+      "thickness_mm": "1,80",
+      "mass_g": "6,0",
+      "material": "сталь, гальв. никелем",
+      "edge": "прерывисто-рубчатый / (12 участков по 5 рифов)",
+      "years_issued": "с 2016"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "10 рублей",
+      "diameter_mm": "22,0",
+      "thickness_mm": "2,20",
+      "mass_g": "5,63",
+      "material": "сталь, гальв. латунью",
+      "edge": "прерывисто-рубчатый / (6 участков по 5 рифов / и 6 участков по 7 рифов)",
+      "years_issued": "2009—2013 2015"
+    },
+    {
+      "coin_type": "Монеты образца 1997 года",
+      "denomination": "10 рублей",
+      "diameter_mm": "22,0",
+      "thickness_mm": "2,20",
+      "mass_g": "5,63",
+      "material": "сталь, гальв. латунью",
+      "edge": "прерывисто-рубчатый / (6 участков по 5 рифов / и 6 участков по 7 рифов)",
+      "years_issued": "с 2016"
+    },
+    {
+      "coin_type": "Памятные монеты из недрагоценных металлов",
+      "denomination": "2 рубля",
+      "diameter_mm": "23,0",
+      "thickness_mm": "1,80",
+      "mass_g": "5,00",
+      "material": "медно-никелевый сплав",
+      "edge": "прерывисто-рубчатый / (12 участков по 7 рифов)",
+      "years_issued": "2000—2001"
+    },
+    {
+      "coin_type": "Памятные монеты из недрагоценных металлов",
+      "denomination": "2 рубля",
+      "diameter_mm": "23,0",
+      "thickness_mm": "1,80",
+      "mass_g": "5,00",
+      "material": "сталь, гальв. никелем",
+      "edge": "прерывисто-рубчатый / (12 участков по 7 рифов)",
+      "years_issued": "2012 2017"
+    },
+    {
+      "coin_type": "Памятные монеты из недрагоценных металлов",
+      "denomination": "5 рублей",
+      "diameter_mm": "25,0",
+      "thickness_mm": "1,80",
+      "mass_g": "6,00",
+      "material": "сталь, гальв. никелем",
+      "edge": "прерывисто-рубчатый / (12 участков по 5 рифов)",
+      "years_issued": "2012 / 2014—2016 / 2019"
+    },
+    {
+      "coin_type": "Памятные монеты из недрагоценных металлов",
+      "denomination": "10 рублей",
+      "diameter_mm": "27,0",
+      "thickness_mm": "2,10",
+      "mass_g": "8,40",
+      "material": "центр: мельхиор, / кольцо: латунь",
+      "edge": "рубчатый с надписью / (300 рифов, две надписи / «ДЕСЯТЬ РУБЛЕЙ ★»)",
+      "years_issued": "2000—2016"
+    },
+    {
+      "coin_type": "Памятные монеты из недрагоценных металлов",
+      "denomination": "10 рублей",
+      "diameter_mm": "27,0",
+      "thickness_mm": "2,10",
+      "mass_g": "7,90 (±0,45)",
+      "material": "центр: сталь, гальв. никелем, / кольцо: сталь, гальв. латунью",
+      "edge": "рубчатый с надписью / (300 рифов, две надписи / «ДЕСЯТЬ РУБЛЕЙ ★»)",
+      "years_issued": "с 2017"
+    },
+    {
+      "coin_type": "Памятные монеты из недрагоценных металлов",
+      "denomination": "10 рублей",
+      "diameter_mm": "22,0",
+      "thickness_mm": "2,20",
+      "mass_g": "5,63",
+      "material": "сталь, гальв. латунью",
+      "edge": "прерывисто-рубчатый / (6 участков по 5 рифов / и 6 участков по 7 рифов)",
+      "years_issued": "2010 —2016 / 2018"
+    },
+    {
+      "coin_type": "Памятные монеты из недрагоценных металлов",
+      "denomination": "25 рублей",
+      "diameter_mm": "27,0",
+      "thickness_mm": "2,30",
+      "mass_g": "10,00",
+      "material": "медно-никелевый сплав",
+      "edge": "рубчатый / (180 рифов)",
+      "years_issued": "с 2011"
+    },
+    {
+      "coin_type": "Памятные монеты из недрагоценных металлов",
+      "denomination": "25 рублей",
+      "diameter_mm": "27,0",
+      "thickness_mm": "2,30",
+      "mass_g": "10,00",
+      "material": "медно-никелевый сплав",
+      "edge": "рубчатый / (180 рифов)",
+      "years_issued": "с 2016"
+    },
+    {
+      "coin_type": "Памятные монеты из недрагоценных металлов",
+      "denomination": "50 рублей",
+      "diameter_mm": "28,0",
+      "thickness_mm": "2,25",
+      "mass_g": "9,60",
+      "material": "центр: сталь, гальв. латунью, / кольцо: сталь, гальв. никелем",
+      "edge": "рубчатый с надписью / (150 рифов, две надписи / «50 РУБЛЕЙ ★»)",
+      "years_issued": "с 2025"
+    }
+  ],
+  "meta": {
+    "title": "Монеты Банка России образца 1997 года - Free Download",
+    "description": "Номиналы и технические характеристики российских монет, выпускаемых с 1997 года: размеры, масса, материал и годы выпуска. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Монеты Банка России образца 1997 года | ListBase",
+    "seo_description": "Download Монеты Банка России образца 1997 года — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/Монеты_Банка_России"
+    ]
+  }
+}
