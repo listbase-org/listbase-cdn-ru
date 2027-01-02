@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2027-01-02T02:20:51.008Z",
-  "total_datasets": 662,
-  "total_records": 236163,
+  "generated": "2027-01-02T02:21:03.934Z",
+  "total_datasets": 663,
+  "total_records": 236175,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -15899,6 +15899,29 @@
         "xlsx": {
           "name": "ru-prazdniki-sssr_RU.xlsx",
           "size": 9252
+        }
+      }
+    },
+    {
+      "id": "ru-proizvoditeli-chasov-rossii",
+      "name": "Российские производители и фабрики часов",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%3A%D0%9F%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B8_%D1%87%D0%B0%D1%81%D0%BE%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8",
+      "updated": "2027-01",
+      "size": 6066,
+      "files": {
+        "csv": {
+          "name": "ru-proizvoditeli-chasov-rossii_RU.csv",
+          "size": 3283
+        },
+        "xlsx": {
+          "name": "ru-proizvoditeli-chasov-rossii_RU.xlsx",
+          "size": 7950
         }
       }
     },
