@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2027-01-02T02:21:03.934Z",
-  "total_datasets": 663,
-  "total_records": 236175,
+  "generated": "2027-01-02T02:21:15.338Z",
+  "total_datasets": 664,
+  "total_records": 236232,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "economy",
@@ -606,6 +606,29 @@
         "xlsx": {
           "name": "ru-pamyatniki_RU.xlsx",
           "size": 261216
+        }
+      }
+    },
+    {
+      "id": "ru-russkie-narodnye-promysly",
+      "name": "Русские народные художественные промыслы",
+      "category": "culture",
+      "record_count": 57,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%3A%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%81%D0%BB%D1%8B",
+      "updated": "2027-01",
+      "size": 23964,
+      "files": {
+        "csv": {
+          "name": "ru-russkie-narodnye-promysly_RU.csv",
+          "size": 18912
+        },
+        "xlsx": {
+          "name": "ru-russkie-narodnye-promysly_RU.xlsx",
+          "size": 12279
         }
       }
     },
