@@ -1,0 +1,186 @@
+{
+  "id": "ru-klassy-i-marki-betona",
+  "name": "Соответствие классов и марок бетона по прочности",
+  "title": "Соответствие классов и марок бетона по прочности",
+  "description": "Соответствие классов бетона по прочности на сжатие, принятых в советских и российских строительных нормах, маркам бетона и международным обозначениям.",
+  "category": "units",
+  "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%82%D0%BE%D0%BD",
+  "source_url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%82%D0%BE%D0%BD",
+  "updated": "2027-01",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "strength_class",
+      "label": "Strength Class",
+      "type": "string"
+    },
+    {
+      "key": "nearest_grade",
+      "label": "Nearest Grade",
+      "type": "string"
+    },
+    {
+      "key": "international_designation",
+      "label": "International Designation",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "strength_class": "B3,5",
+      "nearest_grade": "М50",
+      "international_designation": "—"
+    },
+    {
+      "strength_class": "B5",
+      "nearest_grade": "М75",
+      "international_designation": "—"
+    },
+    {
+      "strength_class": "B7,5",
+      "nearest_grade": "М100",
+      "international_designation": "—"
+    },
+    {
+      "strength_class": "B10",
+      "nearest_grade": "М150",
+      "international_designation": "С8/10"
+    },
+    {
+      "strength_class": "B12,5",
+      "nearest_grade": "М150",
+      "international_designation": "С10/12,5"
+    },
+    {
+      "strength_class": "B15",
+      "nearest_grade": "М200",
+      "international_designation": "С12/15"
+    },
+    {
+      "strength_class": "B20",
+      "nearest_grade": "М250",
+      "international_designation": "С16/20"
+    },
+    {
+      "strength_class": "B22,5",
+      "nearest_grade": "М300",
+      "international_designation": "С18/22,5"
+    },
+    {
+      "strength_class": "B25",
+      "nearest_grade": "М350",
+      "international_designation": "С20/25"
+    },
+    {
+      "strength_class": "B27,5",
+      "nearest_grade": "М350",
+      "international_designation": "С22/27,5"
+    },
+    {
+      "strength_class": "B30",
+      "nearest_grade": "М400",
+      "international_designation": "С25/30"
+    },
+    {
+      "strength_class": "B35",
+      "nearest_grade": "М450",
+      "international_designation": "С28/35"
+    },
+    {
+      "strength_class": "—",
+      "nearest_grade": "—",
+      "international_designation": "С30/37"
+    },
+    {
+      "strength_class": "B40",
+      "nearest_grade": "М550",
+      "international_designation": "С32/40"
+    },
+    {
+      "strength_class": "B45",
+      "nearest_grade": "М600",
+      "international_designation": "С35/45"
+    },
+    {
+      "strength_class": "B50",
+      "nearest_grade": "М700",
+      "international_designation": "С40/50"
+    },
+    {
+      "strength_class": "B55",
+      "nearest_grade": "М750",
+      "international_designation": "С45/55"
+    },
+    {
+      "strength_class": "B60",
+      "nearest_grade": "М800",
+      "international_designation": "С50/60"
+    },
+    {
+      "strength_class": "—",
+      "nearest_grade": "—",
+      "international_designation": "С55/67"
+    },
+    {
+      "strength_class": "B70",
+      "nearest_grade": "М900",
+      "international_designation": "—"
+    },
+    {
+      "strength_class": "—",
+      "nearest_grade": "—",
+      "international_designation": "С60/75"
+    },
+    {
+      "strength_class": "B80",
+      "nearest_grade": "М1000",
+      "international_designation": "—"
+    },
+    {
+      "strength_class": "—",
+      "nearest_grade": "—",
+      "international_designation": "С70/85"
+    },
+    {
+      "strength_class": "B90",
+      "nearest_grade": "—",
+      "international_designation": "—"
+    },
+    {
+      "strength_class": "—",
+      "nearest_grade": "—",
+      "international_designation": "С80/95"
+    },
+    {
+      "strength_class": "B100",
+      "nearest_grade": "—",
+      "international_designation": "—"
+    },
+    {
+      "strength_class": "—",
+      "nearest_grade": "—",
+      "international_designation": "С90/105"
+    },
+    {
+      "strength_class": "B110",
+      "nearest_grade": "—",
+      "international_designation": "—"
+    },
+    {
+      "strength_class": "B120",
+      "nearest_grade": "—",
+      "international_designation": "—"
+    }
+  ],
+  "meta": {
+    "title": "Соответствие классов и марок бетона по прочности - Free Download",
+    "description": "Соответствие классов бетона по прочности на сжатие, принятых в советских и российских строительных нормах, маркам бетона и международным обозначениям. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Соответствие классов и марок бетона по прочности | ListBase",
+    "seo_description": "Download Соответствие классов и марок бетона по прочности — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%82%D0%BE%D0%BD"
+    ]
+  }
+}

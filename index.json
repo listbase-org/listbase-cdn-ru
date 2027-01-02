@@ -1,8 +1,8 @@
 {
   "lang": "ru",
-  "generated": "2027-01-01T02:24:11.978Z",
-  "total_datasets": 661,
-  "total_records": 236134,
+  "generated": "2027-01-02T02:20:51.008Z",
+  "total_datasets": 662,
+  "total_records": 236163,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 10
+      "dataset_count": 11
     }
   ],
   "datasets": [
@@ -19933,6 +19933,30 @@
         "xlsx": {
           "name": "ru-kalibry-gladkostvolnogo-oruzhiya_RU.xlsx",
           "size": 7346
+        }
+      }
+    },
+    {
+      "id": "ru-klassy-i-marki-betona",
+      "name": "Соответствие классов и марок бетона по прочности",
+      "category": "units",
+      "record_count": 29,
+      "columns": [
+        "strength_class",
+        "nearest_grade",
+        "international_designation"
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%82%D0%BE%D0%BD",
+      "updated": "2027-01",
+      "size": 5622,
+      "files": {
+        "csv": {
+          "name": "ru-klassy-i-marki-betona_RU.csv",
+          "size": 718
+        },
+        "xlsx": {
+          "name": "ru-klassy-i-marki-betona_RU.xlsx",
+          "size": 7424
         }
       }
     },
